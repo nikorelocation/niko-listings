@@ -1,0 +1,47 @@
+{
+ "add": [
+  {
+   "id": "card-1795965605193-2e4",
+   "area": "city",
+   "beds": 2,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261129-1519/niko-carrara-tower-1-bollinder-place-london-ec1v.jpg",
+   "thumb": "pool/thumbs/card-1795965605193-2e4.jpg",
+   "created_at": "2026-11-29T15:20:05+00:00",
+   "rm_id": "94479102",
+   "address": "Carrara Tower, 1 Bollinder Place, London Ec1V",
+   "weekly": 1385,
+   "folder": "20261129-1519"
+  },
+  {
+   "id": "card-1795965605254-be4",
+   "area": "east",
+   "beds": 2,
+   "price": "high",
+   "month": "2026-12",
+   "image": "cards/out/20261129-1519/niko-sterling-mansions-75-leman-street-goodman-s-fields-aldgate-e1.jpg",
+   "thumb": "pool/thumbs/card-1795965605254-be4.jpg",
+   "created_at": "2026-11-29T15:20:05+00:00",
+   "rm_id": "95949117",
+   "address": "75 Leman Street, Goodman'S Fields, Aldgate, E1",
+   "weekly": 1150,
+   "folder": "20261129-1519"
+  },
+  {
+   "id": "card-1795965605306-6f2",
+   "area": "north",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-01",
+   "image": "cards/out/20261129-1519/niko-onyx-apartments-98-camley-street-kings-cross-london-n1c.jpg",
+   "thumb": "pool/thumbs/card-1795965605306-6f2.jpg",
+   "created_at": "2026-11-29T15:20:05+00:00",
+   "rm_id": "95949108",
+   "address": "Onyx Apartments, 98 Camley Street, Kings Cross, London, N1C",
+   "weekly": 750,
+   "folder": "20261129-1519"
+  }
+ ],
+ "remove": []
+}
