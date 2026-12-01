@@ -1,0 +1,222 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96006384",
+    "rm_id": "96006384",
+    "address": "Stratosphere Tower, Stratford, E15",
+    "postcode": "E15",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 623,
+    "monthly": "2700",
+    "avail": "随时",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-stratosphere-tower-stratford-e15.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 2,
+      "price": "low",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796134812107-559",
+    "image_url": "cards/out/20261201-1419/niko-stratosphere-tower-stratford-e15.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96007101",
+    "rm_id": "96007101",
+    "address": "Thames",
+    "postcode": "SW8",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 946,
+    "monthly": "4099",
+    "avail": "1月19日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-thames-city-london-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796134812163-5e4",
+    "image_url": "cards/out/20261201-1419/niko-thames-city-london-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96007815",
+    "rm_id": "96007815",
+    "address": "Maory Tower, Marsh Wall London E14",
+    "postcode": "E14",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 810,
+    "monthly": "3510",
+    "avail": "1月9日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-maory-tower-marsh-wall-london-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 2,
+      "price": "mid",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796134812206-a6b",
+    "image_url": "cards/out/20261201-1419/niko-maory-tower-marsh-wall-london-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96006642",
+    "rm_id": "96006642",
+    "address": "Rosemary Gardens, Tower Hill, E1",
+    "postcode": "E1",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 646,
+    "monthly": "2799",
+    "avail": "12月29日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-rosemary-gardens-tower-hill-e1.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "2026-12"
+    },
+    "saved": true,
+    "supabase_id": "card-1796134812244-ac6",
+    "image_url": "cards/out/20261201-1419/niko-rosemary-gardens-tower-hill-e1.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96007281",
+    "rm_id": "96007281",
+    "address": "Penny House, Postmark, Jubilee Walk, Wc1X",
+    "postcode": "WC1X",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 1154,
+    "monthly": "5001",
+    "avail": "2月4日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-penny-house-postmark-jubilee-walk-wc1x.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 2,
+      "price": "high",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796134812284-27e",
+    "image_url": "cards/out/20261201-1419/niko-penny-house-postmark-jubilee-walk-wc1x.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96007665",
+    "rm_id": "96007665",
+    "address": "Carrara Tower, London, Ec1V",
+    "postcode": "EC1V",
+    "bed_label": "2 Bed 1 Bath",
+    "weekly": 900,
+    "monthly": "3900",
+    "avail": "2月25日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-carrara-tower-london-ec1v.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 2,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796134812321-445",
+    "image_url": "cards/out/20261201-1419/niko-carrara-tower-london-ec1v.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96006783",
+    "rm_id": "96006783",
+    "address": "Gasholder Place, Lambeth, London, SE11",
+    "postcode": "SE11",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 623,
+    "monthly": "2700",
+    "avail": "2月5日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-gasholder-place-lambeth-london-se11.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796134812362-df5",
+    "image_url": "cards/out/20261201-1419/niko-gasholder-place-lambeth-london-se11.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96008529",
+    "rm_id": "96008529",
+    "address": "65 Hopton Street",
+    "postcode": "SE1",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 1150,
+    "monthly": "4983",
+    "avail": "1月16日",
+    "furnish": "不带家具",
+    "agent": "",
+    "card": "niko-bankside-lofts-65-hopton-street-se1.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 2,
+      "price": "high",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796134812398-455",
+    "image_url": "cards/out/20261201-1419/niko-bankside-lofts-65-hopton-street-se1.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96008448",
+    "rm_id": "96008448",
+    "address": "145 City Road, London, Ec1V",
+    "postcode": "EC1V",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 738,
+    "monthly": "3198",
+    "avail": "2月16日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-145-city-road-london-ec1v.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796134812440-7b3",
+    "image_url": "cards/out/20261201-1419/niko-145-city-road-london-ec1v.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96006873",
+    "rm_id": "96006873",
+    "address": "Tudor House, One Tower Bridge, SE1",
+    "postcode": "SE1",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 796,
+    "monthly": "3449",
+    "avail": "1月18日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-tudor-house-one-tower-bridge-se1.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796134812478-3cb",
+    "image_url": "cards/out/20261201-1419/niko-tudor-house-one-tower-bridge-se1.jpg"
+  }
+]
