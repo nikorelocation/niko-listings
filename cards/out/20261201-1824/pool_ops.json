@@ -1,0 +1,19 @@
+{
+ "add": [
+  {
+   "id": "card-1796149495829-bb8",
+   "area": "east",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-01",
+   "image": "cards/out/20261201-1824/niko-meranti-house-london-e1.jpg",
+   "thumb": "pool/thumbs/card-1796149495829-bb8.jpg",
+   "created_at": "2026-12-01T18:24:55+00:00",
+   "rm_id": "96025452",
+   "address": "Meranti House, London, E1",
+   "weekly": 738,
+   "folder": "20261201-1824"
+  }
+ ],
+ "remove": []
+}

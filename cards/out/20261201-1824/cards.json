@@ -1,0 +1,24 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96025452",
+    "rm_id": "96025452",
+    "address": "Meranti House, London, E1",
+    "postcode": "E1",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 738,
+    "monthly": "3198",
+    "avail": "1月5日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-meranti-house-london-e1.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796149495829-bb8",
+    "image_url": "cards/out/20261201-1824/niko-meranti-house-london-e1.jpg"
+  }
+]
