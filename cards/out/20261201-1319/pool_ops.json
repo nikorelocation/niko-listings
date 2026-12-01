@@ -1,0 +1,103 @@
+{
+ "add": [
+  {
+   "id": "card-1796131176462-332",
+   "area": "north",
+   "beds": 1,
+   "price": "low",
+   "month": "2026-12",
+   "image": "cards/out/20261201-1319/niko-fenman-house-lewis-cubitt-walk-camden-london-n1c.jpg",
+   "thumb": "pool/thumbs/card-1796131176462-332.jpg",
+   "created_at": "2026-12-01T13:19:36+00:00",
+   "rm_id": "95996886",
+   "address": "Fenman House, Lewis Cubitt Walk, Camden, London",
+   "weekly": 635,
+   "folder": "20261201-1319"
+  },
+  {
+   "id": "card-1796131176532-1ad",
+   "area": "east",
+   "beds": 2,
+   "price": "mid",
+   "month": "2027-01",
+   "image": "cards/out/20261201-1319/niko-merino-gardens-wapping-e1w.jpg",
+   "thumb": "pool/thumbs/card-1796131176532-1ad.jpg",
+   "created_at": "2026-12-01T13:19:36+00:00",
+   "rm_id": "96006441",
+   "address": "Merino Gardens, Wapping, E1W",
+   "weekly": 923,
+   "folder": "20261201-1319"
+  },
+  {
+   "id": "card-1796131176590-13a",
+   "area": "south",
+   "beds": 2,
+   "price": "mid",
+   "month": "2026-12",
+   "image": "cards/out/20261201-1319/niko-gasholder-place-vauxhall-london-se11.jpg",
+   "thumb": "pool/thumbs/card-1796131176590-13a.jpg",
+   "created_at": "2026-12-01T13:19:36+00:00",
+   "rm_id": "94274487",
+   "address": "Gasholder Place, Vauxhall, London, SE11",
+   "weekly": 842,
+   "folder": "20261201-1319"
+  },
+  {
+   "id": "card-1796131176644-eba",
+   "area": "south",
+   "beds": 3,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261201-1319/niko-carnation-way-thames-city-sw8.jpg",
+   "thumb": "pool/thumbs/card-1796131176644-eba.jpg",
+   "created_at": "2026-12-01T13:19:36+00:00",
+   "rm_id": "96004980",
+   "address": "Carnation Way, Thames City, Sw8",
+   "weekly": 1575,
+   "folder": "20261201-1319"
+  },
+  {
+   "id": "card-1796131176697-60a",
+   "area": "city",
+   "beds": 2,
+   "price": "high",
+   "month": "2027-02",
+   "image": "cards/out/20261201-1319/niko-penny-house-postmark-clerkenwell-wc1x.jpg",
+   "thumb": "pool/thumbs/card-1796131176697-60a.jpg",
+   "created_at": "2026-12-01T13:19:36+00:00",
+   "rm_id": "96006474",
+   "address": "Penny House, Postmark, Clerkenwell, Wc1X",
+   "weekly": 1096,
+   "folder": "20261201-1319"
+  },
+  {
+   "id": "card-1796131176752-ef1",
+   "area": "east",
+   "beds": 2,
+   "price": "mid",
+   "month": "2027-02",
+   "image": "cards/out/20261201-1319/niko-one-thames-quay-marsh-wall-e14.jpg",
+   "thumb": "pool/thumbs/card-1796131176752-ef1.jpg",
+   "created_at": "2026-12-01T13:19:36+00:00",
+   "rm_id": "96001608",
+   "address": "One Thames Quay Marsh Wall",
+   "weekly": 818,
+   "folder": "20261201-1319"
+  },
+  {
+   "id": "card-1796131176806-a7d",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-01",
+   "image": "cards/out/20261201-1319/niko-bagshaw-building-wards-place-e14.jpg",
+   "thumb": "pool/thumbs/card-1796131176806-a7d.jpg",
+   "created_at": "2026-12-01T13:19:36+00:00",
+   "rm_id": "96003075",
+   "address": "Bagshaw Building, Wards Place, E14",
+   "weekly": 675,
+   "folder": "20261201-1319"
+  }
+ ],
+ "remove": []
+}
