@@ -39,9 +39,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794853213577-6ef",
-    "image_url": "cards/out/20261116-1819/niko-skylark-point-london-n4.jpg"
+    "image_url": "cards/out/20261116-1819/niko-skylark-point-london-n4.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95537436",

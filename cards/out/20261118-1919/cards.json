@@ -39,8 +39,9 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795029578781-8f2",
-    "image_url": "cards/out/20261118-1919/niko-lewis-cubitt-square-kings-cross-london-n1c.jpg"
+    "image_url": "cards/out/20261118-1919/niko-lewis-cubitt-square-kings-cross-london-n1c.jpg",
+    "removed": true
   }
 ]
