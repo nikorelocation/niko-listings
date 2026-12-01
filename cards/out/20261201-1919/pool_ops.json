@@ -1,0 +1,33 @@
+{
+ "add": [
+  {
+   "id": "card-1796152790183-1da",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-01",
+   "image": "cards/out/20261201-1919/niko-landmark-pinnacle-10-marsh-wall-e14.jpg",
+   "thumb": "pool/thumbs/card-1796152790183-1da.jpg",
+   "created_at": "2026-12-01T19:19:50+00:00",
+   "rm_id": "96028257",
+   "address": "Landmark Pinnacle 10 Marsh Wall",
+   "weekly": 700,
+   "folder": "20261201-1919"
+  },
+  {
+   "id": "card-1796152790261-46f",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261201-1919/niko-landmark-pinnacle-canary-wharf-london-e14.jpg",
+   "thumb": "pool/thumbs/card-1796152790261-46f.jpg",
+   "created_at": "2026-12-01T19:19:50+00:00",
+   "rm_id": "96022392",
+   "address": "Landmark Pinnacle, Canary Wharf, London, E14",
+   "weekly": 692,
+   "folder": "20261201-1919"
+  }
+ ],
+ "remove": []
+}

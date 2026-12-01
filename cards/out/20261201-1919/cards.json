@@ -1,0 +1,46 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96028257",
+    "rm_id": "96028257",
+    "address": "Landmark Pinnacle 10 Marsh Wall",
+    "postcode": "E14",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 700,
+    "monthly": "3033",
+    "avail": "1月18日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-landmark-pinnacle-10-marsh-wall-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796152790183-1da",
+    "image_url": "cards/out/20261201-1919/niko-landmark-pinnacle-10-marsh-wall-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96022392",
+    "rm_id": "96022392",
+    "address": "Landmark Pinnacle, Canary Wharf, London, E14",
+    "postcode": "E14",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 692,
+    "monthly": "2999",
+    "avail": "2月20日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-landmark-pinnacle-canary-wharf-london-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796152790261-46f",
+    "image_url": "cards/out/20261201-1919/niko-landmark-pinnacle-canary-wharf-london-e14.jpg"
+  }
+]
