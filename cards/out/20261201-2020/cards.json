@@ -1,0 +1,134 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96028521",
+    "rm_id": "96028521",
+    "address": "Bollinder Place, Carrara Tower, Ec1V",
+    "postcode": "EC1V",
+    "bed_label": "3 Bed 3 Bath",
+    "weekly": 1500,
+    "monthly": "6500",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-bollinder-place-carrara-tower-ec1v.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 3,
+      "price": "high",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796156416359-b84",
+    "image_url": "cards/out/20261201-2020/niko-bollinder-place-carrara-tower-ec1v.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96028548",
+    "rm_id": "96028548",
+    "address": "Park Drive",
+    "postcode": "E14",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 808,
+    "monthly": "3501",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-park-drive-london-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "mid",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796156416420-3fb",
+    "image_url": "cards/out/20261201-2020/niko-park-drive-london-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96027906",
+    "rm_id": "96027906",
+    "address": "Exchange Gardens, London, Sw8",
+    "postcode": "SW8",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 692,
+    "monthly": "2999",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-exchange-gardens-london-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "low",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796156416471-455",
+    "image_url": "cards/out/20261201-2020/niko-exchange-gardens-london-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96029100",
+    "rm_id": "96029100",
+    "address": "Compass House, 5 Park Street, Chelsea Creek, London, Sw6",
+    "postcode": "SW6",
+    "bed_label": "3 Bed 2 Bath",
+    "weekly": 1500,
+    "monthly": "6500",
+    "avail": "随时",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-compass-house-5-park-street-chelsea-creek-london-sw6.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 3,
+      "price": "high",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796156416527-d30",
+    "image_url": "cards/out/20261201-2020/niko-compass-house-5-park-street-chelsea-creek-london-sw6.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96029439",
+    "rm_id": "96029439",
+    "address": "Sun Street, London, Ec2A",
+    "postcode": "EC2A",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 658,
+    "monthly": "2851",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-sun-street-london-ec2a.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "low",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796156416587-6d9",
+    "image_url": "cards/out/20261201-2020/niko-sun-street-london-ec2a.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96029718",
+    "rm_id": "96029718",
+    "address": "8 Carnation Way, Sw8",
+    "postcode": "SW8",
+    "bed_label": "3 Bed 3 Bath",
+    "weekly": 3462,
+    "monthly": "15002",
+    "avail": "12月21日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-thames-city-8-carnation-way-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 3,
+      "price": "high",
+      "month": "2026-12"
+    },
+    "saved": true,
+    "supabase_id": "card-1796156416642-995",
+    "image_url": "cards/out/20261201-2020/niko-thames-city-8-carnation-way-sw8.jpg"
+  }
+]
