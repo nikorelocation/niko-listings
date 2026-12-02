@@ -1,0 +1,89 @@
+{
+ "add": [
+  {
+   "id": "card-1796227620811-0ad",
+   "area": "west",
+   "beds": 1,
+   "price": "low",
+   "month": "2026-12",
+   "image": "cards/out/20261202-1606/niko-wood-lane-white-city-london-w12.jpg",
+   "thumb": "pool/thumbs/card-1796227620811-0ad.jpg",
+   "created_at": "2026-12-02T16:07:00+00:00",
+   "rm_id": "96080985",
+   "address": "Wood Lane, White City, London, W12",
+   "weekly": 542,
+   "folder": "20261202-1606"
+  },
+  {
+   "id": "card-1796227620869-5c8",
+   "area": "east",
+   "beds": 2,
+   "price": "mid",
+   "month": "2027-02",
+   "image": "cards/out/20261202-1606/niko-cendal-crescent-bouchon-point-e1.jpg",
+   "thumb": "pool/thumbs/card-1796227620869-5c8.jpg",
+   "created_at": "2026-12-02T16:07:00+00:00",
+   "rm_id": "96077544",
+   "address": "Cendal Crescent, Bouchon Point, E1",
+   "weekly": 785,
+   "folder": "20261202-1606"
+  },
+  {
+   "id": "card-1796227620922-315",
+   "area": "east",
+   "beds": 2,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261202-1606/niko-newfoundland-place-london-e14.jpg",
+   "thumb": "pool/thumbs/card-1796227620922-315.jpg",
+   "created_at": "2026-12-02T16:07:00+00:00",
+   "rm_id": "170135165",
+   "address": "Newfoundland Place, London, E14",
+   "weekly": 1074,
+   "folder": "20261202-1606"
+  },
+  {
+   "id": "card-1796227620977-1db",
+   "area": "east",
+   "beds": 2,
+   "price": "high",
+   "month": "2026-12",
+   "image": "cards/out/20261202-1606/niko-newfoundland-place-london-e14(2)-e14.jpg",
+   "thumb": "pool/thumbs/card-1796227620977-1db.jpg",
+   "created_at": "2026-12-02T16:07:01+00:00",
+   "rm_id": "170128727",
+   "address": "Newfoundland Place, London, E14",
+   "weekly": 1069,
+   "folder": "20261202-1606"
+  },
+  {
+   "id": "card-1796227621035-c19",
+   "area": "west",
+   "beds": 3,
+   "price": "mid",
+   "month": "2026-12",
+   "image": "cards/out/20261202-1606/niko-wood-lane-white-city-london-w12(2)-w12.jpg",
+   "thumb": "pool/thumbs/card-1796227621035-c19.jpg",
+   "created_at": "2026-12-02T16:07:01+00:00",
+   "rm_id": "96082296",
+   "address": "Wood Lane, White City, London, W12",
+   "weekly": 992,
+   "folder": "20261202-1606"
+  },
+  {
+   "id": "card-1796227621089-f1a",
+   "area": "east",
+   "beds": 2,
+   "price": "mid",
+   "month": "2026-12",
+   "image": "cards/out/20261202-1606/niko-newfoundland-place-london-e14(3)-e14.jpg",
+   "thumb": "pool/thumbs/card-1796227621089-f1a.jpg",
+   "created_at": "2026-12-02T16:07:01+00:00",
+   "rm_id": "170191262",
+   "address": "Newfoundland Place, London, E14",
+   "weekly": 964,
+   "folder": "20261202-1606"
+  }
+ ],
+ "remove": []
+}
