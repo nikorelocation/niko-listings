@@ -39,9 +39,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1796127608232-327",
-    "image_url": "cards/out/20261201-1219/niko-stratosphere-tower-great-eastern-road-london-e15.jpg"
+    "image_url": "cards/out/20261201-1219/niko-stratosphere-tower-great-eastern-road-london-e15.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95995851",
