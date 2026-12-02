@@ -1,0 +1,68 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96088287",
+    "rm_id": "96088287",
+    "address": "Meranti House, Alie Street, E1",
+    "postcode": "E1",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 750,
+    "monthly": "3250",
+    "avail": "3月31日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-meranti-house-alie-street-e1.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-03"
+    },
+    "saved": true,
+    "supabase_id": "card-1796232001962-065",
+    "image_url": "cards/out/20261202-1719/niko-meranti-house-alie-street-e1.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96089805",
+    "rm_id": "96089805",
+    "address": "Kensington Apartments, London, E1",
+    "postcode": "E1",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 560,
+    "monthly": "2427",
+    "avail": "1月13日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-kensington-apartments-london-e1.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796232002013-ba9",
+    "image_url": "cards/out/20261202-1719/niko-kensington-apartments-london-e1.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/95996580",
+    "rm_id": "95996580",
+    "address": "Tudor House, Duchess Walk, London",
+    "postcode": "SE1",
+    "bed_label": "3 Bed 3 Bath",
+    "weekly": 1500,
+    "monthly": "6500",
+    "avail": "随时",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-tudor-house-duchess-walk-london-se1.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 3,
+      "price": "high",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796232002055-547",
+    "image_url": "cards/out/20261202-1719/niko-tudor-house-duchess-walk-london-se1.jpg"
+  }
+]
