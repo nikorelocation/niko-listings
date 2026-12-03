@@ -39,9 +39,10 @@
       "price": "low",
       "month": "2027-02"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795807181199-b5e",
-    "image_url": "cards/out/20261127-1919/niko-gasholders-building-1-lewis-cubitt-square-london-n1c.jpg"
+    "image_url": "cards/out/20261127-1919/niko-gasholders-building-1-lewis-cubitt-square-london-n1c.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95922510",
@@ -127,9 +128,10 @@
       "price": "mid",
       "month": "2027-02"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795807181420-87f",
-    "image_url": "cards/out/20261127-1919/niko-principal-place-2-worship-street-shoreditch-london-ec2a.jpg"
+    "image_url": "cards/out/20261127-1919/niko-principal-place-2-worship-street-shoreditch-london-ec2a.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95931318",

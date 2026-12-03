@@ -39,9 +39,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795000803134-a95",
-    "image_url": "cards/out/20261118-1119/niko-sun-street-london-ec2a.jpg"
+    "image_url": "cards/out/20261118-1119/niko-sun-street-london-ec2a.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95552340",
