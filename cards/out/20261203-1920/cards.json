@@ -1,0 +1,46 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96131379",
+    "rm_id": "96131379",
+    "address": "Stratosphere Tower, Great Eastern Road, London, E15",
+    "postcode": "E15",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 531,
+    "monthly": "2301",
+    "avail": "1月22日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-stratosphere-tower-great-eastern-road-london-e15.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796325641879-d85",
+    "image_url": "cards/out/20261203-1920/niko-stratosphere-tower-great-eastern-road-london-e15.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96130875",
+    "rm_id": "96130875",
+    "address": "Television Centre, Wood Lane, Hammersmith And Fulham, London",
+    "postcode": "W12",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 646,
+    "monthly": "2799",
+    "avail": "1月19日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-television-centre-wood-lane-hammersmith-and-fulham-london-w12.jpg",
+    "tags": {
+      "area": "west",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796325641949-62d",
+    "image_url": "cards/out/20261203-1920/niko-television-centre-wood-lane-hammersmith-and-fulham-london-w12.jpg"
+  }
+]
