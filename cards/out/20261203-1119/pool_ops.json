@@ -1,0 +1,75 @@
+{
+ "add": [
+  {
+   "id": "card-1796296810011-be1",
+   "area": "south",
+   "beds": 3,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261203-1119/niko-one-thames-city-8-carnation-way-nine-elms-sw8.jpg",
+   "thumb": "pool/thumbs/card-1796296810011-be1.jpg",
+   "created_at": "2026-12-03T11:20:10+00:00",
+   "rm_id": "96098685",
+   "address": "8 Carnation Way, Nine Elms",
+   "weekly": 1500,
+   "folder": "20261203-1119"
+  },
+  {
+   "id": "card-1796296810061-f5b",
+   "area": "east",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-01",
+   "image": "cards/out/20261203-1119/niko-landmark-pinnacle-marsh-wall-e14.jpg",
+   "thumb": "pool/thumbs/card-1796296810061-f5b.jpg",
+   "created_at": "2026-12-03T11:20:10+00:00",
+   "rm_id": "95498649",
+   "address": "Canary Wharf Jubilee 0.5 mile",
+   "weekly": 735,
+   "folder": "20261203-1119"
+  },
+  {
+   "id": "card-1796296810102-981",
+   "area": "city",
+   "beds": 2,
+   "price": "mid",
+   "month": "now",
+   "image": "cards/out/20261203-1119/niko-blackfriars-road-southwark-se1.jpg",
+   "thumb": "pool/thumbs/card-1796296810102-981.jpg",
+   "created_at": "2026-12-03T11:20:10+00:00",
+   "rm_id": "96095844",
+   "address": "Blackfriars Road, Southwark",
+   "weekly": 900,
+   "folder": "20261203-1119"
+  },
+  {
+   "id": "card-1796296810142-3e8",
+   "area": "south",
+   "beds": 1,
+   "price": "mid",
+   "month": "now",
+   "image": "cards/out/20261203-1119/niko-one-thames-city-8-carnation-way-nine-elms(2)-sw8.jpg",
+   "thumb": "pool/thumbs/card-1796296810142-3e8.jpg",
+   "created_at": "2026-12-03T11:20:10+00:00",
+   "rm_id": "96098754",
+   "address": "8 Carnation Way, Nine Elms",
+   "weekly": 965,
+   "folder": "20261203-1119"
+  },
+  {
+   "id": "card-1796296810191-77a",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-01",
+   "image": "cards/out/20261203-1119/niko-georgette-apartments-cendal-crescent-london-e1.jpg",
+   "thumb": "pool/thumbs/card-1796296810191-77a.jpg",
+   "created_at": "2026-12-03T11:20:10+00:00",
+   "rm_id": "95183676",
+   "address": "Georgette Apartments, Cendal Crescent, London, E1",
+   "weekly": 560,
+   "folder": "20261203-1119"
+  }
+ ],
+ "remove": []
+}

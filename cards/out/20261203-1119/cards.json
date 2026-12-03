@@ -1,0 +1,112 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96098685",
+    "rm_id": "96098685",
+    "address": "8 Carnation Way, Nine Elms",
+    "postcode": "SW8",
+    "bed_label": "3 Bed 2 Bath",
+    "weekly": 1500,
+    "monthly": "6500",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-one-thames-city-8-carnation-way-nine-elms-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 3,
+      "price": "high",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796296810011-be1",
+    "image_url": "cards/out/20261203-1119/niko-one-thames-city-8-carnation-way-nine-elms-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/95498649",
+    "rm_id": "95498649",
+    "address": "Canary Wharf Jubilee 0.5 mile",
+    "postcode": "E14",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 735,
+    "monthly": "3185",
+    "avail": "1月18日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-landmark-pinnacle-marsh-wall-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796296810061-f5b",
+    "image_url": "cards/out/20261203-1119/niko-landmark-pinnacle-marsh-wall-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96095844",
+    "rm_id": "96095844",
+    "address": "Blackfriars Road, Southwark",
+    "postcode": "SE1",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 900,
+    "monthly": "3900",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-blackfriars-road-southwark-se1.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 2,
+      "price": "mid",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796296810102-981",
+    "image_url": "cards/out/20261203-1119/niko-blackfriars-road-southwark-se1.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96098754",
+    "rm_id": "96098754",
+    "address": "8 Carnation Way, Nine Elms",
+    "postcode": "SW8",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 965,
+    "monthly": "4182",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-one-thames-city-8-carnation-way-nine-elms(2)-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "mid",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796296810142-3e8",
+    "image_url": "cards/out/20261203-1119/niko-one-thames-city-8-carnation-way-nine-elms(2)-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/95183676",
+    "rm_id": "95183676",
+    "address": "Georgette Apartments, Cendal Crescent, London, E1",
+    "postcode": "E1",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 560,
+    "monthly": "2427",
+    "avail": "1月8日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-georgette-apartments-cendal-crescent-london-e1.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796296810191-77a",
+    "image_url": "cards/out/20261203-1119/niko-georgette-apartments-cendal-crescent-london-e1.jpg"
+  }
+]
