@@ -1,0 +1,47 @@
+{
+ "add": [
+  {
+   "id": "card-1796314802686-3e8",
+   "area": "north",
+   "beds": 0,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261203-1619/niko-triton-building-brock-street-london-nw1.jpg",
+   "thumb": "pool/thumbs/card-1796314802686-3e8.jpg",
+   "created_at": "2026-12-03T16:20:02+00:00",
+   "rm_id": "96118320",
+   "address": "Triton Building, Brock Street, London",
+   "weekly": 600,
+   "folder": "20261203-1619"
+  },
+  {
+   "id": "card-1796314802736-403",
+   "area": "city",
+   "beds": 3,
+   "price": "high",
+   "month": "2027-01",
+   "image": "cards/out/20261203-1619/niko-riverwalk-161-millbank-pimlico-london-sw1p.jpg",
+   "thumb": "pool/thumbs/card-1796314802736-403.jpg",
+   "created_at": "2026-12-03T16:20:02+00:00",
+   "rm_id": "96119160",
+   "address": "Riverwalk 161 Millbank Pimlico",
+   "weekly": 2254,
+   "folder": "20261203-1619"
+  },
+  {
+   "id": "card-1796314802777-06a",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-01",
+   "image": "cards/out/20261203-1619/niko-perilla-house-stable-walk-london-e1.jpg",
+   "thumb": "pool/thumbs/card-1796314802777-06a.jpg",
+   "created_at": "2026-12-03T16:20:02+00:00",
+   "rm_id": "96117693",
+   "address": "Perilla House, Stable Walk, London E1",
+   "weekly": 635,
+   "folder": "20261203-1619"
+  }
+ ],
+ "remove": []
+}
