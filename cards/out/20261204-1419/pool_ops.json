@@ -1,0 +1,61 @@
+{
+ "add": [
+  {
+   "id": "card-1796393986156-1e1",
+   "area": "city",
+   "beds": 2,
+   "price": "mid",
+   "month": "2027-02",
+   "image": "cards/out/20261204-1419/niko-city-road-london-ec1v.jpg",
+   "thumb": "pool/thumbs/card-1796393986156-1e1.jpg",
+   "created_at": "2026-12-04T14:19:46+00:00",
+   "rm_id": "96147837",
+   "address": "City Road, London, Ec1V",
+   "weekly": 981,
+   "folder": "20261204-1419"
+  },
+  {
+   "id": "card-1796393986219-9ab",
+   "area": "south",
+   "beds": 2,
+   "price": "mid",
+   "month": "now",
+   "image": "cards/out/20261204-1419/niko-gasholder-place-london-se11.jpg",
+   "thumb": "pool/thumbs/card-1796393986219-9ab.jpg",
+   "created_at": "2026-12-04T14:19:46+00:00",
+   "rm_id": "96149610",
+   "address": "Gasholder Place, London",
+   "weekly": 969,
+   "folder": "20261204-1419"
+  },
+  {
+   "id": "card-1796393986270-df0",
+   "area": "east",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-01",
+   "image": "cards/out/20261204-1419/niko-vaughan-way-admiralty-house-e1w.jpg",
+   "thumb": "pool/thumbs/card-1796393986270-df0.jpg",
+   "created_at": "2026-12-04T14:19:46+00:00",
+   "rm_id": "96147624",
+   "address": "Vaughan Way, Admiralty House, E1W",
+   "weekly": 715,
+   "folder": "20261204-1419"
+  },
+  {
+   "id": "card-1796393986336-ced",
+   "area": "city",
+   "beds": 1,
+   "price": "mid",
+   "month": "2026-12",
+   "image": "cards/out/20261204-1419/niko-11-salutation-gardens-farrington-london-wc1x.jpg",
+   "thumb": "pool/thumbs/card-1796393986336-ced.jpg",
+   "created_at": "2026-12-04T14:19:46+00:00",
+   "rm_id": "96149142",
+   "address": "11 Salutation Gardens, Farrington, London, Wc1X",
+   "weekly": 750,
+   "folder": "20261204-1419"
+  }
+ ],
+ "remove": []
+}
