@@ -1,0 +1,75 @@
+{
+ "add": [
+  {
+   "id": "card-1796386771920-c98",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261204-1219/niko-legacy-tower-london-e15.jpg",
+   "thumb": "pool/thumbs/card-1796386771920-c98.jpg",
+   "created_at": "2026-12-04T12:19:31+00:00",
+   "rm_id": "96144861",
+   "address": "Legacy Tower, London E15",
+   "weekly": 519,
+   "folder": "20261204-1219"
+  },
+  {
+   "id": "card-1796386771973-828",
+   "area": "city",
+   "beds": 2,
+   "price": "high",
+   "month": "2027-02",
+   "image": "cards/out/20261204-1219/niko-principal-place-worship-street-london-ec2a.jpg",
+   "thumb": "pool/thumbs/card-1796386771973-828.jpg",
+   "created_at": "2026-12-04T12:19:32+00:00",
+   "rm_id": "96141204",
+   "address": "Principal Place, Worship Street, London Ec2A",
+   "weekly": 1304,
+   "folder": "20261204-1219"
+  },
+  {
+   "id": "card-1796386772016-135",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261204-1219/niko-catalina-house-goodman-s-fields-leman-street-aldgate-london-e1.jpg",
+   "thumb": "pool/thumbs/card-1796386772016-135.jpg",
+   "created_at": "2026-12-04T12:19:32+00:00",
+   "rm_id": "96146052",
+   "address": "Catalina House, Goodman'S Fields, Leman Street, Aldgate, London, E1",
+   "weekly": 658,
+   "folder": "20261204-1219"
+  },
+  {
+   "id": "card-1796386772059-d66",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261204-1219/niko-goodmans-fields-cashmere-house-leman-street-aldgate-east-london-e1.jpg",
+   "thumb": "pool/thumbs/card-1796386772059-d66.jpg",
+   "created_at": "2026-12-04T12:19:32+00:00",
+   "rm_id": "96146910",
+   "address": "Goodmans Fields, Cashmere House, Leman Street, Aldgate East, London, E1",
+   "weekly": 646,
+   "folder": "20261204-1219"
+  },
+  {
+   "id": "card-1796386772106-818",
+   "area": "north",
+   "beds": 2,
+   "price": "low",
+   "month": "2027-01",
+   "image": "cards/out/20261204-1219/niko-darter-house-anax-street-london-n4.jpg",
+   "thumb": "pool/thumbs/card-1796386772106-818.jpg",
+   "created_at": "2026-12-04T12:19:32+00:00",
+   "rm_id": "96144837",
+   "address": "Darter House, Anax Street, London, N4",
+   "weekly": 646,
+   "folder": "20261204-1219"
+  }
+ ],
+ "remove": []
+}

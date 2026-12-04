@@ -1,0 +1,112 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96144861",
+    "rm_id": "96144861",
+    "address": "Legacy Tower, London E15",
+    "postcode": "E15",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 519,
+    "monthly": "2249",
+    "avail": "2月5日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-legacy-tower-london-e15.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796386771920-c98",
+    "image_url": "cards/out/20261204-1219/niko-legacy-tower-london-e15.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96141204",
+    "rm_id": "96141204",
+    "address": "Principal Place, Worship Street, London Ec2A",
+    "postcode": "EC2A",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 1304,
+    "monthly": "5651",
+    "avail": "2月4日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-principal-place-worship-street-london-ec2a.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 2,
+      "price": "high",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796386771973-828",
+    "image_url": "cards/out/20261204-1219/niko-principal-place-worship-street-london-ec2a.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96146052",
+    "rm_id": "96146052",
+    "address": "Catalina House, Goodman'S Fields, Leman Street, Aldgate, London, E1",
+    "postcode": "E1",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 658,
+    "monthly": "2851",
+    "avail": "2月1日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-catalina-house-goodman-s-fields-leman-street-aldgate-london-e1.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796386772016-135",
+    "image_url": "cards/out/20261204-1219/niko-catalina-house-goodman-s-fields-leman-street-aldgate-london-e1.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96146910",
+    "rm_id": "96146910",
+    "address": "Goodmans Fields, Cashmere House, Leman Street, Aldgate East, London, E1",
+    "postcode": "E1",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 646,
+    "monthly": "2799",
+    "avail": "2月1日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-goodmans-fields-cashmere-house-leman-street-aldgate-east-london-e1.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796386772059-d66",
+    "image_url": "cards/out/20261204-1219/niko-goodmans-fields-cashmere-house-leman-street-aldgate-east-london-e1.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96144837",
+    "rm_id": "96144837",
+    "address": "Darter House, Anax Street, London, N4",
+    "postcode": "N4",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 646,
+    "monthly": "2799",
+    "avail": "1月21日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-darter-house-anax-street-london-n4.jpg",
+    "tags": {
+      "area": "north",
+      "beds": 2,
+      "price": "low",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796386772106-818",
+    "image_url": "cards/out/20261204-1219/niko-darter-house-anax-street-london-n4.jpg"
+  }
+]
