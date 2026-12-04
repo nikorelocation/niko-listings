@@ -1,0 +1,68 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96140667",
+    "rm_id": "96140667",
+    "address": "Blackfriars Road, Southbank, London, SE1",
+    "postcode": "SE1",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 969,
+    "monthly": "4199",
+    "avail": "随时",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-blackfriars-road-southbank-london-se1.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "mid",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796383474736-f07",
+    "image_url": "cards/out/20261204-1124/niko-blackfriars-road-southbank-london-se1.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96135285",
+    "rm_id": "96135285",
+    "address": "Worship Street, Hackney, London, Ec2A",
+    "postcode": "EC2A",
+    "bed_label": "3 Bed 3 Bath",
+    "weekly": 1835,
+    "monthly": "7952",
+    "avail": "12月30日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-worship-street-hackney-london-ec2a.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 3,
+      "price": "high",
+      "month": "2026-12"
+    },
+    "saved": true,
+    "supabase_id": "card-1796383474782-75a",
+    "image_url": "cards/out/20261204-1124/niko-worship-street-hackney-london-ec2a.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96138387",
+    "rm_id": "96138387",
+    "address": "Royal Mint Street, Tower Hill , London, E1",
+    "postcode": "E1",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 625,
+    "monthly": "2708",
+    "avail": "2月4日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-royal-mint-street-tower-hill-london-e1.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796383474821-67f",
+    "image_url": "cards/out/20261204-1124/niko-royal-mint-street-tower-hill-london-e1.jpg"
+  }
+]

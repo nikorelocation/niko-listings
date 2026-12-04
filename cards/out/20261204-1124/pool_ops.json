@@ -1,0 +1,47 @@
+{
+ "add": [
+  {
+   "id": "card-1796383474736-f07",
+   "area": "city",
+   "beds": 1,
+   "price": "mid",
+   "month": "now",
+   "image": "cards/out/20261204-1124/niko-blackfriars-road-southbank-london-se1.jpg",
+   "thumb": "pool/thumbs/card-1796383474736-f07.jpg",
+   "created_at": "2026-12-04T11:24:34+00:00",
+   "rm_id": "96140667",
+   "address": "Blackfriars Road, Southbank, London, SE1",
+   "weekly": 969,
+   "folder": "20261204-1124"
+  },
+  {
+   "id": "card-1796383474782-75a",
+   "area": "city",
+   "beds": 3,
+   "price": "high",
+   "month": "2026-12",
+   "image": "cards/out/20261204-1124/niko-worship-street-hackney-london-ec2a.jpg",
+   "thumb": "pool/thumbs/card-1796383474782-75a.jpg",
+   "created_at": "2026-12-04T11:24:34+00:00",
+   "rm_id": "96135285",
+   "address": "Worship Street, Hackney, London, Ec2A",
+   "weekly": 1835,
+   "folder": "20261204-1124"
+  },
+  {
+   "id": "card-1796383474821-67f",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261204-1124/niko-royal-mint-street-tower-hill-london-e1.jpg",
+   "thumb": "pool/thumbs/card-1796383474821-67f.jpg",
+   "created_at": "2026-12-04T11:24:34+00:00",
+   "rm_id": "96138387",
+   "address": "Royal Mint Street, Tower Hill , London, E1",
+   "weekly": 625,
+   "folder": "20261204-1124"
+  }
+ ],
+ "remove": []
+}
