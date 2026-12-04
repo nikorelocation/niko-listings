@@ -61,8 +61,9 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794316854309-af6",
-    "image_url": "cards/out/20261110-1320/niko-riverlight-four-riverlight-quay-london-sw11.jpg"
+    "image_url": "cards/out/20261110-1320/niko-riverlight-four-riverlight-quay-london-sw11.jpg",
+    "removed": true
   }
 ]
