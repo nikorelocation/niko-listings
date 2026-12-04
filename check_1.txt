@@ -1,6 +1,0 @@
-91387013|LET_AGREED|LET AGREED (2/2 fetches)|Gladwin Tower, Wandsworth Road, London, SW8|£808 pw
-93641700|LET_AGREED|LET AGREED (2/2 fetches)|Skylark Point, London N4|£808 pw
-94731819|LET_AGREED|LET AGREED (2/2 fetches)|Siena House, 9 Bollinder Place, London EC1V|£1,223 pw
-95626902|LET_AGREED|LET AGREED (2/2 fetches)|Lewis Cubitt Square, Kings Cross, London, N1C|£658 pw
-95753790|LET_AGREED|LET AGREED (2/2 fetches)|Atlas Building, London, EC1V|£735 pw
-95811774|LET_AGREED|LET AGREED (2/2 fetches)|Principal Tower, 2 Principal Place, Worship Street, EC2A|£1,150 pw

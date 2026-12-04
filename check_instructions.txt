@@ -1,6 +1,0 @@
-Task: check whether Rightmove rental listings are still available. For each rm_id in your list:
-1. WebFetch https://www.rightmove.co.uk/properties/<rm_id>?cb=<MMDDHHMM>X<n> (use a fresh cb each time; on HTTP 429 run `sleep 30` then retry once with a new cb). Prompt: "Is this listing still available to rent? Quote verbatim any status text such as 'Let agreed', 'Under offer', 'This property is no longer available', 'has been removed', 'page not found'. Also return the address and the price per week. If the page has none of these, say 'no status text, listing looks active'."
-2. Classify: ACTIVE (normal page, no Let agreed / no longer available text); LET_AGREED (page explicitly says Let agreed; Under offer/Reserved = ACTIVE); REMOVED (page explicitly says no longer available / removed, or clear 404/page not found); UNKNOWN (fetch failed, 429, timeout, content not matching this listing, ambiguous - NEVER treat as REMOVED).
-3. For LET_AGREED or REMOVED, fetch AGAIN with a different new cb value; only report LET_AGREED/REMOVED if both fetches agree, otherwise UNKNOWN.
-4. Write results to the output file, one line per rm_id: rm_id|result|verbatim evidence|address|weekly price.
-Do not touch Airtable, the repo, email or notifications. Return the final file contents verbatim.
