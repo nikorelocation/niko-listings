@@ -1,0 +1,33 @@
+{
+ "add": [
+  {
+   "id": "card-1796408420477-518",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-01",
+   "image": "cards/out/20261204-1820/niko-stratosphere-tower-london-e15.jpg",
+   "thumb": "pool/thumbs/card-1796408420477-518.jpg",
+   "created_at": "2026-12-04T18:20:20+00:00",
+   "rm_id": "96162369",
+   "address": "Stratosphere Tower, London E15",
+   "weekly": 531,
+   "folder": "20261204-1820"
+  },
+  {
+   "id": "card-1796408420525-44e",
+   "area": "south",
+   "beds": 2,
+   "price": "high",
+   "month": "2027-01",
+   "image": "cards/out/20261204-1820/niko-st-george-wharf-london-sw8.jpg",
+   "thumb": "pool/thumbs/card-1796408420525-44e.jpg",
+   "created_at": "2026-12-04T18:20:20+00:00",
+   "rm_id": "95226540",
+   "address": "George Wharf, London, Sw8",
+   "weekly": 1385,
+   "folder": "20261204-1820"
+  }
+ ],
+ "remove": []
+}
