@@ -1,0 +1,7 @@
+对下面每个 rm_id 做 Rightmove 房源状态核查。
+1. 用 WebFetch 打开 https://www.rightmove.co.uk/properties/<rm_id>?cb=<MMDDHHMM>X<序号>（cb 每次用新值；遇到 HTTP 429 就 sleep 30 后换新 cb 重试一次）。
+   WebFetch prompt: "Is this listing still available to rent? Quote verbatim any status text such as 'Let agreed', 'Under offer', 'This property is no longer available', 'has been removed', 'page not found'. Also return the address and the price per week. If the page has none of these, say 'no status text, listing looks active'."
+2. 判定：ACTIVE（正常显示、无 Let agreed/no longer available）；LET_AGREED（页面明确写 Let agreed；Under offer/Reserved 算 ACTIVE）；REMOVED（明确写不可用/已下架/已移除，或明确 404/page not found）；UNKNOWN（抓取失败、429、超时、内容不是此房源、证据含糊——一律 UNKNOWN，不能当 REMOVED）。
+3. 结果为 LET_AGREED 或 REMOVED 的，必须用另一个新 cb 值再抓一次复核；两次一致才报，否则报 UNKNOWN。
+4. 写入 /home/claude/niko-listings/check_1.txt，每行 rm_id|结果|原文证据|地址|周租。不碰 Airtable/仓库/邮件/推送。最终原样回报文件内容。
+rm_id 列表：95597568 170191262 139454372 149429912 174610322 170191256 147742478 169454888 170565692 166282694 161932562 130076864 165960974
