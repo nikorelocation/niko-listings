@@ -1,0 +1,47 @@
+{
+ "add": [
+  {
+   "id": "card-1796563155179-0c0",
+   "area": "city",
+   "beds": 0,
+   "price": "low",
+   "month": "2027-01",
+   "image": "cards/out/20261206-1319/niko-the-atlas-building-145-city-road-hoxton-london-ec1v.jpg",
+   "thumb": "pool/thumbs/card-1796563155179-0c0.jpg",
+   "created_at": "2026-12-06T13:19:15+00:00",
+   "rm_id": "96181140",
+   "address": "The Atlas Building, 145 City Road, Hoxton, London, Ec1V",
+   "weekly": 610,
+   "folder": "20261206-1319"
+  },
+  {
+   "id": "card-1796563155243-e07",
+   "area": "north",
+   "beds": 2,
+   "price": "high",
+   "month": "2027-02",
+   "image": "cards/out/20261206-1319/niko-capella-court-lewis-cubitt-park-london-n1c.jpg",
+   "thumb": "pool/thumbs/card-1796563155243-e07.jpg",
+   "created_at": "2026-12-06T13:19:15+00:00",
+   "rm_id": "96183999",
+   "address": "Capella Court, Lewis Cubitt Park, London N1C",
+   "weekly": 1500,
+   "folder": "20261206-1319"
+  },
+  {
+   "id": "card-1796563155295-864",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-01",
+   "image": "cards/out/20261206-1319/niko-crawford-building-whitechapel-high-street-tower-hamlets-london-e1.jpg",
+   "thumb": "pool/thumbs/card-1796563155295-864.jpg",
+   "created_at": "2026-12-06T13:19:15+00:00",
+   "rm_id": "96181416",
+   "address": "Crawford Building, Whitechapel High Street, Tower Hamlets, London",
+   "weekly": 623,
+   "folder": "20261206-1319"
+  }
+ ],
+ "remove": []
+}
