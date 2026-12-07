@@ -1,0 +1,89 @@
+{
+ "add": [
+  {
+   "id": "card-1796667620699-5cf",
+   "area": "city",
+   "beds": 0,
+   "price": "mid",
+   "month": "2027-01",
+   "image": "cards/out/20261207-1820/niko-one-blackfriars-1-blackfriars-road-blackfriars-london-se1.jpg",
+   "thumb": "pool/thumbs/card-1796667620699-5cf.jpg",
+   "created_at": "2026-12-07T18:20:20+00:00",
+   "rm_id": "96221448",
+   "address": "1 Blackfriars Road, Blackfriars, London, SE1",
+   "weekly": 831,
+   "folder": "20261207-1820"
+  },
+  {
+   "id": "card-1796667620763-afc",
+   "area": "city",
+   "beds": 1,
+   "price": "mid",
+   "month": "2026-12",
+   "image": "cards/out/20261207-1820/niko-principal-place-worship-street-london-ec2a.jpg",
+   "thumb": "pool/thumbs/card-1796667620763-afc.jpg",
+   "created_at": "2026-12-07T18:20:20+00:00",
+   "rm_id": "96219099",
+   "address": "Principal Place, Worship Street, London, Ec2A",
+   "weekly": 877,
+   "folder": "20261207-1820"
+  },
+  {
+   "id": "card-1796667620814-50c",
+   "area": "south",
+   "beds": 2,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261207-1820/niko-carnation-way-nine-elms-london-sw8.jpg",
+   "thumb": "pool/thumbs/card-1796667620814-50c.jpg",
+   "created_at": "2026-12-07T18:20:20+00:00",
+   "rm_id": "96221187",
+   "address": "Carnation Way, Nine Elms, London, Sw8",
+   "weekly": 1223,
+   "folder": "20261207-1820"
+  },
+  {
+   "id": "card-1796667620875-4e8",
+   "area": "city",
+   "beds": 2,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261207-1820/niko-chatsworth-house-one-tower-bridge-london-se1.jpg",
+   "thumb": "pool/thumbs/card-1796667620875-4e8.jpg",
+   "created_at": "2026-12-07T18:20:20+00:00",
+   "rm_id": "96220806",
+   "address": "Chatsworth House, One Tower Bridge, London, SE1",
+   "weekly": 1131,
+   "folder": "20261207-1820"
+  },
+  {
+   "id": "card-1796667620929-9bb",
+   "area": "city",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-02",
+   "image": "cards/out/20261207-1820/niko-one-crown-place-19-sun-street-shoreditch-ec2a.jpg",
+   "thumb": "pool/thumbs/card-1796667620929-9bb.jpg",
+   "created_at": "2026-12-07T18:20:20+00:00",
+   "rm_id": "96220194",
+   "address": "One Crown Place, 19 Sun Street, Shoreditch",
+   "weekly": 875,
+   "folder": "20261207-1820"
+  },
+  {
+   "id": "card-1796667620985-452",
+   "area": "west",
+   "beds": 0,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261207-1820/niko-belvedere-row-white-city-living-london-w12.jpg",
+   "thumb": "pool/thumbs/card-1796667620985-452.jpg",
+   "created_at": "2026-12-07T18:20:21+00:00",
+   "rm_id": "85949308",
+   "address": "Belvedere Row White City Living",
+   "weekly": 600,
+   "folder": "20261207-1820"
+  }
+ ],
+ "remove": []
+}
