@@ -1,0 +1,28 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96207549",
+    "error": "页面里没有 PAGE_MODEL（可能被反爬拦了）"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96205797",
+    "rm_id": "96205797",
+    "address": "Worship Street, Principal Place, Ec2A",
+    "postcode": "EC2A",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 825,
+    "monthly": "3575",
+    "avail": "7月12日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-worship-street-principal-place-ec2a.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-07"
+    },
+    "saved": true,
+    "supabase_id": "card-1796660520665-712",
+    "image_url": "cards/out/20261207-1621/niko-worship-street-principal-place-ec2a.jpg"
+  }
+]

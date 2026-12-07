@@ -1,0 +1,19 @@
+{
+ "add": [
+  {
+   "id": "card-1796660520665-712",
+   "area": "city",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-07",
+   "image": "cards/out/20261207-1621/niko-worship-street-principal-place-ec2a.jpg",
+   "thumb": "pool/thumbs/card-1796660520665-712.jpg",
+   "created_at": "2026-12-07T16:22:00+00:00",
+   "rm_id": "96205797",
+   "address": "Worship Street, Principal Place, Ec2A",
+   "weekly": 825,
+   "folder": "20261207-1621"
+  }
+ ],
+ "remove": []
+}
