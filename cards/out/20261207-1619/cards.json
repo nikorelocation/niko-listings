@@ -1,0 +1,186 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96207549",
+    "error": "页面里没有 PAGE_MODEL（可能被反爬拦了）"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96205797",
+    "error": "页面里没有 PAGE_MODEL（可能被反爬拦了）"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96208080",
+    "rm_id": "96208080",
+    "address": "East Tower, 3 Pan Peninsula Square, Canary Wharf, London, E14",
+    "postcode": "E14",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 765,
+    "monthly": "3315",
+    "avail": "1月30日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-east-tower-3-pan-peninsula-square-canary-wharf-london-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 2,
+      "price": "mid",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796660420544-14c",
+    "image_url": "cards/out/20261207-1619/niko-east-tower-3-pan-peninsula-square-canary-wharf-london-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96208872",
+    "rm_id": "96208872",
+    "address": "Atlas Building, London, Ec1V",
+    "postcode": "EC1V",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 975,
+    "monthly": "4225",
+    "avail": "1月13日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-atlas-building-london-ec1v.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 2,
+      "price": "mid",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796660420611-bcd",
+    "image_url": "cards/out/20261207-1619/niko-atlas-building-london-ec1v.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96208446",
+    "rm_id": "96208446",
+    "address": "City Road, London, Ec1V",
+    "postcode": "EC1V",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 740,
+    "monthly": "3207",
+    "avail": "2月4日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-city-road-london-ec1v.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796660420671-523",
+    "image_url": "cards/out/20261207-1619/niko-city-road-london-ec1v.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96205107",
+    "rm_id": "96205107",
+    "address": "The Atlas Building, London, Ec1V",
+    "postcode": "EC1V",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 735,
+    "monthly": "3185",
+    "avail": "2月15日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-the-atlas-building-london-ec1v.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796660420733-c2c",
+    "image_url": "cards/out/20261207-1619/niko-the-atlas-building-london-ec1v.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96206622",
+    "rm_id": "96206622",
+    "address": "Bollinder Place, Islington, London, Ec1V",
+    "postcode": "EC1V",
+    "bed_label": "3 Bed 3 Bath",
+    "weekly": 1385,
+    "monthly": "6002",
+    "avail": "2月6日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-bollinder-place-islington-london-ec1v.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 3,
+      "price": "high",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796660420798-2e3",
+    "image_url": "cards/out/20261207-1619/niko-bollinder-place-islington-london-ec1v.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/90531357",
+    "rm_id": "90531357",
+    "address": "Carnation Way, Wandsworth, London",
+    "postcode": "SW8",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 969,
+    "monthly": "4199",
+    "avail": "2月10日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-carnation-way-wandsworth-london-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796660420859-a68",
+    "image_url": "cards/out/20261207-1619/niko-carnation-way-wandsworth-london-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96216666",
+    "rm_id": "96216666",
+    "address": "Principal Tower, Principal Place, Worship St, Ec2A",
+    "postcode": "EC2A",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 875,
+    "monthly": "3792",
+    "avail": "2月10日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-principal-tower-principal-place-worship-st-ec2a.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796660420919-fc4",
+    "image_url": "cards/out/20261207-1619/niko-principal-tower-principal-place-worship-st-ec2a.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96217458",
+    "rm_id": "96217458",
+    "address": "Copenhagen Street, Arthouse, N1",
+    "postcode": "N1",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 588,
+    "monthly": "2548",
+    "avail": "2月17日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-copenhagen-street-arthouse-n1.jpg",
+    "tags": {
+      "area": "north",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796660420985-3c1",
+    "image_url": "cards/out/20261207-1619/niko-copenhagen-street-arthouse-n1.jpg"
+  }
+]
