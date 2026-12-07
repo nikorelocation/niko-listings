@@ -1,0 +1,24 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/95116887",
+    "rm_id": "95116887",
+    "address": "Phoenix Place, London, Wc1X",
+    "postcode": "WC1X",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 785,
+    "monthly": "3402",
+    "avail": "12月23日",
+    "furnish": "不带家具",
+    "agent": "",
+    "card": "niko-phoenix-place-london-wc1x.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "mid",
+      "month": "2026-12"
+    },
+    "saved": true,
+    "supabase_id": "card-1796642385074-d88",
+    "image_url": "cards/out/20261207-1119/niko-phoenix-place-london-wc1x.jpg"
+  }
+]

@@ -1,0 +1,19 @@
+{
+ "add": [
+  {
+   "id": "card-1796642385074-d88",
+   "area": "city",
+   "beds": 1,
+   "price": "mid",
+   "month": "2026-12",
+   "image": "cards/out/20261207-1119/niko-phoenix-place-london-wc1x.jpg",
+   "thumb": "pool/thumbs/card-1796642385074-d88.jpg",
+   "created_at": "2026-12-07T11:19:45+00:00",
+   "rm_id": "95116887",
+   "address": "Phoenix Place, London, Wc1X",
+   "weekly": 785,
+   "folder": "20261207-1119"
+  }
+ ],
+ "remove": []
+}
