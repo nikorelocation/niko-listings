@@ -1,0 +1,47 @@
+{
+ "add": [
+  {
+   "id": "card-1796735945475-4fe",
+   "area": "south",
+   "beds": 0,
+   "price": "low",
+   "month": "now",
+   "image": "cards/out/20261208-1318/niko-hurlock-heights-elephant-castle-se17.jpg",
+   "thumb": "pool/thumbs/card-1796735945475-4fe.jpg",
+   "created_at": "2026-12-08T13:19:05+00:00",
+   "rm_id": "96242769",
+   "address": "Hurlock Heights, Elephant & Castle",
+   "weekly": 577,
+   "folder": "20261208-1318"
+  },
+  {
+   "id": "card-1796735945533-22a",
+   "area": "south",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261208-1318/niko-exchange-gardens-vauxhall-london-sw8.jpg",
+   "thumb": "pool/thumbs/card-1796735945533-22a.jpg",
+   "created_at": "2026-12-08T13:19:05+00:00",
+   "rm_id": "96242883",
+   "address": "Exchange Gardens, Vauxhall, London, Sw8",
+   "weekly": 681,
+   "folder": "20261208-1318"
+  },
+  {
+   "id": "card-1796735945581-6b4",
+   "area": "city",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-02",
+   "image": "cards/out/20261208-1318/niko-earls-way-london-se1.jpg",
+   "thumb": "pool/thumbs/card-1796735945581-6b4.jpg",
+   "created_at": "2026-12-08T13:19:05+00:00",
+   "rm_id": "96241734",
+   "address": "Earls Way, London, SE1",
+   "weekly": 738,
+   "folder": "20261208-1318"
+  }
+ ],
+ "remove": []
+}
