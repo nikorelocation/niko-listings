@@ -1,0 +1,47 @@
+{
+ "add": [
+  {
+   "id": "card-1796754009132-3c5",
+   "area": "east",
+   "beds": 2,
+   "price": "mid",
+   "month": "2027-01",
+   "image": "cards/out/20261208-1819/niko-landmark-pinnacle-canary-wharf-e14.jpg",
+   "thumb": "pool/thumbs/card-1796754009132-3c5.jpg",
+   "created_at": "2026-12-08T18:20:09+00:00",
+   "rm_id": "96261978",
+   "address": "Landmark Pinnacle, Canary Wharf, E14",
+   "weekly": 865,
+   "folder": "20261208-1819"
+  },
+  {
+   "id": "card-1796754009199-71e",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "now",
+   "image": "cards/out/20261208-1819/niko-hampton-tower-75-marsh-wall-south-quay-plaza-e14.jpg",
+   "thumb": "pool/thumbs/card-1796754009199-71e.jpg",
+   "created_at": "2026-12-08T18:20:09+00:00",
+   "rm_id": "164582975",
+   "address": "Hampton Tower, 75 Marsh Wall, South Quay Plaza, E14",
+   "weekly": 692,
+   "folder": "20261208-1819"
+  },
+  {
+   "id": "card-1796754009255-425",
+   "area": "north",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261208-1819/niko-darter-house-n4.jpg",
+   "thumb": "pool/thumbs/card-1796754009255-425.jpg",
+   "created_at": "2026-12-08T18:20:09+00:00",
+   "rm_id": "96273102",
+   "address": "Darter House, N4",
+   "weekly": 542,
+   "folder": "20261208-1819"
+  }
+ ],
+ "remove": []
+}
