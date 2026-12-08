@@ -1,0 +1,103 @@
+{
+ "add": [
+  {
+   "id": "card-1796728759316-759",
+   "area": "north",
+   "beds": 0,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261208-1119/niko-tapestry-apartments-1-canal-reach-london-n1c.jpg",
+   "thumb": "pool/thumbs/card-1796728759316-759.jpg",
+   "created_at": "2026-12-08T11:19:19+00:00",
+   "rm_id": "96231069",
+   "address": "Tapestry Apartments, 1 Canal Reach, London N1C",
+   "weekly": 650,
+   "folder": "20261208-1119"
+  },
+  {
+   "id": "card-1796728759364-5d1",
+   "area": "south",
+   "beds": 2,
+   "price": "mid",
+   "month": "now",
+   "image": "cards/out/20261208-1119/niko-weymouth-building-elephant-castle-se17.jpg",
+   "thumb": "pool/thumbs/card-1796728759364-5d1.jpg",
+   "created_at": "2026-12-08T11:19:19+00:00",
+   "rm_id": "96227247",
+   "address": "Weymouth Building, Elephant & Castle, SE17",
+   "weekly": 762,
+   "folder": "20261208-1119"
+  },
+  {
+   "id": "card-1796728759402-983",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-01",
+   "image": "cards/out/20261208-1119/niko-corson-house-london-city-island-london-e14.jpg",
+   "thumb": "pool/thumbs/card-1796728759402-983.jpg",
+   "created_at": "2026-12-08T11:19:19+00:00",
+   "rm_id": "164691569",
+   "address": "Corson House, London City Island, London, E14",
+   "weekly": 565,
+   "folder": "20261208-1119"
+  },
+  {
+   "id": "card-1796728759442-440",
+   "area": "east",
+   "beds": 0,
+   "price": "low",
+   "month": "now",
+   "image": "cards/out/20261208-1119/niko-park-drive-canary-wharf-e14.jpg",
+   "thumb": "pool/thumbs/card-1796728759442-440.jpg",
+   "created_at": "2026-12-08T11:19:19+00:00",
+   "rm_id": "96237855",
+   "address": "Park Drive, Canary Wharf, E14",
+   "weekly": 612,
+   "folder": "20261208-1119"
+  },
+  {
+   "id": "card-1796728759486-b9c",
+   "area": "city",
+   "beds": 1,
+   "price": "low",
+   "month": "now",
+   "image": "cards/out/20261208-1119/niko-neo-bankside-holland-street-london-se1.jpg",
+   "thumb": "pool/thumbs/card-1796728759486-b9c.jpg",
+   "created_at": "2026-12-08T11:19:19+00:00",
+   "rm_id": "96229362",
+   "address": "Neo Bankside, Holland Street, London, SE1",
+   "weekly": 669,
+   "folder": "20261208-1119"
+  },
+  {
+   "id": "card-1796728759529-d2b",
+   "area": "east",
+   "beds": 3,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261208-1119/niko-hampton-tower-75-marsh-wall-e14.jpg",
+   "thumb": "pool/thumbs/card-1796728759529-d2b.jpg",
+   "created_at": "2026-12-08T11:19:19+00:00",
+   "rm_id": "96236001",
+   "address": "Hampton Tower, 75 Marsh Wall, E14",
+   "weekly": 1096,
+   "folder": "20261208-1119"
+  },
+  {
+   "id": "card-1796728759570-458",
+   "area": "south",
+   "beds": 1,
+   "price": "mid",
+   "month": "2026-12",
+   "image": "cards/out/20261208-1119/niko-gasholder-place-london-se11.jpg",
+   "thumb": "pool/thumbs/card-1796728759570-458.jpg",
+   "created_at": "2026-12-08T11:19:19+00:00",
+   "rm_id": "96231924",
+   "address": "Gasholder Place, London, SE11",
+   "weekly": 738,
+   "folder": "20261208-1119"
+  }
+ ],
+ "remove": []
+}
