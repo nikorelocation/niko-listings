@@ -1,0 +1,33 @@
+{
+ "add": [
+  {
+   "id": "card-1796833161700-e32",
+   "area": "south",
+   "beds": 2,
+   "price": "high",
+   "month": "2027-01",
+   "image": "cards/out/20261209-1619/niko-thames-city-carnation-way-sw8.jpg",
+   "thumb": "pool/thumbs/card-1796833161700-e32.jpg",
+   "created_at": "2026-12-09T16:19:21+00:00",
+   "rm_id": "96304281",
+   "address": "Thames City Carnation Way Sw8",
+   "weekly": 1150,
+   "folder": "20261209-1619"
+  },
+  {
+   "id": "card-1796833161771-413",
+   "area": "west",
+   "beds": 2,
+   "price": "mid",
+   "month": "now",
+   "image": "cards/out/20261209-1619/niko-television-centre-101-wood-lane-white-city-london-w12.jpg",
+   "thumb": "pool/thumbs/card-1796833161771-413.jpg",
+   "created_at": "2026-12-09T16:19:21+00:00",
+   "rm_id": "96306921",
+   "address": "101 Wood Lane, White City, London, W12",
+   "weekly": 981,
+   "folder": "20261209-1619"
+  }
+ ],
+ "remove": []
+}
