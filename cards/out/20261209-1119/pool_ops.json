@@ -1,0 +1,75 @@
+{
+ "add": [
+  {
+   "id": "card-1796815173316-718",
+   "area": "south",
+   "beds": 1,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261209-1119/niko-river-park-tower-1-nine-elms-lane-sw8.jpg",
+   "thumb": "pool/thumbs/card-1796815173316-718.jpg",
+   "created_at": "2026-12-09T11:19:33+00:00",
+   "rm_id": "96283074",
+   "address": "River Park Tower, 1 Nine Elms Lane, Sw8",
+   "weekly": 1200,
+   "folder": "20261209-1119"
+  },
+  {
+   "id": "card-1796815173371-bc3",
+   "area": "south",
+   "beds": 2,
+   "price": "high",
+   "month": "2027-03",
+   "image": "cards/out/20261209-1119/niko-one-thames-city-p2043s77-sw8.jpg",
+   "thumb": "pool/thumbs/card-1796815173371-bc3.jpg",
+   "created_at": "2026-12-09T11:19:33+00:00",
+   "rm_id": "96278397",
+   "address": "One Thames City P2043s77",
+   "weekly": 1212,
+   "folder": "20261209-1119"
+  },
+  {
+   "id": "card-1796815173419-ccf",
+   "area": "south",
+   "beds": 2,
+   "price": "mid",
+   "month": "now",
+   "image": "cards/out/20261209-1119/niko-bondway-london-sw8.jpg",
+   "thumb": "pool/thumbs/card-1796815173419-ccf.jpg",
+   "created_at": "2026-12-09T11:19:33+00:00",
+   "rm_id": "96277353",
+   "address": "Bondway",
+   "weekly": 955,
+   "folder": "20261209-1119"
+  },
+  {
+   "id": "card-1796815173468-d5e",
+   "area": "north",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-02",
+   "image": "cards/out/20261209-1119/niko-capella-court-1-lewis-cubitt-park-london-n1c.jpg",
+   "thumb": "pool/thumbs/card-1796815173468-d5e.jpg",
+   "created_at": "2026-12-09T11:19:33+00:00",
+   "rm_id": "96276012",
+   "address": "Capella Court, 1 Lewis Cubitt Park, London N1C",
+   "weekly": 808,
+   "folder": "20261209-1119"
+  },
+  {
+   "id": "card-1796815173523-4a5",
+   "area": "east",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-02",
+   "image": "cards/out/20261209-1119/niko-one-park-drive-1-park-drive-e14.jpg",
+   "thumb": "pool/thumbs/card-1796815173523-4a5.jpg",
+   "created_at": "2026-12-09T11:19:33+00:00",
+   "rm_id": "96283554",
+   "address": "One Park Drive, 1 Park Drive, E14",
+   "weekly": 815,
+   "folder": "20261209-1119"
+  }
+ ],
+ "remove": []
+}
