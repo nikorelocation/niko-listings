@@ -1,0 +1,47 @@
+{
+ "add": [
+  {
+   "id": "card-1796836794225-366",
+   "area": "east",
+   "beds": 0,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261209-1719/niko-newfoundland-place-london-e14.jpg",
+   "thumb": "pool/thumbs/card-1796836794225-366.jpg",
+   "created_at": "2026-12-09T17:19:54+00:00",
+   "rm_id": "170207528",
+   "address": "Newfoundland Place, London, E14",
+   "weekly": 623,
+   "folder": "20261209-1719"
+  },
+  {
+   "id": "card-1796836794301-9d2",
+   "area": "east",
+   "beds": 1,
+   "price": "mid",
+   "month": "2026-12",
+   "image": "cards/out/20261209-1719/niko-newfoundland-london-e14.jpg",
+   "thumb": "pool/thumbs/card-1796836794301-9d2.jpg",
+   "created_at": "2026-12-09T17:19:54+00:00",
+   "rm_id": "170191970",
+   "address": "Walk from Canary Wharf Underground, DLR & Elizabeth Line",
+   "weekly": 810,
+   "folder": "20261209-1719"
+  },
+  {
+   "id": "card-1796836794363-e5c",
+   "area": "east",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-02",
+   "image": "cards/out/20261209-1719/niko-cashmere-house-leman-street-london-e1.jpg",
+   "thumb": "pool/thumbs/card-1796836794363-e5c.jpg",
+   "created_at": "2026-12-09T17:19:54+00:00",
+   "rm_id": "96307629",
+   "address": "Cashmere House, Leman Street, London, E1",
+   "weekly": 773,
+   "folder": "20261209-1719"
+  }
+ ],
+ "remove": []
+}
