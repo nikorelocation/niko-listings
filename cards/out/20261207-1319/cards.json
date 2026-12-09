@@ -39,9 +39,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1796649555903-152",
-    "image_url": "cards/out/20261207-1319/niko-skylark-point-48-newnton-close-n4.jpg"
+    "image_url": "cards/out/20261207-1319/niko-skylark-point-48-newnton-close-n4.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/131976806",
@@ -171,9 +172,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1796649556263-187",
-    "image_url": "cards/out/20261207-1319/niko-skylark-point-48-newnton-close-n4(2)-n4.jpg"
+    "image_url": "cards/out/20261207-1319/niko-skylark-point-48-newnton-close-n4(2)-n4.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/96200097",
