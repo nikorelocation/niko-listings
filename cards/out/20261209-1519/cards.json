@@ -1,0 +1,68 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96300108",
+    "rm_id": "96300108",
+    "address": "Exchange Gardens, London, Sw8",
+    "postcode": "SW8",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 725,
+    "monthly": "3142",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-exchange-gardens-london-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "mid",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796829596166-5c9",
+    "image_url": "cards/out/20261209-1519/niko-exchange-gardens-london-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96303087",
+    "rm_id": "96303087",
+    "address": "Casson Square, Waterloo, Southbank Place, London, SE1",
+    "postcode": "SE1",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 938,
+    "monthly": "4065",
+    "avail": "2月13日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-casson-square-waterloo-southbank-place-london-se1.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796829596216-8ed",
+    "image_url": "cards/out/20261209-1519/niko-casson-square-waterloo-southbank-place-london-se1.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96197286",
+    "rm_id": "96197286",
+    "address": "Merino Gardens, London, E1W",
+    "postcode": "E1W",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 958,
+    "monthly": "4151",
+    "avail": "1月29日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-merino-gardens-london-e1w.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 2,
+      "price": "mid",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796829596262-7b9",
+    "image_url": "cards/out/20261209-1519/niko-merino-gardens-london-e1w.jpg"
+  }
+]
