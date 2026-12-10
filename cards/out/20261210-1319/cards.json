@@ -1,0 +1,134 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96325800",
+    "rm_id": "96325800",
+    "address": "Koa House, 15 Electric Boulevard, London, Sw11",
+    "postcode": "SW11",
+    "bed_label": "Studio",
+    "weekly": 650,
+    "monthly": "2817",
+    "avail": "随时",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-koa-house-15-electric-boulevard-london-sw11.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 0,
+      "price": "low",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796908778115-fb3",
+    "image_url": "cards/out/20261210-1319/niko-koa-house-15-electric-boulevard-london-sw11.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96324180",
+    "rm_id": "96324180",
+    "address": "Hobart Building, Wardian, Canary Wharf, E14",
+    "postcode": "E14",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 1108,
+    "monthly": "4801",
+    "avail": "2月19日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-hobart-building-wardian-canary-wharf-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 2,
+      "price": "high",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796908778162-a3d",
+    "image_url": "cards/out/20261210-1319/niko-hobart-building-wardian-canary-wharf-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96324714",
+    "rm_id": "96324714",
+    "address": "8 Carnation Way, London, Sw8",
+    "postcode": "SW8",
+    "bed_label": "3 Bed 2 Bath",
+    "weekly": 1385,
+    "monthly": "6002",
+    "avail": "1月29日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-8-carnation-way-london-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 3,
+      "price": "high",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796908778199-705",
+    "image_url": "cards/out/20261210-1319/niko-8-carnation-way-london-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96328713",
+    "rm_id": "96328713",
+    "address": "london-n4",
+    "postcode": "N4",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 565,
+    "monthly": "2448",
+    "avail": "2月25日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-london-n4.jpg",
+    "tags": {
+      "area": "north",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796908778243-336",
+    "image_url": "cards/out/20261210-1319/niko-london-n4.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96328302",
+    "rm_id": "96328302",
+    "address": "One Park Drive, London, E14",
+    "postcode": "E14",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 795,
+    "monthly": "3445",
+    "avail": "1月18日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-one-park-drive-london-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796908778278-298",
+    "image_url": "cards/out/20261210-1319/niko-one-park-drive-london-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96324681",
+    "rm_id": "96324681",
+    "address": "City Road, London, Ec1V",
+    "postcode": "EC1V",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 1050,
+    "monthly": "4550",
+    "avail": "2月22日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-city-road-london-ec1v.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 2,
+      "price": "high",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796908778317-9e7",
+    "image_url": "cards/out/20261210-1319/niko-city-road-london-ec1v.jpg"
+  }
+]
