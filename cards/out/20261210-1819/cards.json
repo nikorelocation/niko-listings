@@ -1,0 +1,24 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96344202",
+    "rm_id": "96344202",
+    "address": "Wentworth Street, E1",
+    "postcode": "E1",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 819,
+    "monthly": "3549",
+    "avail": "1月7日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-wentworth-street-e1.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 2,
+      "price": "mid",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796926790995-b58",
+    "image_url": "cards/out/20261210-1819/niko-wentworth-street-e1.jpg"
+  }
+]
