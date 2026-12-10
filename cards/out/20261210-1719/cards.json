@@ -1,0 +1,90 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96341562",
+    "rm_id": "96341562",
+    "address": "8 Carnation Way, Nine Elms",
+    "postcode": "SW8",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 1223,
+    "monthly": "5300",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-thames-city-8-carnation-way-nine-elms-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 2,
+      "price": "high",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796923178306-738",
+    "image_url": "cards/out/20261210-1719/niko-thames-city-8-carnation-way-nine-elms-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96342252",
+    "rm_id": "96342252",
+    "address": "1 Park Drive, Canary Wharf, E14",
+    "postcode": "E14",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 750,
+    "monthly": "3250",
+    "avail": "2月12日",
+    "furnish": "不带家具",
+    "agent": "",
+    "card": "niko-1-park-drive-canary-wharf-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796923178384-3e7",
+    "image_url": "cards/out/20261210-1719/niko-1-park-drive-canary-wharf-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96341241",
+    "rm_id": "96341241",
+    "address": "Stratosphere Tower, London E15",
+    "postcode": "E15",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 612,
+    "monthly": "2652",
+    "avail": "1月15日",
+    "furnish": "不带家具",
+    "agent": "",
+    "card": "niko-stratosphere-tower-london-e15.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 2,
+      "price": "low",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1796923178443-c21",
+    "image_url": "cards/out/20261210-1719/niko-stratosphere-tower-london-e15.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96341061",
+    "rm_id": "96341061",
+    "address": "Great Eastern Road Tower Stratford E15",
+    "postcode": "E15",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 542,
+    "monthly": "2349",
+    "avail": "2月5日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-great-eastern-road-tower-stratford-e15.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796923178504-93a",
+    "image_url": "cards/out/20261210-1719/niko-great-eastern-road-tower-stratford-e15.jpg"
+  }
+]
