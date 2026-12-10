@@ -1,0 +1,33 @@
+{
+ "add": [
+  {
+   "id": "card-1796912388701-ab5",
+   "area": "north",
+   "beds": 1,
+   "price": "mid",
+   "month": "2026-12",
+   "image": "cards/out/20261210-1419/niko-lewis-cubitt-walk-luma-house-n1c.jpg",
+   "thumb": "pool/thumbs/card-1796912388701-ab5.jpg",
+   "created_at": "2026-12-10T14:19:48+00:00",
+   "rm_id": "96329622",
+   "address": "Lewis Cubitt Walk, Luma House, N1C",
+   "weekly": 715,
+   "folder": "20261210-1419"
+  },
+  {
+   "id": "card-1796912388767-372",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261210-1419/niko-dollar-bay-point-3-dollar-bay-place-e14.jpg",
+   "thumb": "pool/thumbs/card-1796912388767-372.jpg",
+   "created_at": "2026-12-10T14:19:48+00:00",
+   "rm_id": "96329766",
+   "address": "Dollar Bay Point, 3 Dollar Bay Place, E14",
+   "weekly": 577,
+   "folder": "20261210-1419"
+  }
+ ],
+ "remove": []
+}

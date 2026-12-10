@@ -1,0 +1,46 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96329622",
+    "rm_id": "96329622",
+    "address": "Lewis Cubitt Walk, Luma House, N1C",
+    "postcode": "N1C",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 715,
+    "monthly": "3098",
+    "avail": "12月14日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-lewis-cubitt-walk-luma-house-n1c.jpg",
+    "tags": {
+      "area": "north",
+      "beds": 1,
+      "price": "mid",
+      "month": "2026-12"
+    },
+    "saved": true,
+    "supabase_id": "card-1796912388701-ab5",
+    "image_url": "cards/out/20261210-1419/niko-lewis-cubitt-walk-luma-house-n1c.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96329766",
+    "rm_id": "96329766",
+    "address": "Dollar Bay Point, 3 Dollar Bay Place, E14",
+    "postcode": "E14",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 577,
+    "monthly": "2500",
+    "avail": "2月2日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-dollar-bay-point-3-dollar-bay-place-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796912388767-372",
+    "image_url": "cards/out/20261210-1419/niko-dollar-bay-point-3-dollar-bay-place-e14.jpg"
+  }
+]
