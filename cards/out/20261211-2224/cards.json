@@ -1,0 +1,24 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96385401",
+    "rm_id": "96385401",
+    "address": "Majesty House, Postmark, 1 Postal Way, Wc1X",
+    "postcode": "WC1X",
+    "bed_label": "3 Bed 2 Bath",
+    "weekly": 1338,
+    "monthly": "5798",
+    "avail": "随时",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-majesty-house-postmark-1-postal-way-wc1x.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 3,
+      "price": "high",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1797027898429-72b",
+    "image_url": "cards/out/20261211-2224/niko-majesty-house-postmark-1-postal-way-wc1x.jpg"
+  }
+]

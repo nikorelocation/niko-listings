@@ -1,0 +1,19 @@
+{
+ "add": [
+  {
+   "id": "card-1797027898429-72b",
+   "area": "city",
+   "beds": 3,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261211-2224/niko-majesty-house-postmark-1-postal-way-wc1x.jpg",
+   "thumb": "pool/thumbs/card-1797027898429-72b.jpg",
+   "created_at": "2026-12-11T22:24:58+00:00",
+   "rm_id": "96385401",
+   "address": "Majesty House, Postmark, 1 Postal Way, Wc1X",
+   "weekly": 1338,
+   "folder": "20261211-2224"
+  }
+ ],
+ "remove": []
+}
