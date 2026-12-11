@@ -1,0 +1,90 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96346623",
+    "rm_id": "96346623",
+    "address": "Compass House, 5 Park Street, Chelsea Creek",
+    "postcode": "SW6",
+    "bed_label": "3 Bed 2 Bath",
+    "weekly": 1500,
+    "monthly": "6500",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-compass-house-5-park-street-chelsea-creek-sw6.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 3,
+      "price": "high",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796987988246-faf",
+    "image_url": "cards/out/20261211-1119/niko-compass-house-5-park-street-chelsea-creek-sw6.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96350601",
+    "rm_id": "96350601",
+    "address": "Hawksbury Heights -P2043S85",
+    "postcode": "SE17",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 623,
+    "monthly": "2700",
+    "avail": "2月19日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-hawksbury-heights-p2043s85-se17.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1796987988319-acb",
+    "image_url": "cards/out/20261211-1119/niko-hawksbury-heights-p2043s85-se17.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/95627124",
+    "rm_id": "95627124",
+    "address": "Monarch Square, London, Sw11",
+    "postcode": "SW11",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 600,
+    "monthly": "2600",
+    "avail": "随时",
+    "furnish": "不带家具",
+    "agent": "",
+    "card": "niko-monarch-square-london-sw11.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "low",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796987988372-72b",
+    "image_url": "cards/out/20261211-1119/niko-monarch-square-london-sw11.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96356310",
+    "rm_id": "96356310",
+    "address": "London Bridge Street, London, SE1",
+    "postcode": "SE1",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 850,
+    "monthly": "3683",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-london-bridge-street-london-se1.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "mid",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1796987988440-2fd",
+    "image_url": "cards/out/20261211-1119/niko-london-bridge-street-london-se1.jpg"
+  }
+]

@@ -1,0 +1,61 @@
+{
+ "add": [
+  {
+   "id": "card-1796987988246-faf",
+   "area": "south",
+   "beds": 3,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261211-1119/niko-compass-house-5-park-street-chelsea-creek-sw6.jpg",
+   "thumb": "pool/thumbs/card-1796987988246-faf.jpg",
+   "created_at": "2026-12-11T11:19:48+00:00",
+   "rm_id": "96346623",
+   "address": "Compass House, 5 Park Street, Chelsea Creek",
+   "weekly": 1500,
+   "folder": "20261211-1119"
+  },
+  {
+   "id": "card-1796987988319-acb",
+   "area": "south",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261211-1119/niko-hawksbury-heights-p2043s85-se17.jpg",
+   "thumb": "pool/thumbs/card-1796987988319-acb.jpg",
+   "created_at": "2026-12-11T11:19:48+00:00",
+   "rm_id": "96350601",
+   "address": "Hawksbury Heights -P2043S85",
+   "weekly": 623,
+   "folder": "20261211-1119"
+  },
+  {
+   "id": "card-1796987988372-72b",
+   "area": "south",
+   "beds": 1,
+   "price": "low",
+   "month": "now",
+   "image": "cards/out/20261211-1119/niko-monarch-square-london-sw11.jpg",
+   "thumb": "pool/thumbs/card-1796987988372-72b.jpg",
+   "created_at": "2026-12-11T11:19:48+00:00",
+   "rm_id": "95627124",
+   "address": "Monarch Square, London, Sw11",
+   "weekly": 600,
+   "folder": "20261211-1119"
+  },
+  {
+   "id": "card-1796987988440-2fd",
+   "area": "city",
+   "beds": 1,
+   "price": "mid",
+   "month": "now",
+   "image": "cards/out/20261211-1119/niko-london-bridge-street-london-se1.jpg",
+   "thumb": "pool/thumbs/card-1796987988440-2fd.jpg",
+   "created_at": "2026-12-11T11:19:48+00:00",
+   "rm_id": "96356310",
+   "address": "London Bridge Street, London, SE1",
+   "weekly": 850,
+   "folder": "20261211-1119"
+  }
+ ],
+ "remove": []
+}
