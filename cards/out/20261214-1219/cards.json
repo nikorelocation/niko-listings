@@ -1,0 +1,134 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/94229877",
+    "rm_id": "94229877",
+    "address": "Wandsworth Road, London, Sw8",
+    "postcode": "SW8",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 923,
+    "monthly": "4000",
+    "avail": "随时",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-wandsworth-road-london-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 2,
+      "price": "mid",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1797250773690-d0b",
+    "image_url": "cards/out/20261214-1219/niko-wandsworth-road-london-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/91182927",
+    "rm_id": "91182927",
+    "address": "Wandsworth Road, London, Sw8",
+    "postcode": "SW8",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 680,
+    "monthly": "2947",
+    "avail": "8月24日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-wandsworth-road-london-sw8(2)-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-08"
+    },
+    "saved": true,
+    "supabase_id": "card-1797250773745-71d",
+    "image_url": "cards/out/20261214-1219/niko-wandsworth-road-london-sw8(2)-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/91964598",
+    "rm_id": "91964598",
+    "address": "Gasholder Place, London, SE11",
+    "postcode": "SE11",
+    "bed_label": "Studio",
+    "weekly": 623,
+    "monthly": "2700",
+    "avail": "8月30日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-gasholder-place-london-se11.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 0,
+      "price": "low",
+      "month": "2027-08"
+    },
+    "saved": true,
+    "supabase_id": "card-1797250773793-deb",
+    "image_url": "cards/out/20261214-1219/niko-gasholder-place-london-se11.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/91222047",
+    "rm_id": "91222047",
+    "address": "Bondway",
+    "postcode": "SW8",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 946,
+    "monthly": "4099",
+    "avail": "随时",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-bondway-london-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 2,
+      "price": "mid",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1797250773841-964",
+    "image_url": "cards/out/20261214-1219/niko-bondway-london-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/91222041",
+    "rm_id": "91222041",
+    "address": "Wandsworth Road, London, Sw8",
+    "postcode": "SW8",
+    "bed_label": "Studio",
+    "weekly": 615,
+    "monthly": "2665",
+    "avail": "9月1日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-wandsworth-road-london-sw8(3)-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 0,
+      "price": "low",
+      "month": "2027-09"
+    },
+    "saved": true,
+    "supabase_id": "card-1797250773892-466",
+    "image_url": "cards/out/20261214-1219/niko-wandsworth-road-london-sw8(3)-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/91267014",
+    "rm_id": "91267014",
+    "address": "Circus Road West, London, Sw11",
+    "postcode": "SW11",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 831,
+    "monthly": "3601",
+    "avail": "8月10日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-circus-road-west-london-sw11.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-08"
+    },
+    "saved": true,
+    "supabase_id": "card-1797250773942-91a",
+    "image_url": "cards/out/20261214-1219/niko-circus-road-west-london-sw11.jpg"
+  }
+]

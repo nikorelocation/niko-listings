@@ -1,0 +1,89 @@
+{
+ "add": [
+  {
+   "id": "card-1797250773690-d0b",
+   "area": "south",
+   "beds": 2,
+   "price": "mid",
+   "month": "now",
+   "image": "cards/out/20261214-1219/niko-wandsworth-road-london-sw8.jpg",
+   "thumb": "pool/thumbs/card-1797250773690-d0b.jpg",
+   "created_at": "2026-12-14T12:19:33+00:00",
+   "rm_id": "94229877",
+   "address": "Wandsworth Road, London, Sw8",
+   "weekly": 923,
+   "folder": "20261214-1219"
+  },
+  {
+   "id": "card-1797250773745-71d",
+   "area": "south",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-08",
+   "image": "cards/out/20261214-1219/niko-wandsworth-road-london-sw8(2)-sw8.jpg",
+   "thumb": "pool/thumbs/card-1797250773745-71d.jpg",
+   "created_at": "2026-12-14T12:19:33+00:00",
+   "rm_id": "91182927",
+   "address": "Wandsworth Road, London, Sw8",
+   "weekly": 680,
+   "folder": "20261214-1219"
+  },
+  {
+   "id": "card-1797250773793-deb",
+   "area": "south",
+   "beds": 0,
+   "price": "low",
+   "month": "2027-08",
+   "image": "cards/out/20261214-1219/niko-gasholder-place-london-se11.jpg",
+   "thumb": "pool/thumbs/card-1797250773793-deb.jpg",
+   "created_at": "2026-12-14T12:19:33+00:00",
+   "rm_id": "91964598",
+   "address": "Gasholder Place, London, SE11",
+   "weekly": 623,
+   "folder": "20261214-1219"
+  },
+  {
+   "id": "card-1797250773841-964",
+   "area": "south",
+   "beds": 2,
+   "price": "mid",
+   "month": "now",
+   "image": "cards/out/20261214-1219/niko-bondway-london-sw8.jpg",
+   "thumb": "pool/thumbs/card-1797250773841-964.jpg",
+   "created_at": "2026-12-14T12:19:33+00:00",
+   "rm_id": "91222047",
+   "address": "Bondway",
+   "weekly": 946,
+   "folder": "20261214-1219"
+  },
+  {
+   "id": "card-1797250773892-466",
+   "area": "south",
+   "beds": 0,
+   "price": "low",
+   "month": "2027-09",
+   "image": "cards/out/20261214-1219/niko-wandsworth-road-london-sw8(3)-sw8.jpg",
+   "thumb": "pool/thumbs/card-1797250773892-466.jpg",
+   "created_at": "2026-12-14T12:19:33+00:00",
+   "rm_id": "91222041",
+   "address": "Wandsworth Road, London, Sw8",
+   "weekly": 615,
+   "folder": "20261214-1219"
+  },
+  {
+   "id": "card-1797250773942-91a",
+   "area": "south",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-08",
+   "image": "cards/out/20261214-1219/niko-circus-road-west-london-sw11.jpg",
+   "thumb": "pool/thumbs/card-1797250773942-91a.jpg",
+   "created_at": "2026-12-14T12:19:33+00:00",
+   "rm_id": "91267014",
+   "address": "Circus Road West, London, Sw11",
+   "weekly": 831,
+   "folder": "20261214-1219"
+  }
+ ],
+ "remove": []
+}
