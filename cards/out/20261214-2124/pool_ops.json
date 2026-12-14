@@ -1,0 +1,103 @@
+{
+ "add": [
+  {
+   "id": "card-1797283492246-6de",
+   "area": "east",
+   "beds": 2,
+   "price": "mid",
+   "month": "2027-02",
+   "image": "cards/out/20261214-2124/niko-landmark-pinnacle-marsh-wall-e14.jpg",
+   "thumb": "pool/thumbs/card-1797283492246-6de.jpg",
+   "created_at": "2026-12-14T21:24:52+00:00",
+   "rm_id": "96448215",
+   "address": "Canary Wharf dock views",
+   "weekly": 850,
+   "folder": "20261214-2124"
+  },
+  {
+   "id": "card-1797283492297-a9a",
+   "area": "east",
+   "beds": 0,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261214-2124/niko-ward-place-e14.jpg",
+   "thumb": "pool/thumbs/card-1797283492297-a9a.jpg",
+   "created_at": "2026-12-14T21:24:52+00:00",
+   "rm_id": "96448527",
+   "address": "Ward Place",
+   "weekly": 577,
+   "folder": "20261214-2124"
+  },
+  {
+   "id": "card-1797283492346-364",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-03",
+   "image": "cards/out/20261214-2124/niko-marsh-wall-road-london-e14.jpg",
+   "thumb": "pool/thumbs/card-1797283492346-364.jpg",
+   "created_at": "2026-12-14T21:24:52+00:00",
+   "rm_id": "96449166",
+   "address": "Marsh Wall Road, London, E14",
+   "weekly": 692,
+   "folder": "20261214-2124"
+  },
+  {
+   "id": "card-1797283492392-e06",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261214-2124/niko-hampton-tower-marsh-wall-e14.jpg",
+   "thumb": "pool/thumbs/card-1797283492392-e06.jpg",
+   "created_at": "2026-12-14T21:24:52+00:00",
+   "rm_id": "96449865",
+   "address": "Hampton Tower, Marsh Wall, E14",
+   "weekly": 680,
+   "folder": "20261214-2124"
+  },
+  {
+   "id": "card-1797283492441-f80",
+   "area": "city",
+   "beds": 2,
+   "price": "high",
+   "month": "2026-12",
+   "image": "cards/out/20261214-2124/niko-southbank-tower-south-bank-london-se1.jpg",
+   "thumb": "pool/thumbs/card-1797283492441-f80.jpg",
+   "created_at": "2026-12-14T21:24:52+00:00",
+   "rm_id": "96447447",
+   "address": "Southbank Tower, South Bank, London",
+   "weekly": 1154,
+   "folder": "20261214-2124"
+  },
+  {
+   "id": "card-1797283492491-1e1",
+   "area": "south",
+   "beds": 3,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261214-2124/niko-chelsea-creek-tower-12-park-street-chelsea-creek-sw6.jpg",
+   "thumb": "pool/thumbs/card-1797283492491-1e1.jpg",
+   "created_at": "2026-12-14T21:24:52+00:00",
+   "rm_id": "96447501",
+   "address": "Chelsea Creek Tower, 12 Park Street, Chelsea Creek",
+   "weekly": 1759,
+   "folder": "20261214-2124"
+  },
+  {
+   "id": "card-1797283492541-69e",
+   "area": "south",
+   "beds": 2,
+   "price": "high",
+   "month": "2027-02",
+   "image": "cards/out/20261214-2124/niko-legacy-building-embassy-gardens-london-sw11.jpg",
+   "thumb": "pool/thumbs/card-1797283492541-69e.jpg",
+   "created_at": "2026-12-14T21:24:52+00:00",
+   "rm_id": "165186644",
+   "address": "Legacy Building, Embassy Gardens, London, Sw11",
+   "weekly": 1154,
+   "folder": "20261214-2124"
+  }
+ ],
+ "remove": []
+}
