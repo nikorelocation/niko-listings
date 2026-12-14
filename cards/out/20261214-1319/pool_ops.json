@@ -1,0 +1,61 @@
+{
+ "add": [
+  {
+   "id": "card-1797254352194-155",
+   "area": "south",
+   "beds": 3,
+   "price": "high",
+   "month": "2026-12",
+   "image": "cards/out/20261214-1319/niko-1-park-street-london-sw6.jpg",
+   "thumb": "pool/thumbs/card-1797254352194-155.jpg",
+   "created_at": "2026-12-14T13:19:12+00:00",
+   "rm_id": "96432411",
+   "address": "1 Park Street, London, Sw6",
+   "weekly": 1304,
+   "folder": "20261214-1319"
+  },
+  {
+   "id": "card-1797254352241-c1f",
+   "area": "city",
+   "beds": 1,
+   "price": "low",
+   "month": "2026-12",
+   "image": "cards/out/20261214-1319/niko-251-southwark-bridge-road-se1.jpg",
+   "thumb": "pool/thumbs/card-1797254352241-c1f.jpg",
+   "created_at": "2026-12-14T13:19:12+00:00",
+   "rm_id": "96436002",
+   "address": "251 Southwark Bridge Road, SE1",
+   "weekly": 600,
+   "folder": "20261214-1319"
+  },
+  {
+   "id": "card-1797254352280-35f",
+   "area": "south",
+   "beds": 1,
+   "price": "low",
+   "month": "now",
+   "image": "cards/out/20261214-1319/niko-chelsea-creek-fulham-sw6.jpg",
+   "thumb": "pool/thumbs/card-1797254352280-35f.jpg",
+   "created_at": "2026-12-14T13:19:12+00:00",
+   "rm_id": "157412045",
+   "address": "Underground Parking",
+   "weekly": 554,
+   "folder": "20261214-1319"
+  },
+  {
+   "id": "card-1797254352322-019",
+   "area": "west",
+   "beds": 2,
+   "price": "high",
+   "month": "2027-02",
+   "image": "cards/out/20261214-1319/niko-fountain-park-way-white-city-living-belvedere-row-w12.jpg",
+   "thumb": "pool/thumbs/card-1797254352322-019.jpg",
+   "created_at": "2026-12-14T13:19:12+00:00",
+   "rm_id": "96435450",
+   "address": "Fountain Park Way, White City Living, Belvedere Row, W12",
+   "weekly": 1004,
+   "folder": "20261214-1319"
+  }
+ ],
+ "remove": []
+}
