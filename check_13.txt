@@ -1,0 +1,20 @@
+95265690|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED: permission request unanswered); not verified||
+95264238|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED: permission request unanswered); not verified||
+95244138|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED: permission request unanswered); not verified||
+95244840|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED: permission request unanswered); not verified||
+95223390|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED: permission request unanswered); not verified||
+95225442|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED: permission request unanswered); not verified||
+95221548|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED: permission request unanswered); not verified||
+95189448|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED: permission request unanswered); not verified||
+95048982|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED: permission request unanswered); not verified||
+95185332|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED: permission request unanswered); not verified||
+95214150|UNKNOWN|not fetched: WebFetch permission denied on earlier calls, told not to retry; not verified||
+92632734|UNKNOWN|not fetched: WebFetch permission denied on earlier calls, told not to retry; not verified||
+95165862|UNKNOWN|not fetched: WebFetch permission denied on earlier calls, told not to retry; not verified||
+95090904|UNKNOWN|not fetched: WebFetch permission denied on earlier calls, told not to retry; not verified||
+95162292|UNKNOWN|not fetched: WebFetch permission denied on earlier calls, told not to retry; not verified||
+95157660|UNKNOWN|not fetched: WebFetch permission denied on earlier calls, told not to retry; not verified||
+95157924|UNKNOWN|not fetched: WebFetch permission denied on earlier calls, told not to retry; not verified||
+95152980|UNKNOWN|not fetched: WebFetch permission denied on earlier calls, told not to retry; not verified||
+95149374|UNKNOWN|not fetched: WebFetch permission denied on earlier calls, told not to retry; not verified||
+95162544|UNKNOWN|not fetched: WebFetch permission denied on earlier calls, told not to retry; not verified||

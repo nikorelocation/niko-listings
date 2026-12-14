@@ -1,0 +1,12 @@
+任务：核查 Rightmove 房源是否仍可租。你只负责你被分配的 rm_id 列表。
+对每个 rm_id：
+1. 用 WebFetch 打开 https://www.rightmove.co.uk/properties/<rm_id>?cb=<MMDDHHMM>X<序号>  （MMDDHHMM 用 12141040，序号每次递增，每次抓取都用新值，绕过缓存）。遇到 HTTP 429 就 sleep 30 后换新 cb 值重试一次。
+   WebFetch prompt：「Is this listing still available to rent? Quote verbatim any status text such as 'Let agreed', 'Under offer', 'This property is no longer available', 'has been removed', 'page not found'. Also return the address and the price per week. If the page has none of these, say 'no status text, listing looks active'.」
+2. 判定：
+ - ACTIVE：页面正常显示房源，没有 Let agreed / no longer available 字样（Under offer / Reserved 按 ACTIVE）。
+ - LET_AGREED：页面明确写了 Let agreed。
+ - REMOVED：页面明确写了房源已不可用/已下架/已移除（no longer available / has been removed），或明确 404 / page not found。
+ - UNKNOWN：抓取失败、429、超时、内容明显不是这个房源、证据含糊——一律 UNKNOWN，不能当 REMOVED。
+3. 结果为 LET_AGREED 或 REMOVED 的，必须再用另一个新 cb 值抓一次复核；两次一致才报，否则报 UNKNOWN。
+4. 把结果写入指定的 check_<组>.txt，每行：rm_id|结果|原文证据|地址|周租
+你不碰 Airtable、不碰仓库（除写你的结果文件）、不发邮件、不推送。最终回复原样回报结果文件内容。
