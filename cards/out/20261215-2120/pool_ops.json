@@ -1,0 +1,47 @@
+{
+ "add": [
+  {
+   "id": "card-1797369616416-508",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "now",
+   "image": "cards/out/20261215-2120/niko-dollar-bay-place-canary-wharf-e14.jpg",
+   "thumb": "pool/thumbs/card-1797369616416-508.jpg",
+   "created_at": "2026-12-15T21:20:16+00:00",
+   "rm_id": "96501042",
+   "address": "Dollar Bay Place, Canary Wharf",
+   "weekly": 635,
+   "folder": "20261215-2120"
+  },
+  {
+   "id": "card-1797369616488-fb5",
+   "area": "south",
+   "beds": 2,
+   "price": "mid",
+   "month": "2026-12",
+   "image": "cards/out/20261215-2120/niko-savoy-house-chelsea-creek-london-sw6.jpg",
+   "thumb": "pool/thumbs/card-1797369616488-fb5.jpg",
+   "created_at": "2026-12-15T21:20:16+00:00",
+   "rm_id": "96502443",
+   "address": "Savoy House, Chelsea Creek, London, Sw6",
+   "weekly": 981,
+   "folder": "20261215-2120"
+  },
+  {
+   "id": "card-1797369616544-538",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261215-2120/niko-dollar-bay-canary-wharf-e14.jpg",
+   "thumb": "pool/thumbs/card-1797369616544-538.jpg",
+   "created_at": "2026-12-15T21:20:16+00:00",
+   "rm_id": "96503481",
+   "address": "Dollar Bay, Canary Wharf, E14",
+   "weekly": 635,
+   "folder": "20261215-2120"
+  }
+ ],
+ "remove": []
+}

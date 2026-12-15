@@ -1,0 +1,68 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96501042",
+    "rm_id": "96501042",
+    "address": "Dollar Bay Place, Canary Wharf",
+    "postcode": "E14",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 635,
+    "monthly": "2752",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-dollar-bay-place-canary-wharf-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1797369616416-508",
+    "image_url": "cards/out/20261215-2120/niko-dollar-bay-place-canary-wharf-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96502443",
+    "rm_id": "96502443",
+    "address": "Savoy House, Chelsea Creek, London, Sw6",
+    "postcode": "SW6",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 981,
+    "monthly": "4251",
+    "avail": "12月18日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-savoy-house-chelsea-creek-london-sw6.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 2,
+      "price": "mid",
+      "month": "2026-12"
+    },
+    "saved": true,
+    "supabase_id": "card-1797369616488-fb5",
+    "image_url": "cards/out/20261215-2120/niko-savoy-house-chelsea-creek-london-sw6.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96503481",
+    "rm_id": "96503481",
+    "address": "Dollar Bay, Canary Wharf, E14",
+    "postcode": "E14",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 635,
+    "monthly": "2752",
+    "avail": "2月19日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-dollar-bay-canary-wharf-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1797369616544-538",
+    "image_url": "cards/out/20261215-2120/niko-dollar-bay-canary-wharf-e14.jpg"
+  }
+]
