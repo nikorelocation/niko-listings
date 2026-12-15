@@ -1,0 +1,75 @@
+{
+ "add": [
+  {
+   "id": "card-1797355295202-f21",
+   "area": "south",
+   "beds": 2,
+   "price": "mid",
+   "month": "2027-01",
+   "image": "cards/out/20261215-1721/niko-7a-exchange-gardens-keybridge-london-sw8.jpg",
+   "thumb": "pool/thumbs/card-1797355295202-f21.jpg",
+   "created_at": "2026-12-15T17:21:35+00:00",
+   "rm_id": "96499860",
+   "address": "7A Exchange Gardens, Keybridge London, Sw8",
+   "weekly": 831,
+   "folder": "20261215-1721"
+  },
+  {
+   "id": "card-1797355295251-fbd",
+   "area": "city",
+   "beds": 2,
+   "price": "mid",
+   "month": "now",
+   "image": "cards/out/20261215-1721/niko-city-road-eagle-point-city-road-ec1v.jpg",
+   "thumb": "pool/thumbs/card-1797355295251-fbd.jpg",
+   "created_at": "2026-12-15T17:21:35+00:00",
+   "rm_id": "96008796",
+   "address": "City Road, Eagle Point City Road, Ec1V",
+   "weekly": 808,
+   "folder": "20261215-1721"
+  },
+  {
+   "id": "card-1797355295298-b02",
+   "area": "city",
+   "beds": 2,
+   "price": "high",
+   "month": "2027-01",
+   "image": "cards/out/20261215-1721/niko-1-crown-place-liverpool-street-london-ec2a.jpg",
+   "thumb": "pool/thumbs/card-1797355295298-b02.jpg",
+   "created_at": "2026-12-15T17:21:35+00:00",
+   "rm_id": "96495375",
+   "address": "1 Crown Place, Liverpool Street, London, Ec2A",
+   "weekly": 1015,
+   "folder": "20261215-1721"
+  },
+  {
+   "id": "card-1797355295338-1dc",
+   "area": "south",
+   "beds": 2,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261215-1721/niko-carnation-way-thames-city-sw8.jpg",
+   "thumb": "pool/thumbs/card-1797355295338-1dc.jpg",
+   "created_at": "2026-12-15T17:21:35+00:00",
+   "rm_id": "96496347",
+   "address": "Carnation Way, Thames City, Sw8",
+   "weekly": 1250,
+   "folder": "20261215-1721"
+  },
+  {
+   "id": "card-1797355295376-077",
+   "area": "city",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-02",
+   "image": "cards/out/20261215-1721/niko-carrara-tower-250-city-road-ec1v.jpg",
+   "thumb": "pool/thumbs/card-1797355295376-077.jpg",
+   "created_at": "2026-12-15T17:21:35+00:00",
+   "rm_id": "169882676",
+   "address": "Carrara Tower, 250 City Road, Ec1V",
+   "weekly": 808,
+   "folder": "20261215-1721"
+  }
+ ],
+ "remove": []
+}
