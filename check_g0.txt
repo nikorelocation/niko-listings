@@ -1,0 +1,10 @@
+163476683|UNKNOWN|WebFetch blocked: permission request for https://www.rightmove.co.uk/properties/163476683 not answered (PROVENANCE_REQUIRED), page not fetched|n/a|n/a
+85949308|UNKNOWN|WebFetch blocked: permission request for https://www.rightmove.co.uk/properties/85949308 not answered (PROVENANCE_REQUIRED), page not fetched|n/a|n/a
+88595166|UNKNOWN|WebFetch blocked: permission request for https://www.rightmove.co.uk/properties/88595166 not answered (PROVENANCE_REQUIRED), page not fetched|n/a|n/a
+95739894|UNKNOWN|WebFetch blocked: permission request for https://www.rightmove.co.uk/properties/95739894 not answered (PROVENANCE_REQUIRED), page not fetched|n/a|n/a
+95949108|UNKNOWN|WebFetch blocked: permission request for https://www.rightmove.co.uk/properties/95949108 not answered (PROVENANCE_REQUIRED), page not fetched|n/a|n/a
+96006783|UNKNOWN|WebFetch blocked: permission request for https://www.rightmove.co.uk/properties/96006783 not answered (PROVENANCE_REQUIRED), page not fetched|n/a|n/a
+96106035|UNKNOWN|WebFetch blocked: permission request for https://www.rightmove.co.uk/properties/96106035 not answered (PROVENANCE_REQUIRED), page not fetched|n/a|n/a
+96171348|UNKNOWN|WebFetch blocked: permission request for https://www.rightmove.co.uk/properties/96171348 not answered (PROVENANCE_REQUIRED), page not fetched|n/a|n/a
+96200892|UNKNOWN|WebFetch blocked: permission request for https://www.rightmove.co.uk/properties/96200892 not answered (PROVENANCE_REQUIRED), page not fetched|n/a|n/a
+96276012|UNKNOWN|WebFetch blocked: permission request for https://www.rightmove.co.uk/properties/96276012 not answered (PROVENANCE_REQUIRED), page not fetched|n/a|n/a

@@ -1,0 +1,12 @@
+Task: check whether Rightmove rental listings are still available. Work dir: /home/claude/niko-listings
+For each rm_id assigned to you:
+1. WebFetch https://www.rightmove.co.uk/properties/<rm_id>?cb=<MMDDHHMM>X<n>  (use a fresh cb value every fetch; on HTTP 429 run `sleep 30` then retry once with a new cb).
+   WebFetch prompt: "Is this listing still available to rent? Quote verbatim any status text such as 'Let agreed', 'Under offer', 'This property is no longer available', 'has been removed', 'page not found'. Also return the address and the price per week. If the page has none of these, say 'no status text, listing looks active'."
+2. Classify:
+ - ACTIVE: listing displays normally, no Let agreed / no longer available text. (Under offer / Reserved = ACTIVE)
+ - LET_AGREED: page EXPLICITLY says Let agreed.
+ - REMOVED: page EXPLICITLY says no longer available / removed, or clear 404 / page not found.
+ - UNKNOWN: fetch failed, 429, timeout, content not matching this listing, or ambiguous evidence. Never treat as REMOVED.
+3. For LET_AGREED or REMOVED results, fetch again with a different new cb value; report LET_AGREED/REMOVED only if both fetches agree, otherwise UNKNOWN.
+Write results to /home/claude/niko-listings/check_<group>.txt, one line per id: rm_id|result|verbatim evidence|address|weekly rent
+Do not touch Airtable, the git repo, email or push. Your final reply: the exact file contents.
