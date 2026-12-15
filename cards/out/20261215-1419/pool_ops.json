@@ -1,0 +1,19 @@
+{
+ "add": [
+  {
+   "id": "card-1797344400384-37d",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261215-1419/niko-hobart-building-wardian-e14.jpg",
+   "thumb": "pool/thumbs/card-1797344400384-37d.jpg",
+   "created_at": "2026-12-15T14:20:00+00:00",
+   "rm_id": "96486033",
+   "address": "Hobart Building, Wardian",
+   "weekly": 692,
+   "folder": "20261215-1419"
+  }
+ ],
+ "remove": []
+}
