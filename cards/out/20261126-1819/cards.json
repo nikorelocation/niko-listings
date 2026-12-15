@@ -39,8 +39,9 @@
       "price": "mid",
       "month": "2027-02"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795717201984-e26",
-    "image_url": "cards/out/20261126-1819/niko-emblem-house-salutation-gardens-islington-london-wc1x.jpg"
+    "image_url": "cards/out/20261126-1819/niko-emblem-house-salutation-gardens-islington-london-wc1x.jpg",
+    "removed": true
   }
 ]

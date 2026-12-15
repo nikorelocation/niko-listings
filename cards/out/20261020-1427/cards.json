@@ -86,9 +86,10 @@
       "price": "mid",
       "month": "2026-10"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1792502837234-250",
-    "image_url": "https://imhlozdlohtjkdvrsylu.supabase.co/storage/v1/object/public/property-images/1792502836290-6221.jpg"
+    "image_url": "https://imhlozdlohtjkdvrsylu.supabase.co/storage/v1/object/public/property-images/1792502836290-6221.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94495206",

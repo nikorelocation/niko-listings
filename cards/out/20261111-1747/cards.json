@@ -83,8 +83,9 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794419268049-1d6",
-    "image_url": "cards/out/20261111-1747/niko-pheonix-house-oval-village-london-se11.jpg"
+    "image_url": "cards/out/20261111-1747/niko-pheonix-house-oval-village-london-se11.jpg",
+    "removed": true
   }
 ]
