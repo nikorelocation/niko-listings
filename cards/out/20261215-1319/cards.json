@@ -1,0 +1,68 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96483477",
+    "rm_id": "96483477",
+    "address": "Collet House, Nine Elms Point, 50 Wandsworth Road, Nine Elms, London, Sw8",
+    "postcode": "SW8",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 680,
+    "monthly": "2947",
+    "avail": "12月21日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-collet-house-nine-elms-point-50-wandsworth-road-nine-elms-london-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "low",
+      "month": "2026-12"
+    },
+    "saved": true,
+    "supabase_id": "card-1797340769600-fd1",
+    "image_url": "cards/out/20261215-1319/niko-collet-house-nine-elms-point-50-wandsworth-road-nine-elms-london-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96482136",
+    "rm_id": "96482136",
+    "address": "Lewis Cubitt Walk Kings Cross",
+    "postcode": "N1C",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 1038,
+    "monthly": "4498",
+    "avail": "1月5日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-lewis-cubitt-walk-kings-cross-n1c.jpg",
+    "tags": {
+      "area": "north",
+      "beds": 2,
+      "price": "high",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1797340769651-bf8",
+    "image_url": "cards/out/20261215-1319/niko-lewis-cubitt-walk-kings-cross-n1c.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/95896755",
+    "rm_id": "95896755",
+    "address": "Marsh Wall, Canary Wharf",
+    "postcode": "E14",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 692,
+    "monthly": "2999",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-marsh-wall-canary-wharf-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1797340769691-fd1",
+    "image_url": "cards/out/20261215-1319/niko-marsh-wall-canary-wharf-e14.jpg"
+  }
+]
