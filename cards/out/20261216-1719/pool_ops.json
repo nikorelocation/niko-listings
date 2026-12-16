@@ -1,0 +1,75 @@
+{
+ "add": [
+  {
+   "id": "card-1797441590793-636",
+   "area": "north",
+   "beds": 3,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261216-1719/niko-fenman-house-king-s-cross-n1c.jpg",
+   "thumb": "pool/thumbs/card-1797441590793-636.jpg",
+   "created_at": "2026-12-16T17:19:50+00:00",
+   "rm_id": "96531432",
+   "address": "Fenman House, King'S Cross, N1C",
+   "weekly": 1500,
+   "folder": "20261216-1719"
+  },
+  {
+   "id": "card-1797441590855-bea",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-01",
+   "image": "cards/out/20261216-1719/niko-amory-tower-marsh-wall-e14.jpg",
+   "thumb": "pool/thumbs/card-1797441590855-bea.jpg",
+   "created_at": "2026-12-16T17:19:50+00:00",
+   "rm_id": "96532506",
+   "address": "Amory Tower, Marsh Wall, E14",
+   "weekly": 650,
+   "folder": "20261216-1719"
+  },
+  {
+   "id": "card-1797441590905-c0e",
+   "area": "south",
+   "beds": 3,
+   "price": "low",
+   "month": "2027-01",
+   "image": "cards/out/20261216-1719/niko-wandsworth-road-london-sw8.jpg",
+   "thumb": "pool/thumbs/card-1797441590905-c0e.jpg",
+   "created_at": "2026-12-16T17:19:50+00:00",
+   "rm_id": "96533127",
+   "address": "Wandsworth Road London Sw8",
+   "weekly": 577,
+   "folder": "20261216-1719"
+  },
+  {
+   "id": "card-1797441590959-832",
+   "area": "east",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-02",
+   "image": "cards/out/20261216-1719/niko-park-drive-london-e14.jpg",
+   "thumb": "pool/thumbs/card-1797441590959-832.jpg",
+   "created_at": "2026-12-16T17:19:51+00:00",
+   "rm_id": "96534333",
+   "address": "Park Drive",
+   "weekly": 808,
+   "folder": "20261216-1719"
+  },
+  {
+   "id": "card-1797441591016-831",
+   "area": "city",
+   "beds": 3,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261216-1719/niko-carrara-tower-1-bollinder-place-london-ec1v.jpg",
+   "thumb": "pool/thumbs/card-1797441591016-831.jpg",
+   "created_at": "2026-12-16T17:19:51+00:00",
+   "rm_id": "96535062",
+   "address": "Carrara Tower, 1 Bollinder Place, London, Ec1V",
+   "weekly": 1615,
+   "folder": "20261216-1719"
+  }
+ ],
+ "remove": []
+}
