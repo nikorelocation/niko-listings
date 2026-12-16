@@ -1,0 +1,134 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96521088",
+    "rm_id": "96521088",
+    "address": "River Park Tower, Nine Elms Lane, London, Sw8",
+    "postcode": "SW8",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 1108,
+    "monthly": "4801",
+    "avail": "随时",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-river-park-tower-nine-elms-lane-london-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "high",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1797430799678-c26",
+    "image_url": "cards/out/20261216-1419/niko-river-park-tower-nine-elms-lane-london-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96520590",
+    "rm_id": "96520590",
+    "address": "Black Prince Road, London, SE1",
+    "postcode": "SE1",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 612,
+    "monthly": "2652",
+    "avail": "12月18日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-black-prince-road-london-se1.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "low",
+      "month": "2026-12"
+    },
+    "saved": true,
+    "supabase_id": "card-1797430799737-6c2",
+    "image_url": "cards/out/20261216-1419/niko-black-prince-road-london-se1.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96523368",
+    "rm_id": "96523368",
+    "address": "Principal Tower, Principal Place, Ec2A",
+    "postcode": "EC2A",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 850,
+    "monthly": "3683",
+    "avail": "2月11日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-principal-tower-principal-place-ec2a.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1797430799787-d72",
+    "image_url": "cards/out/20261216-1419/niko-principal-tower-principal-place-ec2a.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96521907",
+    "rm_id": "96521907",
+    "address": "Exchange Garden, London, Sw8",
+    "postcode": "SW8",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 692,
+    "monthly": "2999",
+    "avail": "1月11日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-exchange-garden-london-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1797430799841-691",
+    "image_url": "cards/out/20261216-1419/niko-exchange-garden-london-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96521271",
+    "rm_id": "96521271",
+    "address": "Premium Apartments",
+    "postcode": "SW8",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 1000,
+    "monthly": "4333",
+    "avail": "2月10日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-thames-city-london-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1797430799889-bf7",
+    "image_url": "cards/out/20261216-1419/niko-thames-city-london-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96523374",
+    "rm_id": "96523374",
+    "address": "Principal Tower, Principal Place, Ec2A",
+    "postcode": "EC2A",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 825,
+    "monthly": "3575",
+    "avail": "2月11日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-principal-tower-principal-place-ec2a(2)-ec2a.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1797430799942-df6",
+    "image_url": "cards/out/20261216-1419/niko-principal-tower-principal-place-ec2a(2)-ec2a.jpg"
+  }
+]
