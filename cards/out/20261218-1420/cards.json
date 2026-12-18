@@ -1,0 +1,68 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/94392930",
+    "rm_id": "94392930",
+    "address": "Wandsworth Road London Sw8",
+    "postcode": "SW8",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 646,
+    "monthly": "2799",
+    "avail": "随时",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-wandsworth-road-london-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "low",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1797603616226-8dc",
+    "image_url": "cards/out/20261218-1420/niko-wandsworth-road-london-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96550206",
+    "rm_id": "96550206",
+    "address": "Cashmere House, Leman Street, London, E1",
+    "postcode": "E1",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 923,
+    "monthly": "4000",
+    "avail": "随时",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-cashmere-house-leman-street-london-e1.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 2,
+      "price": "mid",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1797603616300-7e6",
+    "image_url": "cards/out/20261218-1420/niko-cashmere-house-leman-street-london-e1.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96586047",
+    "rm_id": "96586047",
+    "address": "One Crown Place, 19 Sun Street, London, Ec2A",
+    "postcode": "EC2A",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 831,
+    "monthly": "3601",
+    "avail": "2月17日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-one-crown-place-19-sun-street-london-ec2a.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1797603616360-c26",
+    "image_url": "cards/out/20261218-1420/niko-one-crown-place-19-sun-street-london-ec2a.jpg"
+  }
+]
