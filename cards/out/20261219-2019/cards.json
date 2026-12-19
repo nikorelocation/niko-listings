@@ -1,0 +1,46 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96610662",
+    "rm_id": "96610662",
+    "address": "West Tower, 1 Pan Peninsula Square, Canary Wharf, London, E14",
+    "postcode": "E14",
+    "bed_label": "Studio",
+    "weekly": 465,
+    "monthly": "2015",
+    "avail": "2月24日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-west-tower-1-pan-peninsula-square-canary-wharf-london-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 0,
+      "price": "low",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1797711587147-5ed",
+    "image_url": "cards/out/20261219-2019/niko-west-tower-1-pan-peninsula-square-canary-wharf-london-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96598017",
+    "rm_id": "96598017",
+    "address": "City Island Way, London, E14",
+    "postcode": "E14",
+    "bed_label": "Studio",
+    "weekly": 462,
+    "monthly": "2002",
+    "avail": "1月18日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-city-island-way-london-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 0,
+      "price": "low",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1797711587211-880",
+    "image_url": "cards/out/20261219-2019/niko-city-island-way-london-e14.jpg"
+  }
+]
