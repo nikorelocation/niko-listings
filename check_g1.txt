@@ -1,6 +1,1 @@
-165186644|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered), not fetched||
-85949308|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered), not fetched||
-94238739|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered), not fetched||
-95537709|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered), not fetched||
-95693904|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered), not fetched||
-96521088|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered), not fetched||
+96521088|UNKNOWN|WebFetch blocked (permission request not answered in time); page not fetched|?|?
