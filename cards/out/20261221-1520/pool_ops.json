@@ -1,0 +1,89 @@
+{
+ "add": [
+  {
+   "id": "card-1797866417963-463",
+   "area": "east",
+   "beds": 0,
+   "price": "low",
+   "month": "2027-03",
+   "image": "cards/out/20261221-1520/niko-merino-gardens-wapping-e1w.jpg",
+   "thumb": "pool/thumbs/card-1797866417963-463.jpg",
+   "created_at": "2026-12-21T15:20:18+00:00",
+   "rm_id": "96624528",
+   "address": "Merino Gardens, Wapping, E1W",
+   "weekly": 658,
+   "folder": "20261221-1520"
+  },
+  {
+   "id": "card-1797866418022-efa",
+   "area": "east",
+   "beds": 3,
+   "price": "high",
+   "month": "2027-02",
+   "image": "cards/out/20261221-1520/niko-marsh-wall-hampton-tower-e14.jpg",
+   "thumb": "pool/thumbs/card-1797866418022-efa.jpg",
+   "created_at": "2026-12-21T15:20:18+00:00",
+   "rm_id": "96628377",
+   "address": "Marsh Wall, Hampton Tower, E14",
+   "weekly": 1212,
+   "folder": "20261221-1520"
+  },
+  {
+   "id": "card-1797866418080-15c",
+   "area": "city",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-02",
+   "image": "cards/out/20261221-1520/niko-stage-apartments-hewett-street-hackney-london-ec2a.jpg",
+   "thumb": "pool/thumbs/card-1797866418080-15c.jpg",
+   "created_at": "2026-12-21T15:20:18+00:00",
+   "rm_id": "96625143",
+   "address": "Stage Apartments, Hewett Street, Hackney, London",
+   "weekly": 808,
+   "folder": "20261221-1520"
+  },
+  {
+   "id": "card-1797866418133-dfc",
+   "area": "south",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-02",
+   "image": "cards/out/20261221-1520/niko-prince-of-wales-drive-london-sw11.jpg",
+   "thumb": "pool/thumbs/card-1797866418133-dfc.jpg",
+   "created_at": "2026-12-21T15:20:18+00:00",
+   "rm_id": "96628464",
+   "address": "Prince Of Wales Drive",
+   "weekly": 725,
+   "folder": "20261221-1520"
+  },
+  {
+   "id": "card-1797866418190-ed8",
+   "area": "east",
+   "beds": 3,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261221-1520/niko-marsh-wall-canary-wharf-e14.jpg",
+   "thumb": "pool/thumbs/card-1797866418190-ed8.jpg",
+   "created_at": "2026-12-21T15:20:18+00:00",
+   "rm_id": "96624282",
+   "address": "Marsh Wall, Canary Wharf",
+   "weekly": 1154,
+   "folder": "20261221-1520"
+  },
+  {
+   "id": "card-1797866418246-574",
+   "area": "east",
+   "beds": 0,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261221-1520/niko-pan-peninsula-canary-wharf-e14.jpg",
+   "thumb": "pool/thumbs/card-1797866418246-574.jpg",
+   "created_at": "2026-12-21T15:20:18+00:00",
+   "rm_id": "92988708",
+   "address": "Pan Peninsula, Canary Wharf, E14",
+   "weekly": 485,
+   "folder": "20261221-1520"
+  }
+ ],
+ "remove": []
+}

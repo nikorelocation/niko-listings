@@ -1,0 +1,134 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96624528",
+    "rm_id": "96624528",
+    "address": "Merino Gardens, Wapping, E1W",
+    "postcode": "E1W",
+    "bed_label": "Studio",
+    "weekly": 658,
+    "monthly": "2851",
+    "avail": "3月3日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-merino-gardens-wapping-e1w.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 0,
+      "price": "low",
+      "month": "2027-03"
+    },
+    "saved": true,
+    "supabase_id": "card-1797866417963-463",
+    "image_url": "cards/out/20261221-1520/niko-merino-gardens-wapping-e1w.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96628377",
+    "rm_id": "96628377",
+    "address": "Marsh Wall, Hampton Tower, E14",
+    "postcode": "E14",
+    "bed_label": "3 Bed 2 Bath",
+    "weekly": 1212,
+    "monthly": "5252",
+    "avail": "2月4日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-marsh-wall-hampton-tower-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 3,
+      "price": "high",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1797866418022-efa",
+    "image_url": "cards/out/20261221-1520/niko-marsh-wall-hampton-tower-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96625143",
+    "rm_id": "96625143",
+    "address": "Stage Apartments, Hewett Street, Hackney, London",
+    "postcode": "EC2A",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 808,
+    "monthly": "3501",
+    "avail": "2月21日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-stage-apartments-hewett-street-hackney-london-ec2a.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1797866418080-15c",
+    "image_url": "cards/out/20261221-1520/niko-stage-apartments-hewett-street-hackney-london-ec2a.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96628464",
+    "rm_id": "96628464",
+    "address": "Prince Of Wales Drive",
+    "postcode": "SW11",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 725,
+    "monthly": "3142",
+    "avail": "2月22日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-prince-of-wales-drive-london-sw11.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1797866418133-dfc",
+    "image_url": "cards/out/20261221-1520/niko-prince-of-wales-drive-london-sw11.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96624282",
+    "rm_id": "96624282",
+    "address": "Marsh Wall, Canary Wharf",
+    "postcode": "E14",
+    "bed_label": "3 Bed 2 Bath",
+    "weekly": 1154,
+    "monthly": "5001",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-marsh-wall-canary-wharf-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 3,
+      "price": "high",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1797866418190-ed8",
+    "image_url": "cards/out/20261221-1520/niko-marsh-wall-canary-wharf-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/92988708",
+    "rm_id": "92988708",
+    "address": "Pan Peninsula, Canary Wharf, E14",
+    "postcode": "E14",
+    "bed_label": "Studio",
+    "weekly": 485,
+    "monthly": "2102",
+    "avail": "2月20日",
+    "furnish": "不带家具",
+    "agent": "",
+    "card": "niko-pan-peninsula-canary-wharf-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 0,
+      "price": "low",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1797866418246-574",
+    "image_url": "cards/out/20261221-1520/niko-pan-peninsula-canary-wharf-e14.jpg"
+  }
+]
