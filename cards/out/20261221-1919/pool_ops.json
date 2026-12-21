@@ -1,0 +1,61 @@
+{
+ "add": [
+  {
+   "id": "card-1797880803656-f58",
+   "area": "city",
+   "beds": 3,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261221-1919/niko-carrara-tower-1-bollinder-place-london-ec1v.jpg",
+   "thumb": "pool/thumbs/card-1797880803656-f58.jpg",
+   "created_at": "2026-12-21T19:20:03+00:00",
+   "rm_id": "96227523",
+   "address": "Carrara Tower, 1 Bollinder Place, London, Ec1V",
+   "weekly": 1385,
+   "folder": "20261221-1919"
+  },
+  {
+   "id": "card-1797880803714-ad3",
+   "area": "east",
+   "beds": 2,
+   "price": "mid",
+   "month": "2027-02",
+   "image": "cards/out/20261221-1919/niko-kensington-apartments-aldgate-e1.jpg",
+   "thumb": "pool/thumbs/card-1797880803714-ad3.jpg",
+   "created_at": "2026-12-21T19:20:03+00:00",
+   "rm_id": "96644871",
+   "address": "Kensington Apartments, Aldgate, E1",
+   "weekly": 808,
+   "folder": "20261221-1919"
+  },
+  {
+   "id": "card-1797880803776-b1f",
+   "area": "east",
+   "beds": 2,
+   "price": "mid",
+   "month": "2027-03",
+   "image": "cards/out/20261221-1919/niko-landmark-pinnacle-marsh-wall-e14.jpg",
+   "thumb": "pool/thumbs/card-1797880803776-b1f.jpg",
+   "created_at": "2026-12-21T19:20:03+00:00",
+   "rm_id": "96640698",
+   "address": "Canary Wharf Jubilee 0.5 mile",
+   "weekly": 845,
+   "folder": "20261221-1919"
+  },
+  {
+   "id": "card-1797880803836-fe7",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "now",
+   "image": "cards/out/20261221-1919/niko-manilla-street-the-bellamy-london-e14.jpg",
+   "thumb": "pool/thumbs/card-1797880803836-fe7.jpg",
+   "created_at": "2026-12-21T19:20:03+00:00",
+   "rm_id": "96643707",
+   "address": "Manilla Street, The Bellamy, London, E14",
+   "weekly": 600,
+   "folder": "20261221-1919"
+  }
+ ],
+ "remove": []
+}

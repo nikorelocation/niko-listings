@@ -1,0 +1,90 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96227523",
+    "rm_id": "96227523",
+    "address": "Carrara Tower, 1 Bollinder Place, London, Ec1V",
+    "postcode": "EC1V",
+    "bed_label": "3 Bed 3 Bath",
+    "weekly": 1385,
+    "monthly": "6002",
+    "avail": "随时",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-carrara-tower-1-bollinder-place-london-ec1v.jpg",
+    "tags": {
+      "area": "city",
+      "beds": 3,
+      "price": "high",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1797880803656-f58",
+    "image_url": "cards/out/20261221-1919/niko-carrara-tower-1-bollinder-place-london-ec1v.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96644871",
+    "rm_id": "96644871",
+    "address": "Kensington Apartments, Aldgate, E1",
+    "postcode": "E1",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 808,
+    "monthly": "3501",
+    "avail": "2月18日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-kensington-apartments-aldgate-e1.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 2,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1797880803714-ad3",
+    "image_url": "cards/out/20261221-1919/niko-kensington-apartments-aldgate-e1.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96640698",
+    "rm_id": "96640698",
+    "address": "Canary Wharf Jubilee 0.5 mile",
+    "postcode": "E14",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 845,
+    "monthly": "3662",
+    "avail": "3月4日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-landmark-pinnacle-marsh-wall-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 2,
+      "price": "mid",
+      "month": "2027-03"
+    },
+    "saved": true,
+    "supabase_id": "card-1797880803776-b1f",
+    "image_url": "cards/out/20261221-1919/niko-landmark-pinnacle-marsh-wall-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96643707",
+    "rm_id": "96643707",
+    "address": "Manilla Street, The Bellamy, London, E14",
+    "postcode": "E14",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 600,
+    "monthly": "2600",
+    "avail": "随时",
+    "furnish": "不带家具",
+    "agent": "",
+    "card": "niko-manilla-street-the-bellamy-london-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1797880803836-fe7",
+    "image_url": "cards/out/20261221-1919/niko-manilla-street-the-bellamy-london-e14.jpg"
+  }
+]
