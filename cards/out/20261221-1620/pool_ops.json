@@ -1,0 +1,19 @@
+{
+ "add": [
+  {
+   "id": "card-1797870019076-bb3",
+   "area": "north",
+   "beds": 2,
+   "price": "high",
+   "month": "2027-02",
+   "image": "cards/out/20261221-1620/niko-grand-central-apartments-king-s-cross-nw1.jpg",
+   "thumb": "pool/thumbs/card-1797870019076-bb3.jpg",
+   "created_at": "2026-12-21T16:20:19+00:00",
+   "rm_id": "139115414",
+   "address": "Grand Central Apartments, King'S Cross, Nw1",
+   "weekly": 1038,
+   "folder": "20261221-1620"
+  }
+ ],
+ "remove": []
+}
