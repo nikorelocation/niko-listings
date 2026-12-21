@@ -127,8 +127,9 @@
       "price": "low",
       "month": "2027-02"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1796667620985-452",
-    "image_url": "cards/out/20261207-1820/niko-belvedere-row-white-city-living-london-w12.jpg"
+    "image_url": "cards/out/20261207-1820/niko-belvedere-row-white-city-living-london-w12.jpg",
+    "removed": true
   }
 ]

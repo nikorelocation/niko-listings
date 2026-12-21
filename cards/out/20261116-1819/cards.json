@@ -17,9 +17,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794853213523-734",
-    "image_url": "cards/out/20261116-1819/niko-newnton-close-skylark-point-n4.jpg"
+    "image_url": "cards/out/20261116-1819/niko-newnton-close-skylark-point-n4.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/93641700",

@@ -149,8 +149,9 @@
       "price": "high",
       "month": "2027-02"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1797283492541-69e",
-    "image_url": "cards/out/20261214-2124/niko-legacy-building-embassy-gardens-london-sw11.jpg"
+    "image_url": "cards/out/20261214-2124/niko-legacy-building-embassy-gardens-london-sw11.jpg",
+    "removed": true
   }
 ]
