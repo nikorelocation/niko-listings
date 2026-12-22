@@ -1,20 +1,20 @@
-130076864|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-131976806|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-139454372|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-147742478|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-149429912|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-161932562|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-165186644|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-165960974|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-166282694|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-169454888|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-169882676|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-170191256|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-170191262|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-170191970|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-170207528|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-170565692|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-174610322|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-94238739|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-95537709|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
-95693904|UNKNOWN|WebFetch 被拦截 PROVENANCE_REQUIRED（用户未及时批准权限），未抓取|-|-
+123323162|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+130076864|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+131976806|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+138392822|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+139115414|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+139454372|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+147742478|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+149429912|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+157133108|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+161932562|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+165960974|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+166282694|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+166889420|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+169454888|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+169882676|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+170191256|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+170191262|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+170191970|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+170207528|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+170565692|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-

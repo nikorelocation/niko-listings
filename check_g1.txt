@@ -1,1 +1,6 @@
-96521088|UNKNOWN|WebFetch blocked (permission request not answered in time); page not fetched|?|?
+174610322|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not granted); page not fetched|N/A|N/A
+95507577|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not granted); page not fetched|N/A|N/A
+95537709|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not granted); page not fetched|N/A|N/A
+95693904|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not granted); page not fetched|N/A|N/A
+96423489|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not granted); page not fetched|N/A|N/A
+96559170|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not granted); page not fetched|N/A|N/A
