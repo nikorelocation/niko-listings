@@ -1,0 +1,90 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96650796",
+    "rm_id": "96650796",
+    "address": "Stratosphere Tower, 55 Great Eastern Road, Stratford, London, E15",
+    "postcode": "E15",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 685,
+    "monthly": "2968",
+    "avail": "1月4日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-stratosphere-tower-55-great-eastern-road-stratford-london-e15.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 2,
+      "price": "low",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1797942007506-7ca",
+    "image_url": "cards/out/20261222-1219/niko-stratosphere-tower-55-great-eastern-road-stratford-london-e15.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96652881",
+    "rm_id": "96652881",
+    "address": "Park Drive",
+    "postcode": "E14",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 877,
+    "monthly": "3800",
+    "avail": "3月5日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-park-drive-london-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-03"
+    },
+    "saved": true,
+    "supabase_id": "card-1797942007569-914",
+    "image_url": "cards/out/20261222-1219/niko-park-drive-london-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/95566380",
+    "rm_id": "95566380",
+    "address": "George Wharf, London, Sw8",
+    "postcode": "SW8",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 519,
+    "monthly": "2249",
+    "avail": "1月11日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-st-george-wharf-london-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 1,
+      "price": "low",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1797942007622-e9f",
+    "image_url": "cards/out/20261222-1219/niko-st-george-wharf-london-sw8.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96652425",
+    "rm_id": "96652425",
+    "address": "Thames City, Carnation Way, London, Sw8",
+    "postcode": "SW8",
+    "bed_label": "3 Bed 2 Bath",
+    "weekly": 1442,
+    "monthly": "6249",
+    "avail": "2月23日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-thames-city-carnation-way-london-sw8.jpg",
+    "tags": {
+      "area": "south",
+      "beds": 3,
+      "price": "high",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1797942007673-1c2",
+    "image_url": "cards/out/20261222-1219/niko-thames-city-carnation-way-london-sw8.jpg"
+  }
+]
