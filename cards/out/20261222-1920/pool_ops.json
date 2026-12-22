@@ -1,0 +1,33 @@
+{
+ "add": [
+  {
+   "id": "card-1797967211308-022",
+   "area": "east",
+   "beds": 2,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261222-1920/niko-fairwater-house-royal-wharf-london-e16.jpg",
+   "thumb": "pool/thumbs/card-1797967211308-022.jpg",
+   "created_at": "2026-12-22T19:20:11+00:00",
+   "rm_id": "123323162",
+   "address": "Fairwater House, Royal Wharf, London, E16",
+   "weekly": 612,
+   "folder": "20261222-1920"
+  },
+  {
+   "id": "card-1797967211354-057",
+   "area": "south",
+   "beds": 2,
+   "price": "mid",
+   "month": "2027-03",
+   "image": "cards/out/20261222-1920/niko-damac-tower-bondway-nine-elms-london-sw8.jpg",
+   "thumb": "pool/thumbs/card-1797967211354-057.jpg",
+   "created_at": "2026-12-22T19:20:11+00:00",
+   "rm_id": "166889420",
+   "address": "Damac Tower, Bondway, Nine Elms, London, Sw8",
+   "weekly": 1000,
+   "folder": "20261222-1920"
+  }
+ ],
+ "remove": []
+}
