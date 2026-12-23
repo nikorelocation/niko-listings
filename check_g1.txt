@@ -1,6 +1,18 @@
-174610322|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not granted); page not fetched|N/A|N/A
-95507577|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not granted); page not fetched|N/A|N/A
-95537709|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not granted); page not fetched|N/A|N/A
-95693904|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not granted); page not fetched|N/A|N/A
-96423489|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not granted); page not fetched|N/A|N/A
-96559170|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not granted); page not fetched|N/A|N/A
+167013011|LET_AGREED|LET AGREED (两次一致)|Riverlight Two, Riverlight Quay, London, SW11|£762 pw
+169882676|LET_AGREED|LET AGREED (两次一致)|Carrara Tower, 250 City Road, EC1V|£808 pw
+170128727|UNKNOWN|WebFetch 失败 (429 后重试仍 client_error，未取得页面)||
+170128847|UNKNOWN|WebFetch 失败 (client_error，未取得页面，重试一次同样)||
+170131397|UNKNOWN|WebFetch 失败 (429 后重试 client_error，未取得页面)||
+170135165|UNKNOWN|WebFetch 失败 (429 后重试 client_error，未取得页面)||
+170135207|UNKNOWN|WebFetch 失败 (429 后重试 client_error，未取得页面)||
+170167721|UNKNOWN|WebFetch 失败 (client_error，重试同样，未取得页面)||
+170191997|UNKNOWN|WebFetch 失败 (client_error，重试同样，未取得页面)||
+170823503|ACTIVE|no status text, listing looks active|Bagshaw Building, Wardian, Canary Wharf, London, E14|£1,223 pw
+171863633|ACTIVE|no status text (仅 "Reduced today" 价格标注)|Stratosphere Tower, Stratford, E15|£658 pw
+172348829|ACTIVE|no status text, listing looks active|Pan Peninsula Square, Tower Hamlets, London, E14|£438 pw
+95507577|LET_AGREED|LET AGREED (两次一致)|One Thames Quay, London, E14|£681 pw
+95537709|UNKNOWN|WebFetch 失败 (client_error，未取得页面)||
+95693904|LET_AGREED|LET AGREED (两次一致)|Houndsditch London EC3A (One Bishopsgate Plaza)|£985 pw
+96008796|LET_AGREED|LET AGREED (两次一致)|City Road, Eagle Point City Road, EC1V|£808 pw
+96423489|LET_AGREED|LET AGREED (两次一致)|Plimsoll Building, 1 Handyside Street, London N1C|£923 pw
+96559170|LET_AGREED|LET AGREED (两次一致)|Legacy Tower, London E15|£646 pw

@@ -1,20 +1,19 @@
-123323162|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-130076864|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-131976806|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-138392822|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-139115414|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-139454372|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-147742478|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-149429912|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-157133108|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-161932562|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-165960974|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-166282694|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-166889420|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-169454888|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-169882676|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-170191256|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-170191262|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-170191970|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-170207528|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
-170565692|UNKNOWN|WebFetch blocked: permission request unanswered (PROVENANCE_REQUIRED), page not fetched|-|-
+126537245|ACTIVE|no status text, listing looks active|Riverlight Three, Riverlight Quay, London, SW11|£1,038 pw
+132139367|ACTIVE|no status text, listing looks active (Let available date: Now)|Valencia Tower, 250 City Road, EC1V|£1,027 pw
+140518505|ACTIVE|no status text, listing looks active|Lillie Square, West Brompton, London, SW6|£750 pw
+142020893|ACTIVE|no status text, listing looks active (Let available date: Now)|Keybridge Tower, Exchange Gardens, London, SW8|£981 pw
+146141897|ACTIVE|no status text, listing looks active (Let available date: Now)|One Thames City, Nine Elms, London, SW8|£3,115 pw
+146235779|ACTIVE|no status text, listing looks active (Let available date: Now)|NEO Bankside, Sumner Street, Southbank, SE1|£669 pw
+150685211|UNKNOWN|WebFetch failed twice (client_error, nothing retrieved; no explicit 404/removed text)||
+157412045|ACTIVE|no status text, listing looks active (Let available date: Ask agent)|Chelsea Creek, Fulham, SW6|£577 pw
+159025073|ACTIVE|no status text, listing looks active (Let available date: 26/01/2027)|Saffron Wharf, London Dock, London, E1W|£946 pw
+160450355|ACTIVE|no status text, listing looks active|Modena House, London City Island, London, E14|£525 pw
+161738987|ACTIVE|no status text, listing looks active (Reduced on 17/12/2026)|Gladwin Tower, Nine Elms Point, Vauxhall, London, SW8|£1,269 pw
+162614891|ACTIVE|no status text, listing looks active (Reduced on 06/11/2026)|Harcourt Tower, South Quay Plaza, E14|£923 pw
+163553897|LET_AGREED|"LET AGREED" (confirmed on 2 fetches, cb X18 and X19)|Charrington Tower, New Providence Wharf, London, E14|£554 pw
+163878527|LET_AGREED|"LET AGREED" (confirmed on 2 fetches, cb X20 and X21)|Pullman House, Wembley Park Gardens, Wembley, HA9|£438 pw
+164582975|LET_AGREED|"LET AGREED" (confirmed on 2 fetches, cb X22 and X23)|Hampton Tower, 75 Marsh Wall, South Quay Plaza, E14|£692 pw
+164600399|ACTIVE|no status text, listing looks active (Let available date: 08/01/2027; Reduced on 16/11/2026)|Blackfriars Road, London, SE1 (One Blackfriars)|£854 pw
+166501781|ACTIVE|no status text, listing looks active (Let available date: Now)|Balmoral House, Earls Way, London, SE1|£1,142 pw
+166582091|ACTIVE|no status text, listing looks active|Pan Peninsula Square, Tower Hamlets, London, E14|£715 pw
+166589135|ACTIVE|no status text, listing looks active (Added on 18/12/2026)|Marsh Wall, Canary Wharf, E14|£900 pw
