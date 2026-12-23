@@ -1,0 +1,75 @@
+{
+ "add": [
+  {
+   "id": "card-1798028430731-1f5",
+   "area": "south",
+   "beds": 2,
+   "price": "low",
+   "month": "2027-01",
+   "image": "cards/out/20261223-1220/niko-st-george-wharf-london-sw8.jpg",
+   "thumb": "pool/thumbs/card-1798028430731-1f5.jpg",
+   "created_at": "2026-12-23T12:20:30+00:00",
+   "rm_id": "96680910",
+   "address": "George Wharf, London, Sw8",
+   "weekly": 692,
+   "folder": "20261223-1220"
+  },
+  {
+   "id": "card-1798028430792-862",
+   "area": "city",
+   "beds": 2,
+   "price": "mid",
+   "month": "2027-01",
+   "image": "cards/out/20261223-1220/niko-belvedere-road-london-se1.jpg",
+   "thumb": "pool/thumbs/card-1798028430792-862.jpg",
+   "created_at": "2026-12-23T12:20:30+00:00",
+   "rm_id": "96675129",
+   "address": "Belvedere Road, London, SE1",
+   "weekly": 785,
+   "folder": "20261223-1220"
+  },
+  {
+   "id": "card-1798028430838-d8b",
+   "area": "south",
+   "beds": 2,
+   "price": "mid",
+   "month": "2027-03",
+   "image": "cards/out/20261223-1220/niko-westwood-building-4-lockgate-road-london-sw6.jpg",
+   "thumb": "pool/thumbs/card-1798028430838-d8b.jpg",
+   "created_at": "2026-12-23T12:20:30+00:00",
+   "rm_id": "96678216",
+   "address": "Westwood Building, 4 Lockgate Road, London Sw6",
+   "weekly": 877,
+   "folder": "20261223-1220"
+  },
+  {
+   "id": "card-1798028430895-baf",
+   "area": "east",
+   "beds": 0,
+   "price": "low",
+   "month": "now",
+   "image": "cards/out/20261223-1220/niko-bagshaw-building-1-wards-place-london-e14.jpg",
+   "thumb": "pool/thumbs/card-1798028430895-baf.jpg",
+   "created_at": "2026-12-23T12:20:30+00:00",
+   "rm_id": "96674622",
+   "address": "Bagshaw Building, 1 Wards Place, London, E14",
+   "weekly": 577,
+   "folder": "20261223-1220"
+  },
+  {
+   "id": "card-1798028430956-5c4",
+   "area": "east",
+   "beds": 0,
+   "price": "low",
+   "month": "2027-02",
+   "image": "cards/out/20261223-1220/niko-north-boulevard-12-baltimore-wharf-canary-wharf-london-e14.jpg",
+   "thumb": "pool/thumbs/card-1798028430956-5c4.jpg",
+   "created_at": "2026-12-23T12:20:31+00:00",
+   "rm_id": "96257532",
+   "address": "12 Baltimore Wharf, Canary Wharf, London, E14",
+   "weekly": 435,
+   "folder": "20261223-1220"
+  }
+ ],
+ "remove": []
+}
