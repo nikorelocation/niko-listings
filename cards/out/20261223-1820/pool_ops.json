@@ -1,0 +1,75 @@
+{
+ "add": [
+  {
+   "id": "card-1798050042169-0e0",
+   "area": "east",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-01",
+   "image": "cards/out/20261223-1820/niko-the-bellamy-manilla-street-london-e14.jpg",
+   "thumb": "pool/thumbs/card-1798050042169-0e0.jpg",
+   "created_at": "2026-12-23T18:20:42+00:00",
+   "rm_id": "96697710",
+   "address": "The Bellamy, Manilla Street, London, E14",
+   "weekly": 623,
+   "folder": "20261223-1820"
+  },
+  {
+   "id": "card-1798050042247-c4a",
+   "area": "city",
+   "beds": 2,
+   "price": "mid",
+   "month": "now",
+   "image": "cards/out/20261223-1820/niko-west-block-waterloo-se1.jpg",
+   "thumb": "pool/thumbs/card-1798050042247-c4a.jpg",
+   "created_at": "2026-12-23T18:20:42+00:00",
+   "rm_id": "96698793",
+   "address": "West Block Waterloo",
+   "weekly": 762,
+   "folder": "20261223-1820"
+  },
+  {
+   "id": "card-1798050042309-11a",
+   "area": "west",
+   "beds": 1,
+   "price": "mid",
+   "month": "2026-12",
+   "image": "cards/out/20261223-1820/niko-cascade-apartments-white-city-w12.jpg",
+   "thumb": "pool/thumbs/card-1798050042309-11a.jpg",
+   "created_at": "2026-12-23T18:20:42+00:00",
+   "rm_id": "96698085",
+   "address": "Cascade Apartments, White City",
+   "weekly": 750,
+   "folder": "20261223-1820"
+  },
+  {
+   "id": "card-1798050042368-09b",
+   "area": "city",
+   "beds": 2,
+   "price": "mid",
+   "month": "2027-02",
+   "image": "cards/out/20261223-1820/niko-neo-bankside-holland-street-london-se1.jpg",
+   "thumb": "pool/thumbs/card-1798050042368-09b.jpg",
+   "created_at": "2026-12-23T18:20:42+00:00",
+   "rm_id": "96697656",
+   "address": "Neo Bankside, Holland Street, London, SE1",
+   "weekly": 990,
+   "folder": "20261223-1820"
+  },
+  {
+   "id": "card-1798050042435-696",
+   "area": "south",
+   "beds": 1,
+   "price": "low",
+   "month": "2027-03",
+   "image": "cards/out/20261223-1820/niko-brent-house-nine-elms-wandsworth-road-london-sw8.jpg",
+   "thumb": "pool/thumbs/card-1798050042435-696.jpg",
+   "created_at": "2026-12-23T18:20:42+00:00",
+   "rm_id": "96698115",
+   "address": "Brent House, Nine Elms, Wandsworth Road, London, Sw8",
+   "weekly": 692,
+   "folder": "20261223-1820"
+  }
+ ],
+ "remove": []
+}
