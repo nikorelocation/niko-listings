@@ -1,0 +1,10 @@
+96639885|UNKNOWN|WebFetch blocked: PROVENANCE_REQUIRED (permission request unanswered), page not fetched|-|-
+96643707|UNKNOWN|WebFetch blocked: PROVENANCE_REQUIRED (permission request unanswered), page not fetched|-|-
+96644871|UNKNOWN|WebFetch blocked: PROVENANCE_REQUIRED (permission request unanswered), page not fetched|-|-
+96652425|UNKNOWN|WebFetch blocked: PROVENANCE_REQUIRED (permission request unanswered), page not fetched|-|-
+96652881|UNKNOWN|WebFetch blocked: PROVENANCE_REQUIRED (permission request unanswered), page not fetched|-|-
+96653463|UNKNOWN|WebFetch blocked: PROVENANCE_REQUIRED (permission request unanswered), page not fetched|-|-
+96656517|UNKNOWN|WebFetch blocked: PROVENANCE_REQUIRED (permission request unanswered), page not fetched|-|-
+96657237|UNKNOWN|WebFetch blocked: PROVENANCE_REQUIRED (permission request unanswered), page not fetched|-|-
+96658281|UNKNOWN|WebFetch blocked: PROVENANCE_REQUIRED (permission request unanswered), page not fetched|-|-
+96661089|UNKNOWN|WebFetch blocked: PROVENANCE_REQUIRED (permission request unanswered), page not fetched|-|-

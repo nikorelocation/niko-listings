@@ -1,11 +1,7 @@
-任务：核查 Rightmove 房源是否仍可租。你只负责分给你的 rm_id 列表（见 prompt 里的文件）。
-对每个 rm_id，用 WebFetch 打开 https://www.rightmove.co.uk/properties/<rm_id>?cb=<MMDDHHMM>X<序号>  （cb 每次用新值绕过缓存；遇到 HTTP 429 先 sleep 30，换新 cb 重试一次）。
-WebFetch prompt：「Is this listing still available to rent? Quote verbatim any status text such as 'Let agreed', 'Under offer', 'This property is no longer available', 'has been removed', 'page not found'. Also return the address and the price per week. If the page has none of these, say 'no status text, listing looks active'.」
-判定：
-- ACTIVE：页面正常显示房源，没有 Let agreed / no longer available 字样。
-- LET_AGREED：页面明确写了 Let agreed（Under offer / Reserved 按 ACTIVE）。
-- REMOVED：页面明确写了房源已不可用/已下架/已移除，或明确 404 / page not found。
-- UNKNOWN：抓取失败、429、超时、内容明显不是这个房源、证据含糊——一律 UNKNOWN，不能当 REMOVED。
-结果为 LET_AGREED 或 REMOVED 的，必须用另一个新 cb 值再抓一次复核；两次一致才报，否则 UNKNOWN。
-结果写进你负责的 check_<组>.txt（绝对路径见 prompt），每行 rm_id|结果|原文证据|地址|周租。
-不碰 Airtable、仓库、邮件、推送。最后原样回报文件内容。
+任务：检查 Rightmove 房源是否仍可租。对你负责的每个 rm_id：
+1. 用 WebFetch 打开 https://www.rightmove.co.uk/properties/<rm_id>?cb=<MMDDHHMM>X<序号> （cb 每次用新值；遇到 HTTP 429 就 sleep 30 后换新 cb 重试一次）。
+WebFetch prompt: "Is this listing still available to rent? Quote verbatim any status text such as 'Let agreed', 'Under offer', 'This property is no longer available', 'has been removed', 'page not found'. Also return the address and the price per week. If the page has none of these, say 'no status text, listing looks active'."
+2. 判定: ACTIVE(页面正常无 Let agreed/no longer available 字样); LET_AGREED(页面明确写 Let agreed；Under offer/Reserved 算 ACTIVE); REMOVED(明确写已不可用/已下架/已移除，或明确 404/page not found); UNKNOWN(抓取失败/429/超时/内容明显不是该房源/证据含糊——一律UNKNOWN，不能当REMOVED)。
+3. 结果为 LET_AGREED 或 REMOVED 的，必须用另一个新 cb 值再抓一次复核；两次一致才报，不一致报 UNKNOWN。
+4. 写文件 /home/claude/niko-listings/check_<组号>.txt，每行 rm_id|结果|原文证据|地址|周租。
+不碰 Airtable、仓库、邮件、推送。最终原样回报文件内容。被拒绝的地址不要换 curl 绕。
