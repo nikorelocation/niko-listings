@@ -1,0 +1,5 @@
+95693904|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered), page not fetched|?|?
+96423489|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered), page not fetched|?|?
+95507577|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered), page not fetched|?|?
+169882676|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered), page not fetched|?|?
+95537709|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered), page not fetched|?|?
