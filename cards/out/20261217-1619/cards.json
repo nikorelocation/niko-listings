@@ -17,8 +17,9 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1797524394306-bc3",
-    "image_url": "cards/out/20261217-1619/niko-legacy-tower-london-e15.jpg"
+    "image_url": "cards/out/20261217-1619/niko-legacy-tower-london-e15.jpg",
+    "removed": true
   }
 ]

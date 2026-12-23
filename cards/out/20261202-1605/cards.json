@@ -149,9 +149,10 @@
       "price": "mid",
       "month": "2027-02"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1796227532556-501",
-    "image_url": "cards/out/20261202-1605/niko-riverlight-two-riverlight-quay-london-sw11.jpg"
+    "image_url": "cards/out/20261202-1605/niko-riverlight-two-riverlight-quay-london-sw11.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/96065694",
