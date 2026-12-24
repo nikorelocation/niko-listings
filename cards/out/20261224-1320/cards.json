@@ -1,0 +1,46 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/94313715",
+    "rm_id": "94313715",
+    "address": "Satin House, 15 Piazza Walk, Aldgate, London E1",
+    "postcode": "E1",
+    "bed_label": "3 Bed 3 Bath",
+    "weekly": 1385,
+    "monthly": "6002",
+    "avail": "随时",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-satin-house-15-piazza-walk-aldgate-london-e1.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 3,
+      "price": "high",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1798118449225-bce",
+    "image_url": "cards/out/20261224-1320/niko-satin-house-15-piazza-walk-aldgate-london-e1.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96549804",
+    "rm_id": "96549804",
+    "address": "Cashmere House, Leman Street, London, E1",
+    "postcode": "E1",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 750,
+    "monthly": "3250",
+    "avail": "2月3日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-cashmere-house-leman-street-london-e1.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1798118449290-247",
+    "image_url": "cards/out/20261224-1320/niko-cashmere-house-leman-street-london-e1.jpg"
+  }
+]
