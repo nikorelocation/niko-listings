@@ -1,0 +1,20 @@
+94745955|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered)||
+94766667|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered)||
+94777275|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered)||
+94778283|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered)||
+94795467|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered)||
+94805565|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered)||
+94807263|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered)||
+94809195|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered)||
+94820157|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered)||
+94821477|UNKNOWN|WebFetch blocked (PROVENANCE_REQUIRED, permission not answered)||
+94839555|UNKNOWN|not fetched (WebFetch permission blocked for earlier URLs, told not to retry)||
+94840131|UNKNOWN|not fetched (WebFetch permission blocked for earlier URLs, told not to retry)||
+94844331|UNKNOWN|not fetched (WebFetch permission blocked for earlier URLs, told not to retry)||
+94852509|UNKNOWN|not fetched (WebFetch permission blocked for earlier URLs, told not to retry)||
+94854363|UNKNOWN|not fetched (WebFetch permission blocked for earlier URLs, told not to retry)||
+94901403|UNKNOWN|not fetched (WebFetch permission blocked for earlier URLs, told not to retry)||
+94928379|UNKNOWN|not fetched (WebFetch permission blocked for earlier URLs, told not to retry)||
+94931919|UNKNOWN|not fetched (WebFetch permission blocked for earlier URLs, told not to retry)||
+94934637|UNKNOWN|not fetched (WebFetch permission blocked for earlier URLs, told not to retry)||
+94959939|UNKNOWN|not fetched (WebFetch permission blocked for earlier URLs, told not to retry)||
