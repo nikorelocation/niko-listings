@@ -1,0 +1,112 @@
+[
+  {
+    "link": "https://www.rightmove.co.uk/properties/96772488",
+    "rm_id": "96772488",
+    "address": "Baltimore Wharf, London, E14.",
+    "postcode": "E14",
+    "bed_label": "3 Bed 2 Bath",
+    "weekly": 1500,
+    "monthly": "6500",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-baltimore-wharf-london-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 3,
+      "price": "high",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1798294801816-8d1",
+    "image_url": "cards/out/20261226-1419/niko-baltimore-wharf-london-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96772530",
+    "rm_id": "96772530",
+    "address": "3 Pan Peninsula Square, London, E14",
+    "postcode": "E14",
+    "bed_label": "1 Bed 1 Bath",
+    "weekly": 600,
+    "monthly": "2600",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-pan-peninsula-3-pan-peninsula-square-london-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 1,
+      "price": "low",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1798294801882-87f",
+    "image_url": "cards/out/20261226-1419/niko-pan-peninsula-3-pan-peninsula-square-london-e14.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96770277",
+    "rm_id": "96770277",
+    "address": "SOHO House gym, pool and spa included",
+    "postcode": "W12",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 922,
+    "monthly": "3995",
+    "avail": "1月8日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-television-centre-5-wood-crescent-white-city-london-w12.jpg",
+    "tags": {
+      "area": "west",
+      "beds": 2,
+      "price": "mid",
+      "month": "2027-01"
+    },
+    "saved": true,
+    "supabase_id": "card-1798294801933-4e9",
+    "image_url": "cards/out/20261226-1419/niko-television-centre-5-wood-crescent-white-city-london-w12.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96772455",
+    "rm_id": "96772455",
+    "address": "Wiverton Tower, Aldgate Place, E1",
+    "postcode": "E1",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 831,
+    "monthly": "3601",
+    "avail": "2月26日",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-wiverton-tower-aldgate-place-e1.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 2,
+      "price": "mid",
+      "month": "2027-02"
+    },
+    "saved": true,
+    "supabase_id": "card-1798294801989-c7b",
+    "image_url": "cards/out/20261226-1419/niko-wiverton-tower-aldgate-place-e1.jpg"
+  },
+  {
+    "link": "https://www.rightmove.co.uk/properties/96772437",
+    "rm_id": "96772437",
+    "address": "10 Park Drive",
+    "postcode": "E14",
+    "bed_label": "2 Bed 2 Bath",
+    "weekly": 1546,
+    "monthly": "6699",
+    "avail": "待问",
+    "furnish": "带家具",
+    "agent": "",
+    "card": "niko-10-park-drive-london-e14.jpg",
+    "tags": {
+      "area": "east",
+      "beds": 2,
+      "price": "high",
+      "month": "now"
+    },
+    "saved": true,
+    "supabase_id": "card-1798294802058-39e",
+    "image_url": "cards/out/20261226-1419/niko-10-park-drive-london-e14.jpg"
+  }
+]
