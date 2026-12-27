@@ -1,5 +1,5 @@
 任务：检查 Rightmove 房源是否仍可租。
-对每个 rm_id，用 WebFetch 打开 https://www.rightmove.co.uk/properties/<rm_id>?cb=<MMDDHHMM>X<序号>（cb 每次用新值，如 12231945X1、12231945X2…；遇 HTTP 429 就 sleep 30 后换新 cb 重试一次）。
+对每个 rm_id，用 WebFetch 打开 https://www.rightmove.co.uk/properties/<rm_id>?cb=<MMDDHHMM>X<序号>（cb 每次用新值，如 12271045X1、12271045X2…（每个子代理请在 X 前加自己组号，如 12271045G3X1，避免重复）；遇 HTTP 429 就 sleep 30 后换新 cb 重试一次）。
 WebFetch prompt：Is this listing still available to rent? Quote verbatim any status text such as 'Let agreed', 'Under offer', 'This property is no longer available', 'has been removed', 'page not found'. Also return the address and the price per week. If the page has none of these, say 'no status text, listing looks active'.
 判定：
 - ACTIVE：页面正常显示房源，没有 Let agreed / no longer available 字样（Under offer/Reserved 也算 ACTIVE）。
