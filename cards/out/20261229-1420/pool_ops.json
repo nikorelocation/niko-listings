@@ -1,0 +1,61 @@
+{
+ "add": [
+  {
+   "id": "card-1798554014708-149",
+   "area": "city",
+   "beds": 2,
+   "price": "high",
+   "month": "2027-01",
+   "image": "cards/out/20261229-1420/niko-peninsula-heights-93-albert-embankment-london-se1.jpg",
+   "thumb": "pool/thumbs/card-1798554014708-149.jpg",
+   "created_at": "2026-12-29T14:20:14+00:00",
+   "rm_id": "96816798",
+   "address": "Peninsula Heights, 93 Albert Embankment, London, SE1",
+   "weekly": 1477,
+   "folder": "20261229-1420"
+  },
+  {
+   "id": "card-1798554014754-a09",
+   "area": "south",
+   "beds": 5,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261229-1420/niko-apartment-a-carnation-way-london-sw8.jpg",
+   "thumb": "pool/thumbs/card-1798554014754-a09.jpg",
+   "created_at": "2026-12-29T14:20:14+00:00",
+   "rm_id": "96818766",
+   "address": "Apartment A, Carnation Way, London",
+   "weekly": 5800,
+   "folder": "20261229-1420"
+  },
+  {
+   "id": "card-1798554014802-166",
+   "area": "city",
+   "beds": 3,
+   "price": "high",
+   "month": "now",
+   "image": "cards/out/20261229-1420/niko-flat-7-belvedere-road-london-se1.jpg",
+   "thumb": "pool/thumbs/card-1798554014802-166.jpg",
+   "created_at": "2026-12-29T14:20:14+00:00",
+   "rm_id": "96818757",
+   "address": "7 Belvedere Road, London",
+   "weekly": 4000,
+   "folder": "20261229-1420"
+  },
+  {
+   "id": "card-1798554014851-b7f",
+   "area": "city",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-01",
+   "image": "cards/out/20261229-1420/niko-1-casson-square-london-surrey-se1.jpg",
+   "thumb": "pool/thumbs/card-1798554014851-b7f.jpg",
+   "created_at": "2026-12-29T14:20:14+00:00",
+   "rm_id": "96817350",
+   "address": "1 Casson Square, London, Surrey, SE1",
+   "weekly": 981,
+   "folder": "20261229-1420"
+  }
+ ],
+ "remove": []
+}
