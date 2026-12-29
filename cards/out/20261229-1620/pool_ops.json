@@ -1,0 +1,19 @@
+{
+ "add": [
+  {
+   "id": "card-1798561234605-4c7",
+   "area": "east",
+   "beds": 1,
+   "price": "mid",
+   "month": "2027-01",
+   "image": "cards/out/20261229-1620/niko-landmark-pinnacle-marsh-wall-e14.jpg",
+   "thumb": "pool/thumbs/card-1798561234605-4c7.jpg",
+   "created_at": "2026-12-29T16:20:34+00:00",
+   "rm_id": "96536952",
+   "address": "Canary Wharf Jubilee 0.5 mile",
+   "weekly": 720,
+   "folder": "20261229-1620"
+  }
+ ],
+ "remove": []
+}
