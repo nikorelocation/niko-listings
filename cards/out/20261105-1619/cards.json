@@ -17,9 +17,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793895595510-5f3",
-    "image_url": "cards/out/20261105-1619/niko-one-park-drive-london-e14.jpg"
+    "image_url": "cards/out/20261105-1619/niko-one-park-drive-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95157660",
@@ -39,9 +40,10 @@
       "price": "high",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793895595552-f1f",
-    "image_url": "cards/out/20261105-1619/niko-damac-tower-67-bondway-sw8.jpg"
+    "image_url": "cards/out/20261105-1619/niko-damac-tower-67-bondway-sw8.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95154657",
@@ -61,9 +63,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793895595582-4cc",
-    "image_url": "cards/out/20261105-1619/niko-landmark-pinnacle-marsh-wall-e14.jpg"
+    "image_url": "cards/out/20261105-1619/niko-landmark-pinnacle-marsh-wall-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/93812013",
@@ -83,9 +86,10 @@
       "price": "low",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793895595617-ead",
-    "image_url": "cards/out/20261105-1619/niko-the-triton-building-euston-nw1.jpg"
+    "image_url": "cards/out/20261105-1619/niko-the-triton-building-euston-nw1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95157924",
@@ -105,9 +109,10 @@
       "price": "mid",
       "month": "2027-02"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793895595650-56e",
-    "image_url": "cards/out/20261105-1619/niko-exchange-gardens-keybridge-tower-sw8.jpg"
+    "image_url": "cards/out/20261105-1619/niko-exchange-gardens-keybridge-tower-sw8.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95152980",
@@ -127,9 +132,10 @@
       "price": "high",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793895595686-001",
-    "image_url": "cards/out/20261105-1619/niko-principal-tower-worship-street-hackney-london-ec2a.jpg"
+    "image_url": "cards/out/20261105-1619/niko-principal-tower-worship-street-hackney-london-ec2a.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95149374",
@@ -149,9 +155,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793895595721-2c0",
-    "image_url": "cards/out/20261105-1619/niko-hawksbury-heights-11-hewson-way-elephant-and-castle-london-se17.jpg"
+    "image_url": "cards/out/20261105-1619/niko-hawksbury-heights-11-hewson-way-elephant-and-castle-london-se17.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/153753584",
@@ -194,9 +201,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793895595789-eec",
-    "image_url": "cards/out/20261105-1619/niko-onyx-apartments-king-s-cross-london-n1c.jpg"
+    "image_url": "cards/out/20261105-1619/niko-onyx-apartments-king-s-cross-london-n1c.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94554918",
@@ -216,9 +224,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793895595822-e83",
-    "image_url": "cards/out/20261105-1619/niko-lincoln-square-portugal-street-wc2a.jpg"
+    "image_url": "cards/out/20261105-1619/niko-lincoln-square-portugal-street-wc2a.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95128695",
@@ -238,9 +247,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793895595857-295",
-    "image_url": "cards/out/20261105-1619/niko-albert-embankment-the-dumont-london-se1.jpg"
+    "image_url": "cards/out/20261105-1619/niko-albert-embankment-the-dumont-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95130750",
@@ -260,9 +270,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793895595890-a69",
-    "image_url": "cards/out/20261105-1619/niko-jasper-walk-london-n1.jpg"
+    "image_url": "cards/out/20261105-1619/niko-jasper-walk-london-n1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95132940",
@@ -282,8 +293,9 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793895595923-236",
-    "image_url": "cards/out/20261105-1619/niko-harcourt-tower-67-marsh-wall-london-e14.jpg"
+    "image_url": "cards/out/20261105-1619/niko-harcourt-tower-67-marsh-wall-london-e14.jpg",
+    "removed": true
   }
 ]

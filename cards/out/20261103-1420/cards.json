@@ -17,9 +17,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793715663914-946",
-    "image_url": "cards/out/20261103-1420/niko-coster-avenue-london-n4.jpg"
+    "image_url": "cards/out/20261103-1420/niko-coster-avenue-london-n4.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94938900",
@@ -39,9 +40,10 @@
       "price": "high",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793715663995-6f6",
-    "image_url": "cards/out/20261103-1420/niko-carnation-way-wandsworth-london-sw8.jpg"
+    "image_url": "cards/out/20261103-1420/niko-carnation-way-wandsworth-london-sw8.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95051751",
@@ -61,9 +63,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793715664066-2a9",
-    "image_url": "cards/out/20261103-1420/niko-sky-gardens-155-wandsworth-road-nine-elms-london-sw8.jpg"
+    "image_url": "cards/out/20261103-1420/niko-sky-gardens-155-wandsworth-road-nine-elms-london-sw8.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95052669",
@@ -83,9 +86,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793715664129-1d8",
-    "image_url": "cards/out/20261103-1420/niko-bagshaw-building-wardian-canary-wharf-london-e14.jpg"
+    "image_url": "cards/out/20261103-1420/niko-bagshaw-building-wardian-canary-wharf-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95038872",
@@ -105,9 +109,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793715664194-235",
-    "image_url": "cards/out/20261103-1420/niko-sky-gardens-155-wandsworth-road-vauxhall-london-sw8.jpg"
+    "image_url": "cards/out/20261103-1420/niko-sky-gardens-155-wandsworth-road-vauxhall-london-sw8.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95047107",
@@ -127,9 +132,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793715664264-472",
-    "image_url": "cards/out/20261103-1420/niko-cadence-court-lewis-cubitt-walk-camden-london-n1c.jpg"
+    "image_url": "cards/out/20261103-1420/niko-cadence-court-lewis-cubitt-walk-camden-london-n1c.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95029233",
@@ -149,9 +155,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793715664333-4a9",
-    "image_url": "cards/out/20261103-1420/niko-conquest-tower-blackfriars-circus-blackfriars-road-london-se1.jpg"
+    "image_url": "cards/out/20261103-1420/niko-conquest-tower-blackfriars-circus-blackfriars-road-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95049732",
@@ -171,9 +178,10 @@
       "price": "low",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793715664402-83f",
-    "image_url": "cards/out/20261103-1420/niko-woodberry-grove-london-n4.jpg"
+    "image_url": "cards/out/20261103-1420/niko-woodberry-grove-london-n4.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95049594",
@@ -193,9 +201,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793715664473-8d6",
-    "image_url": "cards/out/20261103-1420/niko-gasholder-place-london-se11.jpg"
+    "image_url": "cards/out/20261103-1420/niko-gasholder-place-london-se11.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/93809613",
@@ -215,9 +224,10 @@
       "price": "high",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793715664541-0f2",
-    "image_url": "cards/out/20261103-1420/niko-corniche-albert-embankment-se1.jpg"
+    "image_url": "cards/out/20261103-1420/niko-corniche-albert-embankment-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/170565692",
@@ -237,8 +247,9 @@
       "price": "low",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793715664605-310",
-    "image_url": "cards/out/20261103-1420/niko-bouchon-point-silk-district-london-e1.jpg"
+    "image_url": "cards/out/20261103-1420/niko-bouchon-point-silk-district-london-e1.jpg",
+    "removed": true
   }
 ]

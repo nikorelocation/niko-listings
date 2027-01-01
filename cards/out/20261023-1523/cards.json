@@ -17,9 +17,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1792765428002-8de",
-    "image_url": "cards/out/20261023-1523/niko-belfield-mansions-35-heygate-street-park-sayer-elephant-and-castle-se17.jpg"
+    "image_url": "cards/out/20261023-1523/niko-belfield-mansions-35-heygate-street-park-sayer-elephant-and-castle-se17.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/161977319",
@@ -62,9 +63,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1792765428123-c52",
-    "image_url": "cards/out/20261023-1523/niko-sky-gardens-155-wandsworth-road-london-sw8.jpg"
+    "image_url": "cards/out/20261023-1523/niko-sky-gardens-155-wandsworth-road-london-sw8.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94659693",
@@ -84,8 +86,9 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1792765428179-47e",
-    "image_url": "cards/out/20261023-1523/niko-exchange-gardens-nine-elms-sw8.jpg"
+    "image_url": "cards/out/20261023-1523/niko-exchange-gardens-nine-elms-sw8.jpg",
+    "removed": true
   }
 ]

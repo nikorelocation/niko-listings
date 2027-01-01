@@ -17,9 +17,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793650799120-f4d",
-    "image_url": "cards/out/20261102-2019/niko-harcourt-tower-e14.jpg"
+    "image_url": "cards/out/20261102-2019/niko-harcourt-tower-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95025459",
@@ -39,9 +40,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793650799179-b9c",
-    "image_url": "cards/out/20261102-2019/niko-weymouth-building-2-deacon-street-se17.jpg"
+    "image_url": "cards/out/20261102-2019/niko-weymouth-building-2-deacon-street-se17.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95023806",
@@ -61,8 +63,9 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793650799228-4b7",
-    "image_url": "cards/out/20261102-2019/niko-harcourt-tower-marsh-wall-london-e14.jpg"
+    "image_url": "cards/out/20261102-2019/niko-harcourt-tower-marsh-wall-london-e14.jpg",
+    "removed": true
   }
 ]

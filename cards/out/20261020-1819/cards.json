@@ -17,9 +17,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1792516783200-cf2",
-    "image_url": "https://imhlozdlohtjkdvrsylu.supabase.co/storage/v1/object/public/property-images/1792516782228-ac90.jpg"
+    "image_url": "https://imhlozdlohtjkdvrsylu.supabase.co/storage/v1/object/public/property-images/1792516782228-ac90.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94516641",
@@ -39,9 +40,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1792516784438-aad",
-    "image_url": "https://imhlozdlohtjkdvrsylu.supabase.co/storage/v1/object/public/property-images/1792516783620-f48f.jpg"
+    "image_url": "https://imhlozdlohtjkdvrsylu.supabase.co/storage/v1/object/public/property-images/1792516783620-f48f.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94522740",
@@ -61,9 +63,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1792516785570-822",
-    "image_url": "https://imhlozdlohtjkdvrsylu.supabase.co/storage/v1/object/public/property-images/1792516784823-0660.jpg"
+    "image_url": "https://imhlozdlohtjkdvrsylu.supabase.co/storage/v1/object/public/property-images/1792516784823-0660.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94522017",
@@ -83,8 +86,9 @@
       "price": "high",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1792516786808-e02",
-    "image_url": "https://imhlozdlohtjkdvrsylu.supabase.co/storage/v1/object/public/property-images/1792516785948-c931.jpg"
+    "image_url": "https://imhlozdlohtjkdvrsylu.supabase.co/storage/v1/object/public/property-images/1792516785948-c931.jpg",
+    "removed": true
   }
 ]

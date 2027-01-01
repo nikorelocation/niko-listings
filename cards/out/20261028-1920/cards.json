@@ -17,8 +17,9 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793215264217-91b",
-    "image_url": "cards/out/20261028-1920/niko-marsh-wall-london-e14.jpg"
+    "image_url": "cards/out/20261028-1920/niko-marsh-wall-london-e14.jpg",
+    "removed": true
   }
 ]

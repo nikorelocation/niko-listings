@@ -17,9 +17,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793280181085-779",
-    "image_url": "cards/out/20261029-1322/niko-sun-street-london-ec2a.jpg"
+    "image_url": "cards/out/20261029-1322/niko-sun-street-london-ec2a.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/139255142",
@@ -62,9 +63,10 @@
       "price": "high",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793280181226-306",
-    "image_url": "cards/out/20261029-1322/niko-park-drive-london-e14.jpg"
+    "image_url": "cards/out/20261029-1322/niko-park-drive-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/93877143",
@@ -84,9 +86,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793280181285-7e3",
-    "image_url": "cards/out/20261029-1322/niko-carnation-way-wandsworth-london-sw8.jpg"
+    "image_url": "cards/out/20261029-1322/niko-carnation-way-wandsworth-london-sw8.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94887648",
@@ -106,9 +109,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793280181362-445",
-    "image_url": "cards/out/20261029-1322/niko-darter-house-anax-street-n4.jpg"
+    "image_url": "cards/out/20261029-1322/niko-darter-house-anax-street-n4.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94882488",
@@ -128,9 +132,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793280181423-31b",
-    "image_url": "cards/out/20261029-1322/niko-satin-house-piazza-walk-e1.jpg"
+    "image_url": "cards/out/20261029-1322/niko-satin-house-piazza-walk-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94884492",
@@ -150,9 +155,10 @@
       "price": "high",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793280181492-1bd",
-    "image_url": "cards/out/20261029-1322/niko-plimsoll-building-1-handyside-street-kings-cross-n1c.jpg"
+    "image_url": "cards/out/20261029-1322/niko-plimsoll-building-1-handyside-street-kings-cross-n1c.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94887102",
@@ -172,8 +178,9 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793280181556-dad",
-    "image_url": "cards/out/20261029-1322/niko-one-park-drive-canary-wharf-london-e14.jpg"
+    "image_url": "cards/out/20261029-1322/niko-one-park-drive-canary-wharf-london-e14.jpg",
+    "removed": true
   }
 ]

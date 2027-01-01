@@ -17,9 +17,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794421483012-bce",
-    "image_url": "cards/out/20261111-1824/niko-tapestry-way-jacquard-point-e1.jpg"
+    "image_url": "cards/out/20261111-1824/niko-tapestry-way-jacquard-point-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95327961",
@@ -39,9 +40,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794421483065-04a",
-    "image_url": "cards/out/20261111-1824/niko-devan-grove-london-n4.jpg"
+    "image_url": "cards/out/20261111-1824/niko-devan-grove-london-n4.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95363775",
@@ -61,9 +63,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794421483114-15a",
-    "image_url": "cards/out/20261111-1824/niko-the-tower-one-the-elephant-1-st-gabriel-walk-elephant-castle-london-se1.jpg"
+    "image_url": "cards/out/20261111-1824/niko-the-tower-one-the-elephant-1-st-gabriel-walk-elephant-castle-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95377017",
@@ -83,9 +86,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794421483165-52e",
-    "image_url": "cards/out/20261111-1824/niko-camley-street-n1c.jpg"
+    "image_url": "cards/out/20261111-1824/niko-camley-street-n1c.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/93893394",
@@ -105,9 +109,10 @@
       "price": "high",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794421483217-792",
-    "image_url": "cards/out/20261111-1824/niko-the-atlas-building-145-city-road-hoxton-london-ec1v.jpg"
+    "image_url": "cards/out/20261111-1824/niko-the-atlas-building-145-city-road-hoxton-london-ec1v.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95375841",
@@ -127,9 +132,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794421483266-702",
-    "image_url": "cards/out/20261111-1824/niko-westmark-tower-west-end-gate-london-w2.jpg"
+    "image_url": "cards/out/20261111-1824/niko-westmark-tower-west-end-gate-london-w2.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95374287",
@@ -149,8 +155,9 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794421483315-43c",
-    "image_url": "cards/out/20261111-1824/niko-london-docks-merino-gardens-london-e1w.jpg"
+    "image_url": "cards/out/20261111-1824/niko-london-docks-merino-gardens-london-e1w.jpg",
+    "removed": true
   }
 ]

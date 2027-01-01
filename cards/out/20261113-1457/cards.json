@@ -17,9 +17,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794581828406-717",
-    "image_url": "cards/out/20261113-1457/niko-kingwood-house-1-chaucer-gardens-aldgate-london-e1.jpg"
+    "image_url": "cards/out/20261113-1457/niko-kingwood-house-1-chaucer-gardens-aldgate-london-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95443014",
@@ -62,8 +63,9 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794581828524-6c6",
-    "image_url": "cards/out/20261113-1457/niko-cassini-apartments-cascade-way-w12.jpg"
+    "image_url": "cards/out/20261113-1457/niko-cassini-apartments-cascade-way-w12.jpg",
+    "removed": true
   }
 ]

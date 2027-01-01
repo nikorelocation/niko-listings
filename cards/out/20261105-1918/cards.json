@@ -17,9 +17,10 @@
       "price": "high",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793906351094-139",
-    "image_url": "cards/out/20261105-1918/niko-carnation-way-london-sw8.jpg"
+    "image_url": "cards/out/20261105-1918/niko-carnation-way-london-sw8.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95165862",
@@ -39,9 +40,10 @@
       "price": "high",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793906351157-fab",
-    "image_url": "cards/out/20261105-1918/niko-one-crown-place-19-sun-street-ec2a.jpg"
+    "image_url": "cards/out/20261105-1918/niko-one-crown-place-19-sun-street-ec2a.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95168700",
@@ -84,9 +86,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793906351263-d47",
-    "image_url": "cards/out/20261105-1918/niko-10-park-drive-canary-wharf-london-e14.jpg"
+    "image_url": "cards/out/20261105-1918/niko-10-park-drive-canary-wharf-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95090904",
@@ -106,8 +109,9 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793906351318-d4b",
-    "image_url": "cards/out/20261105-1918/niko-principal-tower-shoreditch-ec2a.jpg"
+    "image_url": "cards/out/20261105-1918/niko-principal-tower-shoreditch-ec2a.jpg",
+    "removed": true
   }
 ]

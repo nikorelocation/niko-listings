@@ -17,9 +17,10 @@
       "price": "low",
       "month": "2027-02"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795094406496-32f",
-    "image_url": "cards/out/20261119-1319/niko-newfoundland-place-london-e14.jpg"
+    "image_url": "cards/out/20261119-1319/niko-newfoundland-place-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/170131397",
@@ -39,9 +40,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795094406561-fde",
-    "image_url": "cards/out/20261119-1319/niko-newfoundland-place-london-e14(2)-e14.jpg"
+    "image_url": "cards/out/20261119-1319/niko-newfoundland-place-london-e14(2)-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/170191997",
@@ -61,9 +63,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795094406616-8f3",
-    "image_url": "cards/out/20261119-1319/niko-newfoundland-place-london-e14(3)-e14.jpg"
+    "image_url": "cards/out/20261119-1319/niko-newfoundland-place-london-e14(3)-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/170135207",
@@ -83,9 +86,10 @@
       "price": "high",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795094406676-c28",
-    "image_url": "cards/out/20261119-1319/niko-newfoundland-place-london-e14(4)-e14.jpg"
+    "image_url": "cards/out/20261119-1319/niko-newfoundland-place-london-e14(4)-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/170128847",
@@ -105,9 +109,10 @@
       "price": "high",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795094406736-700",
-    "image_url": "cards/out/20261119-1319/niko-newfoundland-place-london-e14(5)-e14.jpg"
+    "image_url": "cards/out/20261119-1319/niko-newfoundland-place-london-e14(5)-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/170167721",
@@ -127,9 +132,10 @@
       "price": "mid",
       "month": "2027-02"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795094406814-a1e",
-    "image_url": "cards/out/20261119-1319/niko-newfoundland-place-london-e14(6)-e14.jpg"
+    "image_url": "cards/out/20261119-1319/niko-newfoundland-place-london-e14(6)-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95639496",
@@ -149,9 +155,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795094406875-588",
-    "image_url": "cards/out/20261119-1319/niko-4-deacon-street-elephant-castle-london-se17.jpg"
+    "image_url": "cards/out/20261119-1319/niko-4-deacon-street-elephant-castle-london-se17.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/170191256",
@@ -171,9 +178,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795094406930-653",
-    "image_url": "cards/out/20261119-1319/niko-newfoundland-place-london-e14(7)-e14.jpg"
+    "image_url": "cards/out/20261119-1319/niko-newfoundland-place-london-e14(7)-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95646792",
@@ -193,8 +201,9 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795094406981-f45",
-    "image_url": "cards/out/20261119-1319/niko-river-park-tower-nine-elms-lane-london-sw8.jpg"
+    "image_url": "cards/out/20261119-1319/niko-river-park-tower-nine-elms-lane-london-sw8.jpg",
+    "removed": true
   }
 ]

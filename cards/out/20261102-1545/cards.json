@@ -17,9 +17,10 @@
       "price": "high",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793634349707-cd4",
-    "image_url": "cards/out/20261102-1545/niko-plimsoll-building-handyside-street-london-n1c.jpg"
+    "image_url": "cards/out/20261102-1545/niko-plimsoll-building-handyside-street-london-n1c.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95006358",
@@ -62,9 +63,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793634349841-b7b",
-    "image_url": "cards/out/20261102-1545/niko-walton-heights-143-walworth-road-elephant-castle-london-se17.jpg"
+    "image_url": "cards/out/20261102-1545/niko-walton-heights-143-walworth-road-elephant-castle-london-se17.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95014023",
@@ -84,9 +86,10 @@
       "price": "high",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793634349900-f9f",
-    "image_url": "cards/out/20261102-1545/niko-lillie-square-sw6.jpg"
+    "image_url": "cards/out/20261102-1545/niko-lillie-square-sw6.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95004726",
@@ -106,9 +109,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793634349967-998",
-    "image_url": "cards/out/20261102-1545/niko-hawksbury-heights-elephant-park-11-hewson-way-elephant-castle-london-se17.jpg"
+    "image_url": "cards/out/20261102-1545/niko-hawksbury-heights-elephant-park-11-hewson-way-elephant-castle-london-se17.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94992003",
@@ -128,9 +132,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793634350032-1c9",
-    "image_url": "cards/out/20261102-1545/niko-neo-bankside-5-summer-street-southbank-se1.jpg"
+    "image_url": "cards/out/20261102-1545/niko-neo-bankside-5-summer-street-southbank-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95011326",
@@ -150,9 +155,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793634350097-7a9",
-    "image_url": "cards/out/20261102-1545/niko-landmark-pinnacle-marsh-wall-e14.jpg"
+    "image_url": "cards/out/20261102-1545/niko-landmark-pinnacle-marsh-wall-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95012415",
@@ -172,9 +178,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793634350163-e1e",
-    "image_url": "cards/out/20261102-1545/niko-kingwood-house-1-chaucer-gardens-london-e1.jpg"
+    "image_url": "cards/out/20261102-1545/niko-kingwood-house-1-chaucer-gardens-london-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94985616",
@@ -194,9 +201,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793634350232-635",
-    "image_url": "cards/out/20261102-1545/niko-251-southwark-bridge-road-london-se1.jpg"
+    "image_url": "cards/out/20261102-1545/niko-251-southwark-bridge-road-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95007909",
@@ -216,9 +224,10 @@
       "price": "high",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793634350296-cfa",
-    "image_url": "cards/out/20261102-1545/niko-park-drive-london-e14.jpg"
+    "image_url": "cards/out/20261102-1545/niko-park-drive-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/88128129",
@@ -238,8 +247,9 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793634350361-22e",
-    "image_url": "cards/out/20261102-1545/niko-kingwood-house-chaucer-gardens-london-e1-8qp-e1.jpg"
+    "image_url": "cards/out/20261102-1545/niko-kingwood-house-chaucer-gardens-london-e1-8qp-e1.jpg",
+    "removed": true
   }
 ]

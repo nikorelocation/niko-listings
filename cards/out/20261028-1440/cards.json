@@ -17,9 +17,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793198412799-a03",
-    "image_url": "cards/out/20261028-1440/niko-atlas-building-city-road-london-ec1v.jpg"
+    "image_url": "cards/out/20261028-1440/niko-atlas-building-city-road-london-ec1v.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94840131",
@@ -39,9 +40,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793198412841-191",
-    "image_url": "cards/out/20261028-1440/niko-sidney-street-london-e1.jpg"
+    "image_url": "cards/out/20261028-1440/niko-sidney-street-london-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94841220",
@@ -61,9 +63,10 @@
       "price": "low",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793198412877-3b8",
-    "image_url": "cards/out/20261028-1440/niko-tower-bridge-road-london-se1.jpg"
+    "image_url": "cards/out/20261028-1440/niko-tower-bridge-road-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94568733",
@@ -83,8 +86,9 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793198412914-b27",
-    "image_url": "cards/out/20261028-1440/niko-the-makers-jasper-street-n1.jpg"
+    "image_url": "cards/out/20261028-1440/niko-the-makers-jasper-street-n1.jpg",
+    "removed": true
   }
 ]

@@ -17,9 +17,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793812840168-050",
-    "image_url": "cards/out/20261104-1720/niko-kings-tower-2-bridgewater-avenue-sw6.jpg"
+    "image_url": "cards/out/20261104-1720/niko-kings-tower-2-bridgewater-avenue-sw6.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95096790",
@@ -39,9 +40,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793812840235-9eb",
-    "image_url": "cards/out/20261104-1720/niko-7a-exchange-gardens-london-sw8.jpg"
+    "image_url": "cards/out/20261104-1720/niko-7a-exchange-gardens-london-sw8.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95088768",
@@ -61,9 +63,10 @@
       "price": "high",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793812840294-f05",
-    "image_url": "cards/out/20261104-1720/niko-alie-street-altitude-point-e1.jpg"
+    "image_url": "cards/out/20261104-1720/niko-alie-street-altitude-point-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95096961",
@@ -83,8 +86,9 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793812840354-eed",
-    "image_url": "cards/out/20261104-1720/niko-carnation-way-london-sw8.jpg"
+    "image_url": "cards/out/20261104-1720/niko-carnation-way-london-sw8.jpg",
+    "removed": true
   }
 ]

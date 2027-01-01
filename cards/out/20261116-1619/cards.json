@@ -17,9 +17,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794845985529-0b6",
-    "image_url": "cards/out/20261116-1619/niko-casson-square-london-se1.jpg"
+    "image_url": "cards/out/20261116-1619/niko-casson-square-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95518218",
@@ -39,9 +40,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794845985605-d41",
-    "image_url": "cards/out/20261116-1619/niko-belvedere-row-apts-fountain-park-way-w12-7ld-w12.jpg"
+    "image_url": "cards/out/20261116-1619/niko-belvedere-row-apts-fountain-park-way-w12-7ld-w12.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95511630",
@@ -61,9 +63,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794845985664-3a1",
-    "image_url": "cards/out/20261116-1619/niko-southwark-bridge-road-southwark-london-se1.jpg"
+    "image_url": "cards/out/20261116-1619/niko-southwark-bridge-road-southwark-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95519445",
@@ -83,9 +86,10 @@
       "price": "low",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794845985730-2c7",
-    "image_url": "cards/out/20261116-1619/niko-jacquard-point-tapestry-way-tower-hamlets-london-e1.jpg"
+    "image_url": "cards/out/20261116-1619/niko-jacquard-point-tapestry-way-tower-hamlets-london-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95526237",
@@ -105,8 +109,9 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794845985794-f61",
-    "image_url": "cards/out/20261116-1619/niko-the-dumont-vauxhall-se1.jpg"
+    "image_url": "cards/out/20261116-1619/niko-the-dumont-vauxhall-se1.jpg",
+    "removed": true
   }
 ]

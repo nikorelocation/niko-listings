@@ -21,9 +21,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794827947692-2b0",
-    "image_url": "cards/out/20261116-1118/niko-landmark-pinnacle-marsh-wall-e14.jpg"
+    "image_url": "cards/out/20261116-1118/niko-landmark-pinnacle-marsh-wall-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95495748",
@@ -43,9 +44,10 @@
       "price": "high",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794827947766-19f",
-    "image_url": "cards/out/20261116-1118/niko-casson-square-waterloo-london-se1.jpg"
+    "image_url": "cards/out/20261116-1118/niko-casson-square-waterloo-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95496075",
@@ -65,8 +67,9 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794827947827-e7f",
-    "image_url": "cards/out/20261116-1118/niko-london-bridge-street-london-se1.jpg"
+    "image_url": "cards/out/20261116-1118/niko-london-bridge-street-london-se1.jpg",
+    "removed": true
   }
 ]

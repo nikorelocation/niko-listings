@@ -17,9 +17,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794658747278-1eb",
-    "image_url": "cards/out/20261114-1219/niko-london-bridge-street-london-se1.jpg"
+    "image_url": "cards/out/20261114-1219/niko-london-bridge-street-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95464065",
@@ -39,9 +40,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794658747358-936",
-    "image_url": "cards/out/20261114-1219/niko-london-bridge-street-london-se1(2)-se1.jpg"
+    "image_url": "cards/out/20261114-1219/niko-london-bridge-street-london-se1(2)-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95472252",

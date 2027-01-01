@@ -17,8 +17,9 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1792844390328-708",
-    "image_url": "cards/out/20261024-1319/niko-chatsworth-house-one-tower-bridge-duchess-walk-london-se1.jpg"
+    "image_url": "cards/out/20261024-1319/niko-chatsworth-house-one-tower-bridge-duchess-walk-london-se1.jpg",
+    "removed": true
   }
 ]

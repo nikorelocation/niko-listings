@@ -17,8 +17,9 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793291691860-c66",
-    "image_url": "cards/out/20261029-1634/niko-one-the-elephant-st-gabriel-wharf-se1.jpg"
+    "image_url": "cards/out/20261029-1634/niko-one-the-elephant-st-gabriel-wharf-se1.jpg",
+    "removed": true
   }
 ]

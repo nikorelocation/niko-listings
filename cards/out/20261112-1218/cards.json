@@ -17,9 +17,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794485940560-e08",
-    "image_url": "cards/out/20261112-1218/niko-no-4-upper-riverside-cutter-lane-greenwich-peninsula-se10.jpg"
+    "image_url": "cards/out/20261112-1218/niko-no-4-upper-riverside-cutter-lane-greenwich-peninsula-se10.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95394111",
@@ -39,9 +40,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794485940605-cab",
-    "image_url": "cards/out/20261112-1218/niko-maine-tower-harbour-central-canary-wharf-e14.jpg"
+    "image_url": "cards/out/20261112-1218/niko-maine-tower-harbour-central-canary-wharf-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95398980",
@@ -61,9 +63,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794485940639-9c4",
-    "image_url": "cards/out/20261112-1218/niko-bollinder-place-carrara-tower-ec1v.jpg"
+    "image_url": "cards/out/20261112-1218/niko-bollinder-place-carrara-tower-ec1v.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95399841",
@@ -83,9 +86,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794485940673-62c",
-    "image_url": "cards/out/20261112-1218/niko-asquith-house-segrave-walk-city-of-westminster-london-w2.jpg"
+    "image_url": "cards/out/20261112-1218/niko-asquith-house-segrave-walk-city-of-westminster-london-w2.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95401251",
@@ -105,9 +109,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794485940714-fef",
-    "image_url": "cards/out/20261112-1218/niko-no-4-upper-riverside-cutter-lane-greenwich-peninsula-se10(2)-se10.jpg"
+    "image_url": "cards/out/20261112-1218/niko-no-4-upper-riverside-cutter-lane-greenwich-peninsula-se10(2)-se10.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95371359",
@@ -127,8 +132,9 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794485940750-dfe",
-    "image_url": "cards/out/20261112-1218/niko-river-heights-high-street-e15.jpg"
+    "image_url": "cards/out/20261112-1218/niko-river-heights-high-street-e15.jpg",
+    "removed": true
   }
 ]

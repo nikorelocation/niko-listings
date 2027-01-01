@@ -40,8 +40,9 @@
       "price": "high",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795022562226-5f2",
-    "image_url": "cards/out/20261118-1722/niko-millbank-london-sw1p.jpg"
+    "image_url": "cards/out/20261118-1722/niko-millbank-london-sw1p.jpg",
+    "removed": true
   }
 ]

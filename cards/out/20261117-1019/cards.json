@@ -17,9 +17,10 @@
       "price": "low",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794910799640-6f4",
-    "image_url": "cards/out/20261117-1019/niko-defoe-house-123-city-island-way-e14.jpg"
+    "image_url": "cards/out/20261117-1019/niko-defoe-house-123-city-island-way-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95541300",
@@ -39,9 +40,10 @@
       "price": "high",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794910799691-c5c",
-    "image_url": "cards/out/20261117-1019/niko-flat-w-cadence-court-lewis-cubitt-walk-london-n1c.jpg"
+    "image_url": "cards/out/20261117-1019/niko-flat-w-cadence-court-lewis-cubitt-walk-london-n1c.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95537709",
@@ -61,9 +63,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794910799728-6b8",
-    "image_url": "cards/out/20261117-1019/niko-sun-street-london-ec2a.jpg"
+    "image_url": "cards/out/20261117-1019/niko-sun-street-london-ec2a.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95538501",
@@ -83,8 +86,9 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794910799767-f60",
-    "image_url": "cards/out/20261117-1019/niko-bollinder-place-islington-london-ec1v.jpg"
+    "image_url": "cards/out/20261117-1019/niko-bollinder-place-islington-london-ec1v.jpg",
+    "removed": true
   }
 ]

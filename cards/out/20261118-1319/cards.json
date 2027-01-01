@@ -17,9 +17,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795008007367-c01",
-    "image_url": "cards/out/20261118-1319/niko-chronicle-tower-city-road-london-ec1v.jpg"
+    "image_url": "cards/out/20261118-1319/niko-chronicle-tower-city-road-london-ec1v.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95604237",
@@ -39,9 +40,10 @@
       "price": "mid",
       "month": "2027-02"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795008007418-4bf",
-    "image_url": "cards/out/20261118-1319/niko-gatsby-apartments-gunthorpe-street-e1.jpg"
+    "image_url": "cards/out/20261118-1319/niko-gatsby-apartments-gunthorpe-street-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95599980",
@@ -61,9 +63,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795008007456-dc1",
-    "image_url": "cards/out/20261118-1319/niko-hampton-tower-marsh-wall-e14.jpg"
+    "image_url": "cards/out/20261118-1319/niko-hampton-tower-marsh-wall-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95595336",
@@ -83,9 +86,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795008007497-1f4",
-    "image_url": "cards/out/20261118-1319/niko-casson-square-lambeth-london-se1.jpg"
+    "image_url": "cards/out/20261118-1319/niko-casson-square-lambeth-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95597568",
@@ -128,9 +132,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795008007586-fb9",
-    "image_url": "cards/out/20261118-1319/niko-longfield-avenue-london-w5.jpg"
+    "image_url": "cards/out/20261118-1319/niko-longfield-avenue-london-w5.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/147742478",
@@ -150,9 +155,10 @@
       "price": "low",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795008007627-771",
-    "image_url": "cards/out/20261118-1319/niko-landmark-pinnacle-canary-wharf-e14.jpg"
+    "image_url": "cards/out/20261118-1319/niko-landmark-pinnacle-canary-wharf-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95604777",
@@ -172,9 +178,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795008007669-1fa",
-    "image_url": "cards/out/20261118-1319/niko-st-gabriel-walk-london-se1.jpg"
+    "image_url": "cards/out/20261118-1319/niko-st-gabriel-walk-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95601339",
@@ -194,8 +201,9 @@
       "price": "low",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795008007709-9a6",
-    "image_url": "cards/out/20261118-1319/niko-exchange-gardens-keybridge-london-sw8.jpg"
+    "image_url": "cards/out/20261118-1319/niko-exchange-gardens-keybridge-london-sw8.jpg",
+    "removed": true
   }
 ]

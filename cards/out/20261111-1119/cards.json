@@ -17,9 +17,10 @@
       "price": "high",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794395961888-795",
-    "image_url": "cards/out/20261111-1119/niko-park-drive-london-e14.jpg"
+    "image_url": "cards/out/20261111-1119/niko-park-drive-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95347812",
@@ -39,9 +40,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794395961960-ca1",
-    "image_url": "cards/out/20261111-1119/niko-legacy-building-embassy-gardens-nine-elms-sw11.jpg"
+    "image_url": "cards/out/20261111-1119/niko-legacy-building-embassy-gardens-nine-elms-sw11.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95347281",
@@ -61,8 +63,9 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794395962012-712",
-    "image_url": "cards/out/20261111-1119/niko-valencia-tower-250-city-road-ec1v.jpg"
+    "image_url": "cards/out/20261111-1119/niko-valencia-tower-250-city-road-ec1v.jpg",
+    "removed": true
   }
 ]

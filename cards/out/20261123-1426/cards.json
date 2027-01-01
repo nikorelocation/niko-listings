@@ -17,9 +17,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795443987298-1f0",
-    "image_url": "cards/out/20261123-1426/niko-carrara-tower-1-bollinder-place-250-city-road-ec1v.jpg"
+    "image_url": "cards/out/20261123-1426/niko-carrara-tower-1-bollinder-place-250-city-road-ec1v.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95740494",
@@ -39,9 +40,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795443987349-df9",
-    "image_url": "cards/out/20261123-1426/niko-hawksbury-heights-11-hewson-way-london-se17.jpg"
+    "image_url": "cards/out/20261123-1426/niko-hawksbury-heights-11-hewson-way-london-se17.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95069034",
@@ -61,9 +63,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795443987388-e74",
-    "image_url": "cards/out/20261123-1426/niko-hampton-tower-75-marsh-wall-e14.jpg"
+    "image_url": "cards/out/20261123-1426/niko-hampton-tower-75-marsh-wall-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94731819",
@@ -106,9 +109,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795443987475-741",
-    "image_url": "cards/out/20261123-1426/niko-haydn-tower-wandsworth-road-lambeth-london-sw8.jpg"
+    "image_url": "cards/out/20261123-1426/niko-haydn-tower-wandsworth-road-lambeth-london-sw8.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95739390",
@@ -128,9 +132,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795443987519-de8",
-    "image_url": "cards/out/20261123-1426/niko-hampton-tower-south-quay-plaza-london-e14.jpg"
+    "image_url": "cards/out/20261123-1426/niko-hampton-tower-south-quay-plaza-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95740503",
@@ -150,9 +155,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795443987559-c86",
-    "image_url": "cards/out/20261123-1426/niko-landmark-pinnacle-marsh-wall-e14.jpg"
+    "image_url": "cards/out/20261123-1426/niko-landmark-pinnacle-marsh-wall-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95746980",
@@ -172,9 +178,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795443987601-26d",
-    "image_url": "cards/out/20261123-1426/niko-walton-heights-elephant-castle-se17.jpg"
+    "image_url": "cards/out/20261123-1426/niko-walton-heights-elephant-castle-se17.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95741583",
@@ -194,9 +201,10 @@
       "price": "low",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795443987643-28b",
-    "image_url": "cards/out/20261123-1426/niko-pullman-house-wembley-park-gardens-wembley-ha9.jpg"
+    "image_url": "cards/out/20261123-1426/niko-pullman-house-wembley-park-gardens-wembley-ha9.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95742438",
@@ -216,8 +224,9 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795443987686-d6e",
-    "image_url": "cards/out/20261123-1426/niko-the-pickle-factory-bermondsey-se1.jpg"
+    "image_url": "cards/out/20261123-1426/niko-the-pickle-factory-bermondsey-se1.jpg",
+    "removed": true
   }
 ]

@@ -40,9 +40,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794230372295-006",
-    "image_url": "cards/out/20261109-1319/niko-cascade-way-london-w12.jpg"
+    "image_url": "cards/out/20261109-1319/niko-cascade-way-london-w12.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95265690",
@@ -62,9 +63,10 @@
       "price": "low",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794230372355-280",
-    "image_url": "cards/out/20261109-1319/niko-park-drive-canary-wharf-london-e14.jpg"
+    "image_url": "cards/out/20261109-1319/niko-park-drive-canary-wharf-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95264238",
@@ -84,8 +86,9 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794230372412-617",
-    "image_url": "cards/out/20261109-1319/niko-2-riverlight-quay-nine-elms-london-sw11.jpg"
+    "image_url": "cards/out/20261109-1319/niko-2-riverlight-quay-nine-elms-london-sw11.jpg",
+    "removed": true
   }
 ]

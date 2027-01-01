@@ -17,8 +17,9 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795371581409-6ab",
-    "image_url": "cards/out/20261122-1819/niko-landmark-pinnacle-marsh-wall-e14.jpg"
+    "image_url": "cards/out/20261122-1819/niko-landmark-pinnacle-marsh-wall-e14.jpg",
+    "removed": true
   }
 ]

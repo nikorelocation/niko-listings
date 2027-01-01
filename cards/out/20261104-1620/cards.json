@@ -17,9 +17,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793809263331-671",
-    "image_url": "cards/out/20261104-1620/niko-monarch-square-london-sw11.jpg"
+    "image_url": "cards/out/20261104-1620/niko-monarch-square-london-sw11.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95112297",
@@ -39,9 +40,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793809263394-ba9",
-    "image_url": "cards/out/20261104-1620/niko-bowery-apartments-fountain-park-way-white-city-london-w12.jpg"
+    "image_url": "cards/out/20261104-1620/niko-bowery-apartments-fountain-park-way-white-city-london-w12.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94397343",
@@ -61,9 +63,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793809263443-6ba",
-    "image_url": "cards/out/20261104-1620/niko-stratosphere-tower-55-great-eastern-road-london-e15.jpg"
+    "image_url": "cards/out/20261104-1620/niko-stratosphere-tower-55-great-eastern-road-london-e15.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/93467850",
@@ -83,9 +86,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793809263496-7e1",
-    "image_url": "cards/out/20261104-1620/niko-bridgewater-avenue-kings-tower-sw6.jpg"
+    "image_url": "cards/out/20261104-1620/niko-bridgewater-avenue-kings-tower-sw6.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95107251",
@@ -105,8 +109,9 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793809263552-b8b",
-    "image_url": "cards/out/20261104-1620/niko-duchess-walk-london-bridge-se1.jpg"
+    "image_url": "cards/out/20261104-1620/niko-duchess-walk-london-bridge-se1.jpg",
+    "removed": true
   }
 ]

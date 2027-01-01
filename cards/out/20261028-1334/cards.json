@@ -17,9 +17,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793194472708-891",
-    "image_url": "cards/out/20261028-1334/niko-weymouth-building-2-deacon-street-elephant-castle-london-se17.jpg"
+    "image_url": "cards/out/20261028-1334/niko-weymouth-building-2-deacon-street-elephant-castle-london-se17.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94838190",
@@ -39,9 +40,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793194472781-af0",
-    "image_url": "cards/out/20261028-1334/niko-park-drive-canary-wharf-e14.jpg"
+    "image_url": "cards/out/20261028-1334/niko-park-drive-canary-wharf-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94836066",
@@ -61,9 +63,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793194472836-b31",
-    "image_url": "cards/out/20261028-1334/niko-exchange-gardens-keybridge-tower-sw8.jpg"
+    "image_url": "cards/out/20261028-1334/niko-exchange-gardens-keybridge-tower-sw8.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94828566",
@@ -83,8 +86,9 @@
       "price": "low",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793194472898-17d",
-    "image_url": "cards/out/20261028-1334/niko-chronicle-tower-city-road-london-ec1v.jpg"
+    "image_url": "cards/out/20261028-1334/niko-chronicle-tower-city-road-london-ec1v.jpg",
+    "removed": true
   }
 ]

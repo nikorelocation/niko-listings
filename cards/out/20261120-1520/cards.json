@@ -21,9 +21,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795188034755-a17",
-    "image_url": "cards/out/20261120-1520/niko-3-pan-peninsula-square-canary-wharf-london-e14.jpg"
+    "image_url": "cards/out/20261120-1520/niko-3-pan-peninsula-square-canary-wharf-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95684172",
@@ -43,9 +44,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795188034810-78b",
-    "image_url": "cards/out/20261120-1520/niko-wood-lane-white-city-london-w12.jpg"
+    "image_url": "cards/out/20261120-1520/niko-wood-lane-white-city-london-w12.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95682108",
@@ -65,9 +67,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795188034845-2eb",
-    "image_url": "cards/out/20261120-1520/niko-city-road-london-ec1v.jpg"
+    "image_url": "cards/out/20261120-1520/niko-city-road-london-ec1v.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95693163",
@@ -87,9 +90,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795188034880-05a",
-    "image_url": "cards/out/20261120-1520/niko-alie-street-london-e1.jpg"
+    "image_url": "cards/out/20261120-1520/niko-alie-street-london-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95694249",
@@ -109,9 +113,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795188034918-99f",
-    "image_url": "cards/out/20261120-1520/niko-city-road-london-ec1v.jpg"
+    "image_url": "cards/out/20261120-1520/niko-city-road-london-ec1v.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95693904",

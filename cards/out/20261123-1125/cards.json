@@ -17,9 +17,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795433122615-abd",
-    "image_url": "cards/out/20261123-1125/niko-sky-gardens-wandsworth-road-nine-elms-london-sw8.jpg"
+    "image_url": "cards/out/20261123-1125/niko-sky-gardens-wandsworth-road-nine-elms-london-sw8.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95739894",
@@ -62,8 +63,9 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795433122749-159",
-    "image_url": "cards/out/20261123-1125/niko-bollinder-place-london-ec1v.jpg"
+    "image_url": "cards/out/20261123-1125/niko-bollinder-place-london-ec1v.jpg",
+    "removed": true
   }
 ]

@@ -17,9 +17,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794226748505-189",
-    "image_url": "cards/out/20261109-1218/niko-wiverton-tower-4-new-drum-street-aldgate-london-e1.jpg"
+    "image_url": "cards/out/20261109-1218/niko-wiverton-tower-4-new-drum-street-aldgate-london-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95244840",
@@ -39,8 +40,9 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794226748565-b7f",
-    "image_url": "cards/out/20261109-1218/niko-eyre-court-kings-cross-quarter-pentonville-road-kings-cross-angel-n1.jpg"
+    "image_url": "cards/out/20261109-1218/niko-eyre-court-kings-cross-quarter-pentonville-road-kings-cross-angel-n1.jpg",
+    "removed": true
   }
 ]

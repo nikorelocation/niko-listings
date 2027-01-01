@@ -17,9 +17,10 @@
       "price": "high",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794331160125-560",
-    "image_url": "cards/out/20261110-1719/niko-marsh-wall-london-e14.jpg"
+    "image_url": "cards/out/20261110-1719/niko-marsh-wall-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/92983206",
@@ -39,9 +40,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794331160199-c08",
-    "image_url": "cards/out/20261110-1719/niko-carnation-way-thames-city-sw8.jpg"
+    "image_url": "cards/out/20261110-1719/niko-carnation-way-thames-city-sw8.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95312916",
@@ -61,9 +63,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794331160257-c26",
-    "image_url": "cards/out/20261110-1719/niko-chelsea-creek-london-sw6.jpg"
+    "image_url": "cards/out/20261110-1719/niko-chelsea-creek-london-sw6.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/154099250",
@@ -106,9 +109,10 @@
       "price": "high",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794331160394-ac1",
-    "image_url": "cards/out/20261110-1719/niko-casson-square-london-se1.jpg"
+    "image_url": "cards/out/20261110-1719/niko-casson-square-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95323845",
@@ -128,9 +132,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794331160462-2cd",
-    "image_url": "cards/out/20261110-1719/niko-gasholder-place-lambeth-london-se11.jpg"
+    "image_url": "cards/out/20261110-1719/niko-gasholder-place-lambeth-london-se11.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/93159486",
@@ -150,9 +155,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794331160534-2f9",
-    "image_url": "cards/out/20261110-1719/niko-carrara-tower-ec1v-2ad-ec1v.jpg"
+    "image_url": "cards/out/20261110-1719/niko-carrara-tower-ec1v-2ad-ec1v.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/92983110",
@@ -172,8 +178,9 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794331160598-d05",
-    "image_url": "cards/out/20261110-1719/niko-carnation-way-thames-city-sw8(2)-sw8.jpg"
+    "image_url": "cards/out/20261110-1719/niko-carnation-way-thames-city-sw8(2)-sw8.jpg",
+    "removed": true
   }
 ]

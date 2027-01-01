@@ -17,9 +17,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794939627414-e73",
-    "image_url": "cards/out/20261117-1820/niko-sun-street-london-ec2a.jpg"
+    "image_url": "cards/out/20261117-1820/niko-sun-street-london-ec2a.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95577210",
@@ -39,8 +40,9 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794939627479-dfd",
-    "image_url": "cards/out/20261117-1820/niko-exchange-gardens-london-sw8.jpg"
+    "image_url": "cards/out/20261117-1820/niko-exchange-gardens-london-sw8.jpg",
+    "removed": true
   }
 ]

@@ -21,9 +21,10 @@
       "price": "low",
       "month": "2026-10"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1792761742001-280",
-    "image_url": "cards/out/20261023-1421/niko-landmark-pinnacle-marsh-wall-e14.jpg"
+    "image_url": "cards/out/20261023-1421/niko-landmark-pinnacle-marsh-wall-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94652346",
@@ -43,9 +44,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1792761742068-093",
-    "image_url": "cards/out/20261023-1421/niko-landmark-pinnacle-marsh-wall-e14.jpg"
+    "image_url": "cards/out/20261023-1421/niko-landmark-pinnacle-marsh-wall-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94654251",
@@ -65,9 +67,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1792761742125-e40",
-    "image_url": "cards/out/20261023-1421/niko-georgette-apartments-10-cendal-crescent-e1.jpg"
+    "image_url": "cards/out/20261023-1421/niko-georgette-apartments-10-cendal-crescent-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94650750",
@@ -87,9 +90,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1792761742180-f7c",
-    "image_url": "cards/out/20261023-1421/niko-no-2-upper-riverside-cutter-lane-greenwich-peninsula-se10.jpg"
+    "image_url": "cards/out/20261023-1421/niko-no-2-upper-riverside-cutter-lane-greenwich-peninsula-se10.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94653954",
@@ -109,8 +113,9 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1792761742240-7f2",
-    "image_url": "cards/out/20261023-1421/niko-westmark-tower-w2.jpg"
+    "image_url": "cards/out/20261023-1421/niko-westmark-tower-w2.jpg",
+    "removed": true
   }
 ]

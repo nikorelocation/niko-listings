@@ -17,9 +17,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793985631158-2de",
-    "image_url": "cards/out/20261106-1720/niko-bagshaw-building-wardian-london-e14.jpg"
+    "image_url": "cards/out/20261106-1720/niko-bagshaw-building-wardian-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95177043",
@@ -39,9 +40,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793985631202-c7a",
-    "image_url": "cards/out/20261106-1720/niko-flat-a-exchange-gardens-london-sw8.jpg"
+    "image_url": "cards/out/20261106-1720/niko-flat-a-exchange-gardens-london-sw8.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95189448",
@@ -61,9 +63,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793985631243-170",
-    "image_url": "cards/out/20261106-1720/niko-the-wardian-2-wards-place-e14.jpg"
+    "image_url": "cards/out/20261106-1720/niko-the-wardian-2-wards-place-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95048982",
@@ -83,9 +86,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793985631281-e71",
-    "image_url": "cards/out/20261106-1720/niko-jacquard-point-the-silk-district-london-e1.jpg"
+    "image_url": "cards/out/20261106-1720/niko-jacquard-point-the-silk-district-london-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95185332",
@@ -105,9 +109,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793985631321-627",
-    "image_url": "cards/out/20261106-1720/niko-landmark-pinnacle-15th-floor-canary-wharf-e14.jpg"
+    "image_url": "cards/out/20261106-1720/niko-landmark-pinnacle-15th-floor-canary-wharf-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/162614891",
@@ -127,9 +132,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793985631369-90b",
-    "image_url": "cards/out/20261106-1720/niko-harcourt-tower-south-quay-plaza-e14.jpg"
+    "image_url": "cards/out/20261106-1720/niko-harcourt-tower-south-quay-plaza-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95214150",
@@ -149,8 +155,9 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793985631414-f6b",
-    "image_url": "cards/out/20261106-1720/niko-two-fifty-one-251-southwark-bridge-road-elephant-castle-london-se1.jpg"
+    "image_url": "cards/out/20261106-1720/niko-two-fifty-one-251-southwark-bridge-road-elephant-castle-london-se1.jpg",
+    "removed": true
   }
 ]

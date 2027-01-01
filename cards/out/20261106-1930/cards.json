@@ -17,9 +17,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793993469362-a16",
-    "image_url": "cards/out/20261106-1930/niko-station-street-london-e15.jpg"
+    "image_url": "cards/out/20261106-1930/niko-station-street-london-e15.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95211753",
@@ -39,9 +40,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793993469412-331",
-    "image_url": "cards/out/20261106-1930/niko-amory-tower-marsh-wall-tower-hamlets-london-e14.jpg"
+    "image_url": "cards/out/20261106-1930/niko-amory-tower-marsh-wall-tower-hamlets-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95224461",
@@ -61,9 +63,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793993469454-555",
-    "image_url": "cards/out/20261106-1930/niko-shard-place-london-bridge-street-london-se1.jpg"
+    "image_url": "cards/out/20261106-1930/niko-shard-place-london-bridge-street-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95226153",
@@ -83,9 +86,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793993469492-d8c",
-    "image_url": "cards/out/20261106-1930/niko-east-tower-3-pan-peninsula-square-canary-wharf-london-e14.jpg"
+    "image_url": "cards/out/20261106-1930/niko-east-tower-3-pan-peninsula-square-canary-wharf-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95223390",
@@ -105,9 +109,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793993469536-1a5",
-    "image_url": "cards/out/20261106-1930/niko-st-gabriel-walk-london-se1.jpg"
+    "image_url": "cards/out/20261106-1930/niko-st-gabriel-walk-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95225442",
@@ -127,9 +132,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793993469577-178",
-    "image_url": "cards/out/20261106-1930/niko-maine-tower-9-harbour-way-harbour-central-canary-wharf-e14.jpg"
+    "image_url": "cards/out/20261106-1930/niko-maine-tower-9-harbour-way-harbour-central-canary-wharf-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95221548",
@@ -149,8 +155,9 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793993469620-93c",
-    "image_url": "cards/out/20261106-1930/niko-hawksbury-heights-hewson-way-southwark-london-se17.jpg"
+    "image_url": "cards/out/20261106-1930/niko-hawksbury-heights-hewson-way-southwark-london-se17.jpg",
+    "removed": true
   }
 ]

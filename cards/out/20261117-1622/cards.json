@@ -17,9 +17,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794932551680-43a",
-    "image_url": "cards/out/20261117-1622/niko-defoe-house-london-city-island-123-city-island-way-canning-town-london-e14.jpg"
+    "image_url": "cards/out/20261117-1622/niko-defoe-house-london-city-island-123-city-island-way-canning-town-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95550822",
@@ -39,9 +40,10 @@
       "price": "low",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794932551743-6fb",
-    "image_url": "cards/out/20261117-1622/niko-city-island-way-london-e14.jpg"
+    "image_url": "cards/out/20261117-1622/niko-city-island-way-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95551290",
@@ -61,9 +63,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794932551792-432",
-    "image_url": "cards/out/20261117-1622/niko-earl-s-way-one-tower-bridge-london-se1-united-kingdom-se1.jpg"
+    "image_url": "cards/out/20261117-1622/niko-earl-s-way-one-tower-bridge-london-se1-united-kingdom-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95552703",
@@ -83,8 +86,9 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794932551845-e4a",
-    "image_url": "cards/out/20261117-1622/niko-keybridge-capital-exchange-gardens-vauxhall-sw8.jpg"
+    "image_url": "cards/out/20261117-1622/niko-keybridge-capital-exchange-gardens-vauxhall-sw8.jpg",
+    "removed": true
   }
 ]

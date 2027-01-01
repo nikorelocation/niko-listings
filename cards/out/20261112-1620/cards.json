@@ -40,9 +40,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794500444348-cfa",
-    "image_url": "cards/out/20261112-1620/niko-sterling-mansions-75-leman-street-aldgate-e1.jpg"
+    "image_url": "cards/out/20261112-1620/niko-sterling-mansions-75-leman-street-aldgate-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95406063",
@@ -62,9 +63,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794500444414-2c0",
-    "image_url": "cards/out/20261112-1620/niko-lincoln-apartments-white-city-living-w12.jpg"
+    "image_url": "cards/out/20261112-1620/niko-lincoln-apartments-white-city-living-w12.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95411265",
@@ -84,9 +86,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794500444471-ced",
-    "image_url": "cards/out/20261112-1620/niko-the-heron-5-moor-lane-ec2y.jpg"
+    "image_url": "cards/out/20261112-1620/niko-the-heron-5-moor-lane-ec2y.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95405643",
@@ -106,9 +109,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794500444525-a94",
-    "image_url": "cards/out/20261112-1620/niko-chelsea-creek-tower-12-park-street-hammersmith-and-fulham-london-sw6.jpg"
+    "image_url": "cards/out/20261112-1620/niko-chelsea-creek-tower-12-park-street-hammersmith-and-fulham-london-sw6.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95411715",
@@ -128,9 +132,10 @@
       "price": "high",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794500444587-dd0",
-    "image_url": "cards/out/20261112-1620/niko-sumner-street-london-se1.jpg"
+    "image_url": "cards/out/20261112-1620/niko-sumner-street-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95416239",
@@ -150,9 +155,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794500444651-8ef",
-    "image_url": "cards/out/20261112-1620/niko-tapestry-way-jacquard-point-e1.jpg"
+    "image_url": "cards/out/20261112-1620/niko-tapestry-way-jacquard-point-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/93767721",
@@ -172,9 +178,10 @@
       "price": "mid",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794500444714-5e5",
-    "image_url": "cards/out/20261112-1620/niko-merino-gardens-london-dock-e1w.jpg"
+    "image_url": "cards/out/20261112-1620/niko-merino-gardens-london-dock-e1w.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95409198",
@@ -194,9 +201,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794500444777-c42",
-    "image_url": "cards/out/20261112-1620/niko-merino-gardens-london-dock(2)-e1w.jpg"
+    "image_url": "cards/out/20261112-1620/niko-merino-gardens-london-dock(2)-e1w.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95413458",
@@ -216,8 +224,9 @@
       "price": "low",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794500444841-02b",
-    "image_url": "cards/out/20261112-1620/niko-sky-gardens-london-sw8.jpg"
+    "image_url": "cards/out/20261112-1620/niko-sky-gardens-london-sw8.jpg",
+    "removed": true
   }
 ]

@@ -17,9 +17,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794507624664-d20",
-    "image_url": "cards/out/20261112-1819/niko-gatsby-apartments-e1.jpg"
+    "image_url": "cards/out/20261112-1819/niko-gatsby-apartments-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95125560",
@@ -39,9 +40,10 @@
       "price": "low",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794507624720-5a2",
-    "image_url": "cards/out/20261112-1819/niko-stratosphere-tower-stratford-e15.jpg"
+    "image_url": "cards/out/20261112-1819/niko-stratosphere-tower-stratford-e15.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95423481",
@@ -61,9 +63,10 @@
       "price": "high",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794507624774-0c7",
-    "image_url": "cards/out/20261112-1819/niko-casson-square-waterloo-london-se1.jpg"
+    "image_url": "cards/out/20261112-1819/niko-casson-square-waterloo-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/174396737",
@@ -106,9 +109,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794507624873-1a5",
-    "image_url": "cards/out/20261112-1819/niko-baltimore-wharf-4-north-boulevard-canary-wharf-london-e14.jpg"
+    "image_url": "cards/out/20261112-1819/niko-baltimore-wharf-4-north-boulevard-canary-wharf-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95422110",
@@ -128,9 +132,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794507624929-7cc",
-    "image_url": "cards/out/20261112-1819/niko-wardian-canary-wharf-e14.jpg"
+    "image_url": "cards/out/20261112-1819/niko-wardian-canary-wharf-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95417892",
@@ -150,9 +155,10 @@
       "price": "low",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794507624987-c46",
-    "image_url": "cards/out/20261112-1819/niko-east-tower-hoola-3-tidal-basin-road-royal-docks-london-e16.jpg"
+    "image_url": "cards/out/20261112-1819/niko-east-tower-hoola-3-tidal-basin-road-royal-docks-london-e16.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95421372",
@@ -172,9 +178,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794507625044-3fa",
-    "image_url": "cards/out/20261112-1819/niko-belgravia-house-dickens-yard-ealing-longfield-avenue-w5.jpg"
+    "image_url": "cards/out/20261112-1819/niko-belgravia-house-dickens-yard-ealing-longfield-avenue-w5.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95424627",
@@ -194,8 +201,9 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794507625106-f87",
-    "image_url": "cards/out/20261112-1819/niko-3-tidal-basin-road-london-e16.jpg"
+    "image_url": "cards/out/20261112-1819/niko-3-tidal-basin-road-london-e16.jpg",
+    "removed": true
   }
 ]

@@ -17,9 +17,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794835217869-a54",
-    "image_url": "cards/out/20261116-1320/niko-landmark-pinnacle-landmark-square-london-e14.jpg"
+    "image_url": "cards/out/20261116-1320/niko-landmark-pinnacle-landmark-square-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95504175",
@@ -39,9 +40,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794835217918-145",
-    "image_url": "cards/out/20261116-1320/niko-one-blackfriars-southwark-se1.jpg"
+    "image_url": "cards/out/20261116-1320/niko-one-blackfriars-southwark-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/163553897",
@@ -107,8 +109,9 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794835218041-27a",
-    "image_url": "cards/out/20261116-1320/niko-ambrose-house-19-circus-road-west-london-sw11.jpg"
+    "image_url": "cards/out/20261116-1320/niko-ambrose-house-19-circus-road-west-london-sw11.jpg",
+    "removed": true
   }
 ]

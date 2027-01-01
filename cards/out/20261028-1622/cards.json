@@ -17,9 +17,10 @@
       "price": "high",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793204574022-cd0",
-    "image_url": "cards/out/20261028-1622/niko-cadence-lewis-cubitt-walk-n1c.jpg"
+    "image_url": "cards/out/20261028-1622/niko-cadence-lewis-cubitt-walk-n1c.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94854363",
@@ -39,9 +40,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793204574063-840",
-    "image_url": "cards/out/20261028-1622/niko-landmark-pinnacle-marsh-wall-e14.jpg"
+    "image_url": "cards/out/20261028-1622/niko-landmark-pinnacle-marsh-wall-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94846080",
@@ -61,9 +63,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793204574096-372",
-    "image_url": "cards/out/20261028-1622/niko-jasper-walk-london-n1.jpg"
+    "image_url": "cards/out/20261028-1622/niko-jasper-walk-london-n1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94852509",
@@ -83,9 +86,10 @@
       "price": "low",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793204574129-715",
-    "image_url": "cards/out/20261028-1622/niko-the-landmark-pinnacle-10-marsh-wall-london-e14-9pg-e14.jpg"
+    "image_url": "cards/out/20261028-1622/niko-the-landmark-pinnacle-10-marsh-wall-london-e14-9pg-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/92723658",
@@ -105,9 +109,10 @@
       "price": "low",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793204574160-693",
-    "image_url": "cards/out/20261028-1622/niko-wood-lane-wood-lane-white-city-london-w12.jpg"
+    "image_url": "cards/out/20261028-1622/niko-wood-lane-wood-lane-white-city-london-w12.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94853286",
@@ -127,9 +132,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793204574191-200",
-    "image_url": "cards/out/20261028-1622/niko-southwark-bridge-road-london-se1-6-se1.jpg"
+    "image_url": "cards/out/20261028-1622/niko-southwark-bridge-road-london-se1-6-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94844331",
@@ -149,9 +155,10 @@
       "price": "low",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793204574223-ebb",
-    "image_url": "cards/out/20261028-1622/niko-bagshaw-building-wards-place-tower-hamlets-london-e14.jpg"
+    "image_url": "cards/out/20261028-1622/niko-bagshaw-building-wards-place-tower-hamlets-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/94853688",
@@ -171,8 +178,9 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793204574256-0bb",
-    "image_url": "cards/out/20261028-1622/niko-wiverton-tower-4-new-drum-street-london-e1.jpg"
+    "image_url": "cards/out/20261028-1622/niko-wiverton-tower-4-new-drum-street-london-e1.jpg",
+    "removed": true
   }
 ]

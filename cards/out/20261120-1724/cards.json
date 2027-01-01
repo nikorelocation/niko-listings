@@ -17,8 +17,9 @@
       "price": "high",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795195496370-738",
-    "image_url": "cards/out/20261120-1724/niko-9-millbank-westminster-london-sw1p.jpg"
+    "image_url": "cards/out/20261120-1724/niko-9-millbank-westminster-london-sw1p.jpg",
+    "removed": true
   }
 ]

@@ -17,9 +17,10 @@
       "price": "low",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794568772465-b2d",
-    "image_url": "cards/out/20261113-1119/niko-white-city-living-westmont-apartments-fountain-park-way-white-city-w12.jpg"
+    "image_url": "cards/out/20261113-1119/niko-white-city-living-westmont-apartments-fountain-park-way-white-city-w12.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95425374",
@@ -39,9 +40,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794568772527-907",
-    "image_url": "cards/out/20261113-1119/niko-wentworth-street-e1.jpg"
+    "image_url": "cards/out/20261113-1119/niko-wentworth-street-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/137597858",
@@ -84,9 +86,10 @@
       "price": "low",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794568772619-fcf",
-    "image_url": "cards/out/20261113-1119/niko-jacquard-point-london-e1.jpg"
+    "image_url": "cards/out/20261113-1119/niko-jacquard-point-london-e1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95343735",
@@ -106,9 +109,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794568772664-ea4",
-    "image_url": "cards/out/20261113-1119/niko-maine-tower-9-harbour-way-london-e14.jpg"
+    "image_url": "cards/out/20261113-1119/niko-maine-tower-9-harbour-way-london-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/92833818",
@@ -128,9 +132,10 @@
       "price": "low",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794568772709-4dc",
-    "image_url": "cards/out/20261113-1119/niko-fairwater-house-3-bonnet-street-london-e16.jpg"
+    "image_url": "cards/out/20261113-1119/niko-fairwater-house-3-bonnet-street-london-e16.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95425728",
@@ -150,8 +155,9 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794568772756-e99",
-    "image_url": "cards/out/20261113-1119/niko-one-tower-bridge-se1.jpg"
+    "image_url": "cards/out/20261113-1119/niko-one-tower-bridge-se1.jpg",
+    "removed": true
   }
 ]

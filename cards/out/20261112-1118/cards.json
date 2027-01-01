@@ -17,9 +17,10 @@
       "price": "high",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794482339494-804",
-    "image_url": "cards/out/20261112-1118/niko-southbank-tower-55-upper-ground-london-se1.jpg"
+    "image_url": "cards/out/20261112-1118/niko-southbank-tower-55-upper-ground-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95386488",
@@ -39,8 +40,9 @@
       "price": "high",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794482339556-60b",
-    "image_url": "cards/out/20261112-1118/niko-bondway-london-sw8.jpg"
+    "image_url": "cards/out/20261112-1118/niko-bondway-london-sw8.jpg",
+    "removed": true
   }
 ]

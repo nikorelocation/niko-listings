@@ -17,9 +17,10 @@
       "price": "high",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795112376014-d79",
-    "image_url": "cards/out/20261119-1819/niko-casson-square-london-se1.jpg"
+    "image_url": "cards/out/20261119-1819/niko-casson-square-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95661282",
@@ -39,8 +40,9 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795112376098-599",
-    "image_url": "cards/out/20261119-1819/niko-eagle-point-city-road-hackney-london-ec1v.jpg"
+    "image_url": "cards/out/20261119-1819/niko-eagle-point-city-road-hackney-london-ec1v.jpg",
+    "removed": true
   }
 ]

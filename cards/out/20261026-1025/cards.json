@@ -17,8 +17,9 @@
       "price": "high",
       "month": "2026-10"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1793010322239-7b1",
-    "image_url": "cards/out/20261026-1025/niko-one-park-drive-london-e14.jpg"
+    "image_url": "cards/out/20261026-1025/niko-one-park-drive-london-e14.jpg",
+    "removed": true
   }
 ]

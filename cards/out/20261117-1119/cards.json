@@ -17,9 +17,10 @@
       "price": "mid",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794914369028-94c",
-    "image_url": "cards/out/20261117-1119/niko-opus-bankside-yards-260-blackfriars-road-se1.jpg"
+    "image_url": "cards/out/20261117-1119/niko-opus-bankside-yards-260-blackfriars-road-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/169454888",
@@ -39,9 +40,10 @@
       "price": "low",
       "month": "2027-02"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794914369097-4bb",
-    "image_url": "cards/out/20261117-1119/niko-steamer-building-riverscape-london-e16.jpg"
+    "image_url": "cards/out/20261117-1119/niko-steamer-building-riverscape-london-e16.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95546688",
@@ -61,8 +63,9 @@
       "price": "low",
       "month": "2026-11"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1794914369143-2b4",
-    "image_url": "cards/out/20261117-1119/niko-lockside-house-chelsea-creek-sw6.jpg"
+    "image_url": "cards/out/20261117-1119/niko-lockside-house-chelsea-creek-sw6.jpg",
+    "removed": true
   }
 ]

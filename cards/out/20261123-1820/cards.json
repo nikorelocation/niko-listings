@@ -17,9 +17,10 @@
       "price": "high",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795458068607-545",
-    "image_url": "cards/out/20261123-1820/niko-nine-elms-lane-wandsworth-london-sw8.jpg"
+    "image_url": "cards/out/20261123-1820/niko-nine-elms-lane-wandsworth-london-sw8.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95760720",
@@ -39,9 +40,10 @@
       "price": "mid",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795458068649-eb2",
-    "image_url": "cards/out/20261123-1820/niko-albert-embankment-london-se1.jpg"
+    "image_url": "cards/out/20261123-1820/niko-albert-embankment-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95754153",
@@ -61,9 +63,10 @@
       "price": "mid",
       "month": "2027-02"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795458068684-38b",
-    "image_url": "cards/out/20261123-1820/niko-landmark-pinnacle-marsh-wall-e14.jpg"
+    "image_url": "cards/out/20261123-1820/niko-landmark-pinnacle-marsh-wall-e14.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95761821",
@@ -83,9 +86,10 @@
       "price": "high",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795458068721-cd3",
-    "image_url": "cards/out/20261123-1820/niko-principal-tower-2-principal-place-worship-street-ec2a.jpg"
+    "image_url": "cards/out/20261123-1820/niko-principal-tower-2-principal-place-worship-street-ec2a.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95753790",
@@ -128,9 +132,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795458068800-f94",
-    "image_url": "cards/out/20261123-1820/niko-canaletto-tower-city-road-london-ec1v.jpg"
+    "image_url": "cards/out/20261123-1820/niko-canaletto-tower-city-road-london-ec1v.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95757972",

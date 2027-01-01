@@ -17,9 +17,10 @@
       "price": "low",
       "month": "2027-01"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795019096136-481",
-    "image_url": "cards/out/20261118-1624/niko-parliament-house-81-black-prince-road-vauxhall-london-se1.jpg"
+    "image_url": "cards/out/20261118-1624/niko-parliament-house-81-black-prince-road-vauxhall-london-se1.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95613795",
@@ -39,9 +40,10 @@
       "price": "mid",
       "month": "2026-12"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795019096204-193",
-    "image_url": "cards/out/20261118-1624/niko-wood-crescent-london-w12.jpg"
+    "image_url": "cards/out/20261118-1624/niko-wood-crescent-london-w12.jpg",
+    "removed": true
   },
   {
     "link": "https://www.rightmove.co.uk/properties/95090373",
@@ -61,8 +63,9 @@
       "price": "low",
       "month": "now"
     },
-    "saved": true,
+    "saved": false,
     "supabase_id": "card-1795019096253-f0e",
-    "image_url": "cards/out/20261118-1624/niko-landmark-pinnacle-marsh-wall-e14.jpg"
+    "image_url": "cards/out/20261118-1624/niko-landmark-pinnacle-marsh-wall-e14.jpg",
+    "removed": true
   }
 ]
